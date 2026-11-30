@@ -1,0 +1,317 @@
+[
+  {
+    "id": "2026-12-04-2",
+    "date": "2026-12-04",
+    "time": "21:00",
+    "title": "Jeremy – Ντεκαντάνς",
+    "venue": "Victoria Cinemas",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "10–12€",
+    "url": "https://www.larisaevents.gr/ekdiloseis-larisa/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Victoria Cinemas",
+        "10–12€",
+        "Jeremy – Decadence"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Victoria Cinemas",
+        "10–12€",
+        "Jeremy – Dekadencë"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "Victoria Cinemas",
+        "10–12€",
+        "جيريمي – الانحطاط"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-04-1",
+    "date": "2026-12-04",
+    "time": "21:30",
+    "title": "Μανώλης Πλατής",
+    "venue": "Circus Entertainment Hub",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "13€+",
+    "url": "https://tickets.public.gr/gr-el/venues/circus-entertainment-hub/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Circus Entertainment Hub",
+        "13€+",
+        "Manolis Platis"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Circus Entertainment Hub",
+        "13€+",
+        "Manolis Platis"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Circus Entertainment Hub",
+        "13€+",
+        "مانوليس بلاتيس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-3",
+    "date": "2026-12-05",
+    "time": "21:00",
+    "title": "Nightfall + TELMA",
+    "venue": "Circus Entertainment Hub",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "15€",
+    "url": "https://tickets.public.gr/gr-el/venues/circus-entertainment-hub/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Circus Entertainment Hub",
+        "15€",
+        "Nightfall + TELMA"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Circus Entertainment Hub",
+        "15€",
+        "Nightfall + TELMA"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Circus Entertainment Hub",
+        "15€",
+        "Nightfall + TELMA"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-8",
+    "date": "2026-12-06",
+    "time": "18:30",
+    "title": "Χορεύοντας στο φως των Χριστουγέννων",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Χορός",
+    "price": "10€ / 7€",
+    "url": "https://www.dimocracy.gr/christougenna-stous-dimous/dimos-larisaion/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Municipal Conservatory",
+        "10€ / 7€",
+        "Dancing in the Christmas light"
+      ],
+      "sq": [
+        "",
+        "Vallëzim",
+        "Konservatori Bashkiak",
+        "10€ / 7€",
+        "Duke vallëzuar në dritën e Krishtlindjes"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "المعهد الموسيقي البلدي",
+        "10€ / 7€",
+        "الرقص في ضوء عيد الميلاد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-4",
+    "date": "2026-12-09",
+    "time": "21:00",
+    "title": "Nouvelle Vague",
+    "venue": "Circus Entertainment Hub",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "30€+",
+    "url": "https://www.more.com/gr-el/music/nouvelle-vague-live-sti-larisa/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Circus Entertainment Hub",
+        "30€+",
+        "Nouvelle Vague"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Circus Entertainment Hub",
+        "30€+",
+        "Nouvelle Vague"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Circus Entertainment Hub",
+        "30€+",
+        "Nouvelle Vague"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-5",
+    "date": "2026-12-11",
+    "time": "21:30",
+    "title": "Κώστας Τουρνάς – Διονύσης Τσακνής",
+    "venue": "Circus Entertainment Hub",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "17€+",
+    "url": "https://tickets.public.gr/gr-el/venues/circus-entertainment-hub/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Circus Entertainment Hub",
+        "17€+",
+        "Kostas Tournas – Dionysis Tsaknis"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Circus Entertainment Hub",
+        "17€+",
+        "Kostas Tournas – Dionysis Tsaknis"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Circus Entertainment Hub",
+        "17€+",
+        "كوستاس تورناس – ديونيسيس تساكنيس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-6",
+    "date": "2026-12-12",
+    "time": "20:00",
+    "title": "Discharge",
+    "venue": "Circus Entertainment Hub",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "20€",
+    "url": "https://tickets.public.gr/gr-el/venues/circus-entertainment-hub/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Circus Entertainment Hub",
+        "20€",
+        "Discharge"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Circus Entertainment Hub",
+        "20€",
+        "Discharge"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Circus Entertainment Hub",
+        "20€",
+        "Discharge"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-7",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "title": "Jokebox + guests",
+    "venue": "Circus Entertainment Hub",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "13€",
+    "url": "https://tickets.shopflix.gr/gr-el/venues/circus-entertainment-hub/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Circus Entertainment Hub",
+        "13€",
+        "Jokebox + guests"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Circus Entertainment Hub",
+        "13€",
+        "Jokebox + guests"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Circus Entertainment Hub",
+        "13€",
+        "Jokebox + guests"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-9",
+    "date": "2026-12-27",
+    "time": "",
+    "title": "Hidden In The Basement / Στράφι / Sanoya",
+    "venue": "Circus Entertainment Hub",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.more.com/gr-ro/venues/circus-entertainment-hub/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Circus Entertainment Hub",
+        "",
+        "Hidden In The Basement / Strafi / Sanoya"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Circus Entertainment Hub",
+        "",
+        "Hidden In The Basement / Strafi / Sanoya"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Circus Entertainment Hub",
+        "",
+        "Hidden In The Basement / Strafi / Sanoya"
+      ]
+    }
+  }
+]
