@@ -1,5 +1,425 @@
 [
   {
+    "id": "2026-12-01-r70",
+    "date": "2026-12-01",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-01-r1",
+    "date": "2026-12-01",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-02-r70",
+    "date": "2026-12-02",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-02-r1",
+    "date": "2026-12-02",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-03-r70",
+    "date": "2026-12-03",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-03-r1",
+    "date": "2026-12-03",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-03-r5",
+    "date": "2026-12-03",
+    "time": "20:30",
+    "title": "Dead Moon Night – Toody Cole & Her Band / Jenny Don’t & The Spurs",
+    "venue": "Blues Bar",
+    "town": "Καρδίτσα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "23€+",
+    "url": "https://bluesbarkarditsa.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Blues Bar",
+        "23€+",
+        "Dead Moon Night – Toody Cole & Her Band / Jenny Don’t & The Spurs"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Blues Bar",
+        "23€+",
+        "Dead Moon Night – Toody Cole & Her Band / Jenny Don’t & The Spurs"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Blues Bar",
+        "23€+",
+        "Dead Moon Night – Toody Cole & Her Band / Jenny Don’t & The Spurs"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-04-r8",
+    "date": "2026-12-04",
+    "time": "10:00",
+    "title": "Ο Μάγος του Οζ – Γιορτή Ανακύκλωσης",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Μύλος των Ξωτικών",
+        "",
+        "The Wizard of Oz – Recycling festival"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Μύλος των Ξωτικών",
+        "",
+        "Ο Μάγος του Οζ – Γιορτή Ανακύκλωσης"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Μύλος των Ξωτικών",
+        "",
+        "Ο Μάγος του Οζ – Γιορτή Ανακύκλωσης"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-04-r70",
+    "date": "2026-12-04",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-04-r66",
+    "date": "2026-12-04",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-04-r1",
+    "date": "2026-12-04",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-04-r9-20:00",
+    "date": "2026-12-04",
+    "time": "20:00",
+    "title": "Koziakas Film Festival – Αρμάνοι οι Βλάχοι",
+    "venue": "Ξενοδοχείο Παπαναστασίου",
+    "town": "Ελάτη",
+    "description": "",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "url": "https://cometogether.live/event/7809",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Αρμάνοι οι Βλάχοι"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Αρμάνοι οι Βλάχοι"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Αρμάνοι οι Βλάχοι"
+      ]
+    }
+  },
+  {
     "id": "2026-12-04-2",
     "date": "2026-12-04",
     "time": "21:00",
@@ -9,7 +429,7 @@
     "description": "",
     "tags": "Θέατρο",
     "price": "10–12€",
-    "url": "https://www.larisaevents.gr/ekdiloseis-larisa/",
+    "url": "https://www.instagram.com/p/DgMzlAGh6bo/",
     "translations": {
       "en": [
         "",
@@ -35,6 +455,41 @@
     }
   },
   {
+    "id": "2026-12-04-r68",
+    "date": "2026-12-04",
+    "time": "21:15",
+    "title": "Fly",
+    "venue": "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "12€ / 8€",
+    "url": "https://smouth.com/pf/fly/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ]
+    }
+  },
+  {
     "id": "2026-12-04-1",
     "date": "2026-12-04",
     "time": "21:30",
@@ -44,7 +499,7 @@
     "description": "",
     "tags": "Μουσική",
     "price": "13€+",
-    "url": "https://tickets.public.gr/gr-el/venues/circus-entertainment-hub/",
+    "url": "https://www.instagram.com/p/DgMzlAGh6bo/",
     "translations": {
       "en": [
         "",
@@ -70,6 +525,251 @@
     }
   },
   {
+    "id": "2026-12-04-r69",
+    "date": "2026-12-04",
+    "time": "",
+    "title": "Football",
+    "venue": "+ΠΛΗΝ",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "",
+    "url": "https://www.actandmovestudio.gr/professional/football",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r70",
+    "date": "2026-12-05",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r66",
+    "date": "2026-12-05",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r1",
+    "date": "2026-12-05",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r9-12:00",
+    "date": "2026-12-05",
+    "time": "12:00",
+    "title": "Koziakas Film Festival – Νομάδες / Μετέωρα – Πίνδος, Οδοιπορικό",
+    "venue": "Ξενοδοχείο Παπαναστασίου",
+    "town": "Ελάτη",
+    "description": "",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "url": "https://cometogether.live/event/7809",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Νομάδες / Μετέωρα – Πίνδος, Οδοιπορικό"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Νομάδες / Μετέωρα – Πίνδος, Οδοιπορικό"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Νομάδες / Μετέωρα – Πίνδος, Οδοιπορικό"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r9-19:00",
+    "date": "2026-12-05",
+    "time": "19:00",
+    "title": "Koziakas Film Festival – Τα Τέρματα του Αυγούστου",
+    "venue": "Ξενοδοχείο Παπαναστασίου",
+    "town": "Ελάτη",
+    "description": "",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "url": "https://cometogether.live/event/7809",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Τα Τέρματα του Αυγούστου"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Τα Τέρματα του Αυγούστου"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Τα Τέρματα του Αυγούστου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r68",
+    "date": "2026-12-05",
+    "time": "20:15",
+    "title": "Fly",
+    "venue": "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "12€ / 8€",
+    "url": "https://smouth.com/pf/fly/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ]
+    }
+  },
+  {
     "id": "2026-12-05-3",
     "date": "2026-12-05",
     "time": "21:00",
@@ -79,7 +779,7 @@
     "description": "",
     "tags": "Μουσική",
     "price": "15€",
-    "url": "https://tickets.public.gr/gr-el/venues/circus-entertainment-hub/",
+    "url": "https://www.more.com/gr-el/tickets/music/nightfall-circus-larissa/",
     "translations": {
       "en": [
         "",
@@ -105,37 +805,737 @@
     }
   },
   {
-    "id": "2026-12-06-8",
-    "date": "2026-12-06",
-    "time": "18:30",
-    "title": "Χορεύοντας στο φως των Χριστουγέννων",
-    "venue": "Δημοτικό Ωδείο",
-    "town": "Λάρισα",
+    "id": "2026-12-05-r13",
+    "date": "2026-12-05",
+    "time": "21:30",
+    "title": "Kadinelia live",
+    "venue": "Ταβέρνα Παπαναστασίου",
+    "town": "Ελάτη",
     "description": "",
-    "tags": "Χορός",
-    "price": "10€ / 7€",
-    "url": "https://www.dimocracy.gr/christougenna-stous-dimous/dimos-larisaion/",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://cometogether.live/event/7809",
     "translations": {
       "en": [
         "",
-        "Dance",
-        "Municipal Conservatory",
-        "10€ / 7€",
+        "Music",
+        "Ταβέρνα Παπαναστασίου",
+        "",
+        "Kadinelia live"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Ταβέρνα Παπαναστασίου",
+        "",
+        "Kadinelia live"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Ταβέρνα Παπαναστασίου",
+        "",
+        "Kadinelia live"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r14",
+    "date": "2026-12-05",
+    "time": "",
+    "title": "Kyriakos Sol & Friends",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Kyriakos Sol & Friends"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Kyriakos Sol & Friends"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Kyriakos Sol & Friends"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-05-r69",
+    "date": "2026-12-05",
+    "time": "",
+    "title": "Football",
+    "venue": "+ΠΛΗΝ",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "",
+    "url": "https://www.actandmovestudio.gr/professional/football",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-r70",
+    "date": "2026-12-06",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-r9-11:00",
+    "date": "2026-12-06",
+    "time": "11:00",
+    "title": "Koziakas Film Festival – Γράμμα από τα Ακαρνανικά",
+    "venue": "Ξενοδοχείο Παπαναστασίου",
+    "town": "Ελάτη",
+    "description": "",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "url": "https://cometogether.live/event/7809",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Γράμμα από τα Ακαρνανικά"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Γράμμα από τα Ακαρνανικά"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Γράμμα από τα Ακαρνανικά"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-r1",
+    "date": "2026-12-06",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-r9-12:00",
+    "date": "2026-12-06",
+    "time": "12:00",
+    "title": "Koziakas Film Festival – Η ύβρις της ανθρωπότητας",
+    "venue": "Ξενοδοχείο Παπαναστασίου",
+    "town": "Ελάτη",
+    "description": "",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "url": "https://cometogether.live/event/7809",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Η ύβρις της ανθρωπότητας"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Η ύβρις της ανθρωπότητας"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "Ξενοδοχείο Παπαναστασίου",
+        "",
+        "Koziakas Film Festival – Η ύβρις της ανθρωπότητας"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-r15",
+    "date": "2026-12-06",
+    "time": "20:00",
+    "title": "Χορεύοντας στο Φως των Χριστουγέννων",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/chorevontas-sto-fos-ton-christougennon-stis-6-dekemvriou-sto-dol-istories-kai-paramythia-zontanevoun-mesa-apo-ti-mousiki-kai-ton-choro/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
         "Dancing in the Christmas light"
       ],
       "sq": [
         "",
-        "Vallëzim",
-        "Konservatori Bashkiak",
-        "10€ / 7€",
-        "Duke vallëzuar në dritën e Krishtlindjes"
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Χορεύοντας στο Φως των Χριστουγέννων"
       ],
       "ar": [
         "",
-        "رقص",
-        "المعهد الموسيقي البلدي",
-        "10€ / 7€",
-        "الرقص في ضوء عيد الميلاد"
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Χορεύοντας στο Φως των Χριστουγέννων"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-r68",
+    "date": "2026-12-06",
+    "time": "20:15",
+    "title": "Fly",
+    "venue": "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "12€ / 8€",
+    "url": "https://smouth.com/pf/fly/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "SYNERGEIO, Οικονόμου εξ Οικονόμων 22",
+        "12€ / 8€",
+        "Fly"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-r69",
+    "date": "2026-12-06",
+    "time": "",
+    "title": "Football",
+    "venue": "+ΠΛΗΝ",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "",
+    "url": "https://www.actandmovestudio.gr/professional/football",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "+ΠΛΗΝ",
+        "",
+        "Football"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-07-r70",
+    "date": "2026-12-07",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-07-r66",
+    "date": "2026-12-07",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-07-r1",
+    "date": "2026-12-07",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-r70",
+    "date": "2026-12-08",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-r66",
+    "date": "2026-12-08",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-r1",
+    "date": "2026-12-08",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-08-r19",
+    "date": "2026-12-08",
+    "time": "19:30",
+    "title": "Εορταστική συναυλία ΣΟΛ Junior",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "SOL Junior festive concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Εορταστική συναυλία ΣΟΛ Junior"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Εορταστική συναυλία ΣΟΛ Junior"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-r70",
+    "date": "2026-12-09",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-r66",
+    "date": "2026-12-09",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-r1",
+    "date": "2026-12-09",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-09-r22",
+    "date": "2026-12-09",
+    "time": "19:30",
+    "title": "Χριστίνα Σάλτη – Φωταγώγηση δέντρου",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Χριστίνα Σάλτη – Φωταγώγηση δέντρου"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Χριστίνα Σάλτη – Φωταγώγηση δέντρου"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Χριστίνα Σάλτη – Φωταγώγηση δέντρου"
       ]
     }
   },
@@ -175,6 +1575,321 @@
     }
   },
   {
+    "id": "2026-12-10-r70",
+    "date": "2026-12-10",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-r66",
+    "date": "2026-12-10",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-r1",
+    "date": "2026-12-10",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-r25",
+    "date": "2026-12-10",
+    "time": "19:00",
+    "title": "Χριστουγεννιάτικα κάλαντα",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Χατζηγιάννειο",
+        "",
+        "Christmas carols"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Χατζηγιάννειο",
+        "",
+        "Χριστουγεννιάτικα κάλαντα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Χατζηγιάννειο",
+        "",
+        "Χριστουγεννιάτικα κάλαντα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-r24",
+    "date": "2026-12-10",
+    "time": "19:30",
+    "title": "Το κοριτσάκι με τα σπίρτα",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "The Little Match Girl"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Το κοριτσάκι με τα σπίρτα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Το κοριτσάκι με τα σπίρτα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-10-r23",
+    "date": "2026-12-10",
+    "time": "",
+    "title": "Παραμυθένια αφήγηση & face painting",
+    "venue": "Βιβλιοθήκη Καλαμπάκας",
+    "town": "Καλαμπάκα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://kalambakalibrary.org/events/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Βιβλιοθήκη Καλαμπάκας",
+        "",
+        "Παραμυθένια αφήγηση & face painting"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Βιβλιοθήκη Καλαμπάκας",
+        "",
+        "Παραμυθένια αφήγηση & face painting"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Βιβλιοθήκη Καλαμπάκας",
+        "",
+        "Παραμυθένια αφήγηση & face painting"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-r70",
+    "date": "2026-12-11",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-r66",
+    "date": "2026-12-11",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-11-r1",
+    "date": "2026-12-11",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
     "id": "2026-12-11-5",
     "date": "2026-12-11",
     "time": "21:30",
@@ -206,6 +1921,111 @@
         "Circus Entertainment Hub",
         "17€+",
         "كوستاس تورناس – ديونيسيس تساكنيس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-r70",
+    "date": "2026-12-12",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-r66",
+    "date": "2026-12-12",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-r1",
+    "date": "2026-12-12",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
       ]
     }
   },
@@ -245,6 +2065,216 @@
     }
   },
   {
+    "id": "2026-12-12-r28",
+    "date": "2026-12-12",
+    "time": "20:30",
+    "title": "InDonnation",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "InDonnation"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "InDonnation"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "InDonnation"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-12-r27",
+    "date": "2026-12-12",
+    "time": "",
+    "title": "44ο Διεθνές Χορωδιακό Φεστιβάλ",
+    "venue": "Mouzaki Palace Hotel",
+    "town": "Μουζάκι",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://app.thessaly.gov.gr/TourismEventsApp/Events/Details/169",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mouzaki Palace Hotel",
+        "",
+        "44ο Διεθνές Χορωδιακό Φεστιβάλ"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mouzaki Palace Hotel",
+        "",
+        "44ο Διεθνές Χορωδιακό Φεστιβάλ"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Mouzaki Palace Hotel",
+        "",
+        "44ο Διεθνές Χορωδιακό Φεστιβάλ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-r70",
+    "date": "2026-12-13",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-r31",
+    "date": "2026-12-13",
+    "time": "11:00",
+    "title": "Ντόπιοι, σπορά και λουκουμάδες",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Ντόπιοι, σπορά και λουκουμάδες"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Ντόπιοι, σπορά και λουκουμάδες"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Ντόπιοι, σπορά και λουκουμάδες"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-r1",
+    "date": "2026-12-13",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-13-r30",
+    "date": "2026-12-13",
+    "time": "20:00",
+    "title": "Σςςς… άκου αυτή τη Σιωπηλή Νύχτα",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "Shhh… Listen to the Silent Night"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Σςςς… άκου αυτή τη Σιωπηλή Νύχτα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Σςςς… άκου αυτή τη Σιωπηλή Νύχτα"
+      ]
+    }
+  },
+  {
     "id": "2026-12-13-7",
     "date": "2026-12-13",
     "time": "21:00",
@@ -280,6 +2310,2246 @@
     }
   },
   {
+    "id": "2026-12-14-r70",
+    "date": "2026-12-14",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-r66",
+    "date": "2026-12-14",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-14-r1",
+    "date": "2026-12-14",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-r70",
+    "date": "2026-12-15",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-r66",
+    "date": "2026-12-15",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-r1",
+    "date": "2026-12-15",
+    "time": "11:00–23:00",
+    "title": "6.2mm – ΖΑΝΑΤ",
+    "venue": "Area#03, Wisedog",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ZANAT"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Area#03, Wisedog",
+        "",
+        "6.2mm – ΖΑΝΑΤ"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-r32",
+    "date": "2026-12-15",
+    "time": "12:00",
+    "title": "Φιλαρμονική Ορχήστρα",
+    "venue": "Ασκληπιού & Παπασταύρου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Municipal wind orchestra"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-r82",
+    "date": "2026-12-15",
+    "time": "18:30",
+    "title": "Συναυλία Συνόλου Πνευστών",
+    "venue": "Ασκληπιού & Παπασταύρου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Wind ensemble concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Συναυλία Συνόλου Πνευστών"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Συναυλία Συνόλου Πνευστών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-15-r33",
+    "date": "2026-12-15",
+    "time": "19:00",
+    "title": "Τραγουδάμε για την Αγάπη",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Τραγουδάμε για την Αγάπη"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Τραγουδάμε για την Αγάπη"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Τραγουδάμε για την Αγάπη"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-r70",
+    "date": "2026-12-16",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-r66",
+    "date": "2026-12-16",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-16-r83",
+    "date": "2026-12-16",
+    "time": "20:00",
+    "title": "Συναυλία Σχολής Παραδοσιακής Μουσικής",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "Traditional music concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Συναυλία Σχολής Παραδοσιακής Μουσικής"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Συναυλία Σχολής Παραδοσιακής Μουσικής"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-r70",
+    "date": "2026-12-17",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-r66",
+    "date": "2026-12-17",
+    "time": "11:00–13:00 / 18:00–21:00",
+    "title": "προσΦέρω",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Χατζηγιάννειο",
+        "",
+        "προσΦέρω"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-r67",
+    "date": "2026-12-17",
+    "time": "11:00–21:00",
+    "title": "Septima",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-r70",
+    "date": "2026-12-18",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-r67",
+    "date": "2026-12-18",
+    "time": "11:00–21:00",
+    "title": "Septima",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-r84",
+    "date": "2026-12-18",
+    "time": "17:00",
+    "title": "Συναυλία Σύγχρονου Ωδείου",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Χατζηγιάννειο",
+        "",
+        "Contemporary conservatory concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Χατζηγιάννειο",
+        "",
+        "Συναυλία Σύγχρονου Ωδείου"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Χατζηγιάννειο",
+        "",
+        "Συναυλία Σύγχρονου Ωδείου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-r85",
+    "date": "2026-12-18",
+    "time": "17:00",
+    "title": "Χριστουγεννιάτικη εκδήλωση Make-A-Wish",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Μύλος του Παππά",
+        "",
+        "Make-A-Wish Christmas event"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Μύλος του Παππά",
+        "",
+        "Χριστουγεννιάτικη εκδήλωση Make-A-Wish"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Μύλος του Παππά",
+        "",
+        "Χριστουγεννιάτικη εκδήλωση Make-A-Wish"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-r86",
+    "date": "2026-12-18",
+    "time": "19:30",
+    "title": "Συναυλία Συνόλου Πνευστών",
+    "venue": "Πεζόδρομος Κούμα",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Πεζόδρομος Κούμα",
+        "",
+        "Wind ensemble concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Πεζόδρομος Κούμα",
+        "",
+        "Συναυλία Συνόλου Πνευστών"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Πεζόδρομος Κούμα",
+        "",
+        "Συναυλία Συνόλου Πνευστών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r38",
+    "date": "2026-12-19",
+    "time": "10:00–22:00",
+    "title": "Gameathlon Larissa 2026",
+    "venue": "Κλειστό Γυμναστήριο Νεάπολης",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "Δωρεάν",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Κλειστό Γυμναστήριο Νεάπολης",
+        "Δωρεάν",
+        "Gameathlon Larissa 2026"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Κλειστό Γυμναστήριο Νεάπολης",
+        "Δωρεάν",
+        "Gameathlon Larissa 2026"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Κλειστό Γυμναστήριο Νεάπολης",
+        "Δωρεάν",
+        "Gameathlon Larissa 2026"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r70",
+    "date": "2026-12-19",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r67",
+    "date": "2026-12-19",
+    "time": "11:00–21:00",
+    "title": "Septima",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r36",
+    "date": "2026-12-19",
+    "time": "11:30",
+    "title": "Το Μαγικό Εργαστήρι των Ξωτικών",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Μύλος του Παππά",
+        "",
+        "Magic elves workshop (ages 3–10)"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Μύλος του Παππά",
+        "",
+        "Το Μαγικό Εργαστήρι των Ξωτικών"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Μύλος του Παππά",
+        "",
+        "Το Μαγικό Εργαστήρι των Ξωτικών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r87",
+    "date": "2026-12-19",
+    "time": "12:00",
+    "title": "Κάλαντα από όλη την Ελλάδα",
+    "venue": "Κούμα & Ρούζβελτ",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Κούμα & Ρούζβελτ",
+        "",
+        "Carols from across Greece"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Κούμα & Ρούζβελτ",
+        "",
+        "Κάλαντα από όλη την Ελλάδα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Κούμα & Ρούζβελτ",
+        "",
+        "Κάλαντα από όλη την Ελλάδα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r88",
+    "date": "2026-12-19",
+    "time": "12:00",
+    "title": "Χριστουγεννιάτικη εκδήλωση Εργαστηρίου Ζωής",
+    "venue": "Λογοτεχνική Γωνία",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Λογοτεχνική Γωνία",
+        "",
+        "Christmas community event"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Λογοτεχνική Γωνία",
+        "",
+        "Χριστουγεννιάτικη εκδήλωση Εργαστηρίου Ζωής"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Λογοτεχνική Γωνία",
+        "",
+        "Χριστουγεννιάτικη εκδήλωση Εργαστηρίου Ζωής"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r89",
+    "date": "2026-12-19",
+    "time": "17:30",
+    "title": "Πρόσεχε τι εύχεσαι",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Χατζηγιάννειο",
+        "",
+        "Be careful what you wish for"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Χατζηγιάννειο",
+        "",
+        "Πρόσεχε τι εύχεσαι"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "Χατζηγιάννειο",
+        "",
+        "Πρόσεχε τι εύχεσαι"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r37",
+    "date": "2026-12-19",
+    "time": "19:00",
+    "title": "Χριστούγεννα στη Μικρά Ασία",
+    "venue": "Πύργος Καραμίχου",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πύργος Καραμίχου",
+        "",
+        "Χριστούγεννα στη Μικρά Ασία"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πύργος Καραμίχου",
+        "",
+        "Χριστούγεννα στη Μικρά Ασία"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πύργος Καραμίχου",
+        "",
+        "Χριστούγεννα στη Μικρά Ασία"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r90",
+    "date": "2026-12-19",
+    "time": "20:30",
+    "title": "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "Larissa Symphony Orchestra concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r39",
+    "date": "2026-12-20",
+    "time": "10:00 / 12:00",
+    "title": "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια",
+    "venue": "Μουσείο Σιτηρών & Αλεύρων",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Μουσείο Σιτηρών & Αλεύρων",
+        "",
+        "Christmas at the museum (ages 6–12)"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Μουσείο Σιτηρών & Αλεύρων",
+        "",
+        "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Μουσείο Σιτηρών & Αλεύρων",
+        "",
+        "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r38",
+    "date": "2026-12-20",
+    "time": "10:00–22:00",
+    "title": "Gameathlon Larissa 2026",
+    "venue": "Κλειστό Γυμναστήριο Νεάπολης",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "Δωρεάν",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Κλειστό Γυμναστήριο Νεάπολης",
+        "Δωρεάν",
+        "Gameathlon Larissa 2026"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Κλειστό Γυμναστήριο Νεάπολης",
+        "Δωρεάν",
+        "Gameathlon Larissa 2026"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Κλειστό Γυμναστήριο Νεάπολης",
+        "Δωρεάν",
+        "Gameathlon Larissa 2026"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r70",
+    "date": "2026-12-20",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r91",
+    "date": "2026-12-20",
+    "time": "10:30",
+    "title": "Χριστουγεννιάτικη Μουσική Γιορτή",
+    "venue": "Πολιτιστικό Κέντρο Αγ. Κωνσταντίνου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Πολιτιστικό Κέντρο Αγ. Κωνσταντίνου",
+        "",
+        "Christmas music celebration"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Πολιτιστικό Κέντρο Αγ. Κωνσταντίνου",
+        "",
+        "Χριστουγεννιάτικη Μουσική Γιορτή"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Πολιτιστικό Κέντρο Αγ. Κωνσταντίνου",
+        "",
+        "Χριστουγεννιάτικη Μουσική Γιορτή"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r67",
+    "date": "2026-12-20",
+    "time": "11:00–21:00",
+    "title": "Septima",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r36",
+    "date": "2026-12-20",
+    "time": "11:30",
+    "title": "Το Μαγικό Εργαστήρι των Ξωτικών",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Μύλος του Παππά",
+        "",
+        "Magic elves workshop (ages 3–10)"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Μύλος του Παππά",
+        "",
+        "Το Μαγικό Εργαστήρι των Ξωτικών"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Μύλος του Παππά",
+        "",
+        "Το Μαγικό Εργαστήρι των Ξωτικών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r93",
+    "date": "2026-12-20",
+    "time": "12:00",
+    "title": "Μουσικές και παιδικές δράσεις",
+    "venue": "Πατρόκλου & Μ. Αλεξάνδρου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Πατρόκλου & Μ. Αλεξάνδρου",
+        "",
+        "Music and children’s activities"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Πατρόκλου & Μ. Αλεξάνδρου",
+        "",
+        "Μουσικές και παιδικές δράσεις"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Πατρόκλου & Μ. Αλεξάνδρου",
+        "",
+        "Μουσικές και παιδικές δράσεις"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r92",
+    "date": "2026-12-20",
+    "time": "12:00",
+    "title": "Φιλαρμονική Ορχήστρα",
+    "venue": "Πεζόδρομος Κούμα",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Πεζόδρομος Κούμα",
+        "",
+        "Municipal wind orchestra"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Πεζόδρομος Κούμα",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Πεζόδρομος Κούμα",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r40",
+    "date": "2026-12-20",
+    "time": "17:00",
+    "title": "Η Νύχτα των Ευχών",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Η Νύχτα των Ευχών"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Η Νύχτα των Ευχών"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Η Νύχτα των Ευχών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r94",
+    "date": "2026-12-20",
+    "time": "18:30",
+    "title": "Ο Μολυβένιος Στρατιώτης",
+    "venue": "Δημοτική Πινακοθήκη",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Δημοτική Πινακοθήκη",
+        "",
+        "The Steadfast Tin Soldier"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Δημοτική Πινακοθήκη",
+        "",
+        "Ο Μολυβένιος Στρατιώτης"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Δημοτική Πινακοθήκη",
+        "",
+        "Ο Μολυβένιος Στρατιώτης"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r90",
+    "date": "2026-12-20",
+    "time": "20:30",
+    "title": "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "Larissa Symphony Orchestra concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-r70",
+    "date": "2026-12-21",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-r67",
+    "date": "2026-12-21",
+    "time": "11:00–21:00",
+    "title": "Septima",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-r41",
+    "date": "2026-12-21",
+    "time": "17:00",
+    "title": "Χριστουγεννιάτικη Μουσική Εκδήλωση",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Χατζηγιάννειο",
+        "",
+        "Christmas music event"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Χατζηγιάννειο",
+        "",
+        "Χριστουγεννιάτικη Μουσική Εκδήλωση"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Χατζηγιάννειο",
+        "",
+        "Χριστουγεννιάτικη Μουσική Εκδήλωση"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-r42",
+    "date": "2026-12-21",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Θέατρο",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Θέατρο Κώστας Τσιάνος",
+        "",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Θέατρο Κώστας Τσιάνος",
+        "",
+        "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "Θέατρο Κώστας Τσιάνος",
+        "",
+        "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-r70",
+    "date": "2026-12-22",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-r67",
+    "date": "2026-12-22",
+    "time": "11:00–21:00",
+    "title": "Septima",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-r44",
+    "date": "2026-12-22",
+    "time": "18:00",
+    "title": "Ταξίδι στο φως των Χριστουγέννων",
+    "venue": "Πολιτιστικό Κέντρο",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πολιτιστικό Κέντρο",
+        "",
+        "Ταξίδι στο φως των Χριστουγέννων"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πολιτιστικό Κέντρο",
+        "",
+        "Ταξίδι στο φως των Χριστουγέννων"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πολιτιστικό Κέντρο",
+        "",
+        "Ταξίδι στο φως των Χριστουγέννων"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-r43",
+    "date": "2026-12-22",
+    "time": "19:00",
+    "title": "Christmas Cine Concert",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Χατζηγιάννειο",
+        "",
+        "Christmas Cine Concert"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Χατζηγιάννειο",
+        "",
+        "Christmas Cine Concert"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "Χατζηγιάννειο",
+        "",
+        "Christmas Cine Concert"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-r95",
+    "date": "2026-12-22",
+    "time": "19:30",
+    "title": "Flashback Group",
+    "venue": "Βενιζέλου & Ανδρούτσου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Βενιζέλου & Ανδρούτσου",
+        "",
+        "Flashback Group"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Βενιζέλου & Ανδρούτσου",
+        "",
+        "Flashback Group"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Βενιζέλου & Ανδρούτσου",
+        "",
+        "Flashback Group"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-r70",
+    "date": "2026-12-23",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-r67",
+    "date": "2026-12-23",
+    "time": "11:00–21:00",
+    "title": "Septima",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Εικαστικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "sq": [
+        "",
+        "Art",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ],
+      "ar": [
+        "",
+        "فن",
+        "Μύλος του Παππά",
+        "",
+        "Septima"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-r96",
+    "date": "2026-12-23",
+    "time": "17:00",
+    "title": "Χριστουγεννιάτικη Γιορτή Τμημάτων Αρμονίου",
+    "venue": "Χατζηγιάννειο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Χατζηγιάννειο",
+        "",
+        "Keyboard students Christmas concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Χατζηγιάννειο",
+        "",
+        "Χριστουγεννιάτικη Γιορτή Τμημάτων Αρμονίου"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Χατζηγιάννειο",
+        "",
+        "Χριστουγεννιάτικη Γιορτή Τμημάτων Αρμονίου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-r97",
+    "date": "2026-12-23",
+    "time": "18:00",
+    "title": "Μουσικές και παιδικές δράσεις",
+    "venue": "Ασκληπιού & Παπασταύρου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Music and children’s activities"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Μουσικές και παιδικές δράσεις"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Ασκληπιού & Παπασταύρου",
+        "",
+        "Μουσικές και παιδικές δράσεις"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-r98",
+    "date": "2026-12-23",
+    "time": "19:30",
+    "title": "Χαρπαντίδου / Μοχλούλης / Δημητρίου",
+    "venue": "Φρίξου & Δευκαλίωνος",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Φρίξου & Δευκαλίωνος",
+        "",
+        "Charpantidou / Mochloulis / Dimitriou"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Φρίξου & Δευκαλίωνος",
+        "",
+        "Χαρπαντίδου / Μοχλούλης / Δημητρίου"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Φρίξου & Δευκαλίωνος",
+        "",
+        "Χαρπαντίδου / Μοχλούλης / Δημητρίου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-r70",
+    "date": "2026-12-24",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-r47",
+    "date": "2026-12-24",
+    "time": "11:00",
+    "title": "Παιδικές χριστουγεννιάτικες δράσεις",
+    "venue": "Κεντρική Πλατεία",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Κεντρική Πλατεία",
+        "",
+        "Παιδικές χριστουγεννιάτικες δράσεις"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Κεντρική Πλατεία",
+        "",
+        "Παιδικές χριστουγεννιάτικες δράσεις"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Κεντρική Πλατεία",
+        "",
+        "Παιδικές χριστουγεννιάτικες δράσεις"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-r45",
+    "date": "2026-12-24",
+    "time": "12:00",
+    "title": "Κάλαντα – Φιλαρμονική",
+    "venue": "Εμπορικό κέντρο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Εμπορικό κέντρο",
+        "",
+        "Christmas carols"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Εμπορικό κέντρο",
+        "",
+        "Κάλαντα – Φιλαρμονική"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Εμπορικό κέντρο",
+        "",
+        "Κάλαντα – Φιλαρμονική"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-r46",
+    "date": "2026-12-24",
+    "time": "19:30",
+    "title": "Συμφωνική Ορχήστρα Junior, Χορωδία & Drone Show",
+    "venue": "Κεντρική Πλατεία",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Κεντρική Πλατεία",
+        "",
+        "Junior symphony, choir and drone show"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Κεντρική Πλατεία",
+        "",
+        "Συμφωνική Ορχήστρα Junior, Χορωδία & Drone Show"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Κεντρική Πλατεία",
+        "",
+        "Συμφωνική Ορχήστρα Junior, Χορωδία & Drone Show"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-r70",
+    "date": "2026-12-25",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-r70",
+    "date": "2026-12-26",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-r70",
+    "date": "2026-12-27",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-r49",
+    "date": "2026-12-27",
+    "time": "12:00",
+    "title": "Φιλαρμονική Ορχήστρα",
+    "venue": "Παπακυριαζή & Μ. Αλεξάνδρου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Παπακυριαζή & Μ. Αλεξάνδρου",
+        "",
+        "Municipal wind orchestra"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Παπακυριαζή & Μ. Αλεξάνδρου",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Παπακυριαζή & Μ. Αλεξάνδρου",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-r50",
+    "date": "2026-12-27",
+    "time": "16:00",
+    "title": "3ο Santa Walk",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "3ο Santa Walk"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "3ο Santa Walk"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "3ο Santa Walk"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-r99",
+    "date": "2026-12-27",
+    "time": "19:30",
+    "title": "Χαρπαντίδου / Μοχλούλης / Δημητρίου",
+    "venue": "Ρούζβελτ & Πατρόκλου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Ρούζβελτ & Πατρόκλου",
+        "",
+        "Charpantidou / Mochloulis / Dimitriou"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Ρούζβελτ & Πατρόκλου",
+        "",
+        "Χαρπαντίδου / Μοχλούλης / Δημητρίου"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Ρούζβελτ & Πατρόκλου",
+        "",
+        "Χαρπαντίδου / Μοχλούλης / Δημητρίου"
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-9",
     "date": "2026-12-27",
     "time": "",
@@ -311,6 +4581,636 @@
         "Circus Entertainment Hub",
         "",
         "Hidden In The Basement / Strafi / Sanoya"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-r70",
+    "date": "2026-12-28",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-r52",
+    "date": "2026-12-28",
+    "time": "11:00",
+    "title": "Τα Φάρσαλα τραγουδούν",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Τα Φάρσαλα τραγουδούν"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Τα Φάρσαλα τραγουδούν"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Τα Φάρσαλα τραγουδούν"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-r53",
+    "date": "2026-12-28",
+    "time": "18:00",
+    "title": "Αστροκιθαρίστες Νο 4",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Αστροκιθαρίστες Νο 4"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Αστροκιθαρίστες Νο 4"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Αστροκιθαρίστες Νο 4"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-r100",
+    "date": "2026-12-28",
+    "time": "18:00",
+    "title": "Μουσικές και παιδικές δράσεις",
+    "venue": "Ερμού & Βενιζέλου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Ερμού & Βενιζέλου",
+        "",
+        "Music and children’s activities"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Ερμού & Βενιζέλου",
+        "",
+        "Μουσικές και παιδικές δράσεις"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Ερμού & Βενιζέλου",
+        "",
+        "Μουσικές και παιδικές δράσεις"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-r51",
+    "date": "2026-12-28",
+    "time": "19:30",
+    "title": "Συναυλία Συνόλου Πνευστών",
+    "venue": "Κούμα – στοά Αστεριάδη",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Κούμα – στοά Αστεριάδη",
+        "",
+        "Wind ensemble concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Κούμα – στοά Αστεριάδη",
+        "",
+        "Συναυλία Συνόλου Πνευστών"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Κούμα – στοά Αστεριάδη",
+        "",
+        "Συναυλία Συνόλου Πνευστών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-r70",
+    "date": "2026-12-29",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-r55",
+    "date": "2026-12-29",
+    "time": "12:00",
+    "title": "Φιλαρμονική Ορχήστρα",
+    "venue": "Ερμού & Βενιζέλου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Ερμού & Βενιζέλου",
+        "",
+        "Municipal wind orchestra"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Ερμού & Βενιζέλου",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Ερμού & Βενιζέλου",
+        "",
+        "Φιλαρμονική Ορχήστρα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-r56",
+    "date": "2026-12-29",
+    "time": "19:00",
+    "title": "Χριστούγεννα… μόνος στο σπίτι",
+    "venue": "Πολιτιστικό Κέντρο",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Πολιτιστικό Κέντρο",
+        "",
+        "Χριστούγεννα… μόνος στο σπίτι"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Πολιτιστικό Κέντρο",
+        "",
+        "Χριστούγεννα… μόνος στο σπίτι"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "Πολιτιστικό Κέντρο",
+        "",
+        "Χριστούγεννα… μόνος στο σπίτι"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-r101",
+    "date": "2026-12-29",
+    "time": "19:30",
+    "title": "Cambos Jazz Trio",
+    "venue": "Πεζόδρομος Παπαναστασίου",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Πεζόδρομος Παπαναστασίου",
+        "",
+        "Cambos Jazz Trio"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Πεζόδρομος Παπαναστασίου",
+        "",
+        "Cambos Jazz Trio"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Πεζόδρομος Παπαναστασίου",
+        "",
+        "Cambos Jazz Trio"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-r70",
+    "date": "2026-12-30",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-r60",
+    "date": "2026-12-30",
+    "time": "17:30",
+    "title": "Αναβίωση εθίμου Εζ Βασίλι",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Αναβίωση εθίμου Εζ Βασίλι"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Αναβίωση εθίμου Εζ Βασίλι"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Αναβίωση εθίμου Εζ Βασίλι"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-r59",
+    "date": "2026-12-30",
+    "time": "17:30",
+    "title": "Χριστουγεννιάτικη Παραμυθοχώρα",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Φάρσαλα",
+        "",
+        "Χριστουγεννιάτικη Παραμυθοχώρα"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Φάρσαλα",
+        "",
+        "Χριστουγεννιάτικη Παραμυθοχώρα"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "Φάρσαλα",
+        "",
+        "Χριστουγεννιάτικη Παραμυθοχώρα"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-r102",
+    "date": "2026-12-30",
+    "time": "20:30",
+    "title": "Μία Γη, χίλιες ευχές",
+    "venue": "Δημοτικό Ωδείο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Δημοτικό Ωδείο",
+        "",
+        "One Earth, a thousand wishes"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Δημοτικό Ωδείο",
+        "",
+        "Μία Γη, χίλιες ευχές"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Δημοτικό Ωδείο",
+        "",
+        "Μία Γη, χίλιες ευχές"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-r58",
+    "date": "2026-12-30",
+    "time": "",
+    "title": "Εορταστική παρέλαση",
+    "venue": "Κέντρο πόλης",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Κέντρο πόλης",
+        "",
+        "Festive parade"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Κέντρο πόλης",
+        "",
+        "Εορταστική παρέλαση"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Κέντρο πόλης",
+        "",
+        "Εορταστική παρέλαση"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-r70",
+    "date": "2026-12-31",
+    "time": "10:00–22:00",
+    "title": "Μύλος των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mill of the Elves"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "Mulliri i kukudhëve"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Πάρκο Ματσόπουλου",
+        "",
+        "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-r61",
+    "date": "2026-12-31",
+    "time": "11:00",
+    "title": "Gkortsos and the Band",
+    "venue": "Φάρσαλα",
+    "town": "Φάρσαλα",
+    "description": "",
+    "tags": "Φεστιβάλ",
+    "price": "",
+    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "translations": {
+      "en": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Gkortsos and the Band"
+      ],
+      "sq": [
+        "",
+        "Festival",
+        "Φάρσαλα",
+        "",
+        "Gkortsos and the Band"
+      ],
+      "ar": [
+        "",
+        "مهرجان",
+        "Φάρσαλα",
+        "",
+        "Gkortsos and the Band"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-r103",
+    "date": "2026-12-31",
+    "time": "12:00",
+    "title": "Κάλαντα – Φιλαρμονική",
+    "venue": "Εμπορικό κέντρο",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Εμπορικό κέντρο",
+        "",
+        "Christmas carols"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Εμπορικό κέντρο",
+        "",
+        "Κάλαντα – Φιλαρμονική"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Εμπορικό κέντρο",
+        "",
+        "Κάλαντα – Φιλαρμονική"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-r104",
+    "date": "2026-12-31",
+    "time": "",
+    "title": "Αλλαγή χρόνου",
+    "venue": "Κεντρική Πλατεία",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Κεντρική Πλατεία",
+        "",
+        "New Year celebration"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Κεντρική Πλατεία",
+        "",
+        "Αλλαγή χρόνου"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Κεντρική Πλατεία",
+        "",
+        "Αλλαγή χρόνου"
       ]
     }
   }
