@@ -3708,6 +3708,41 @@
     }
   },
   {
+    "id": "2026-12-15-18grada-student-rempetiko",
+    "date": "2026-12-15",
+    "time": "20:30",
+    "title": "Φοιτητική ρεμπέτικη βραδιά",
+    "venue": "18γράδα",
+    "town": "Καρδίτσα",
+    "description": "Ζωντανή μουσική. Κρατήσεις στο 697 6555544.",
+    "tags": "Μουσική",
+    "price": "Φοιτητικές τιμές",
+    "url": "tel:+306976555544",
+    "translations": {
+      "en": [
+        "Live music. Book on 697 6555544.",
+        "Music",
+        "18 Grada",
+        "Student prices",
+        "Student rebetiko night"
+      ],
+      "sq": [
+        "Muzikë live. Rezervime në 697 6555544.",
+        "Muzikë",
+        "18 Grada",
+        "Çmime për studentët",
+        "Mbrëmje studentore me muzikë rebetiko"
+      ],
+      "ar": [
+        "موسيقى حية. للحجز اتصل على 697 6555544.",
+        "موسيقى",
+        "18 غرادا",
+        "أسعار للطلاب",
+        "أمسية طلابية لموسيقى الريبيتيكو"
+      ]
+    }
+  },
+  {
     "id": "2026-12-16-r70",
     "date": "2026-12-16",
     "time": "10:00–22:00",
@@ -3885,35 +3920,210 @@
   {
     "id": "2026-12-17-r67",
     "date": "2026-12-17",
-    "time": "11:00–21:00",
-    "title": "Septima",
+    "time": "11:00–21:30",
+    "title": "SEPTIMA · Χριστουγεννιάτικη Έκθεση Χειροποίητου Κοσμήματος και το Γούρι του 2027",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Εγκαίνια στις 19:00 με παρουσίαση του γουριού του 2027. Τμήμα Χειροποίητου Κοσμήματος των Λεσχών Πολιτισμού του Δήμου Λαρισαίων.",
     "tags": "Εικαστικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
     "translations": {
       "en": [
-        "",
+        "Opening at 19:00, with the presentation of the 2027 lucky charm. Organised by the Handmade Jewellery Department of the City of Larissa’s Cultural Clubs.",
         "Art",
         "Pappas Mill",
-        "",
-        "Septima"
+        "Free admission",
+        "SEPTIMA · Christmas exhibition of handmade jewellery and the 2027 lucky charm"
       ],
       "sq": [
-        "",
+        "Hapja në orën 19:00, me prezantimin e hajmalisë së vitit 2027. Organizuar nga Seksioni i Bizhuterive të Punuar me Dorë i Klubeve Kulturore të Bashkisë së Larisës.",
         "Art",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "Mulliri i Papas",
+        "Hyrja falas",
+        "SEPTIMA · Ekspozitë e Krishtlindjeve me bizhuteri të punuara me dorë dhe hajmalia e vitit 2027"
       ],
       "ar": [
-        "",
+        "الافتتاح الساعة 19:00، ويتخلله تقديم تميمة الحظ لعام 2027. ينظّم المعرض قسم المجوهرات المصنوعة يدوياً في النوادي الثقافية التابعة لبلدية لاريسا.",
         "فن",
-        "Μύλος του Παππά",
+        "طاحونة باباس",
+        "الدخول مجاني",
+        "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-smouth-ecologies-of-care",
+    "date": "2026-12-17",
+    "time": "17:30",
+    "title": "Ecologies of Care · ΣΜουΘ",
+    "venue": "Flow, Όσσης 3",
+    "town": "Λάρισα",
+    "description": "Παρουσίαση του έργου για τη φροντίδα στην κοινότητα. Δήλωση συμμετοχής μέσω του συνδέσμου στο προφίλ του ΣΜουΘ.",
+    "tags": "Ομιλίες",
+    "price": "Δωρεάν",
+    "url": "https://www.instagram.com/synergyofmusictheatre/",
+    "translations": {
+      "en": [
+        "Presentation on care in the community. Register via the link in SMouTh’s profile.",
+        "Talks",
+        "Flow, 3 Ossis Street",
+        "Free",
+        "Ecologies of Care · SMouTh"
+      ],
+      "sq": [
+        "Prezantim për kujdesin në komunitet. Regjistrimi nëpërmjet lidhjes në profilin e SMouTh.",
+        "Biseda",
+        "Flow, rruga Ossis 3",
+        "Falas",
+        "Ecologies of Care · SMouTh"
+      ],
+      "ar": [
+        "عرض عن الرعاية في المجتمع. التسجيل عبر الرابط في الملف الشخصي لـ SMouTh.",
+        "ندوات",
+        "Flow، شارع أوسيس 3",
+        "مجاناً",
+        "Ecologies of Care · SMouTh"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-pedal-ploumpo-malamo",
+    "date": "2026-12-17",
+    "time": "18:00–19:00",
+    "title": "Η Πλουμπώ και η Μαλάμω",
+    "venue": "Σπιτάκι εργαστηρίων · Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "description": "Αφήγηση παραμυθιού και δημιουργικό εργαστήρι για παιδιά 5–10 ετών. Απαραίτητη κράτηση.",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "url": "https://www.karditsa-pedals.gr/activities/i-ploympo-kai-i-malamo",
+    "translations": {
+      "en": [
+        "Storytelling and a creative workshop for children aged 5–10. Booking required.",
+        "Children",
+        "Workshop hut · Christmas Pedal",
+        "Free",
+        "Ploumpo and Malamo"
+      ],
+      "sq": [
+        "Tregim përrallash dhe punëtori krijuese për fëmijë 5–10 vjeç. Rezervimi është i detyrueshëm.",
+        "Fëmijë",
+        "Shtëpiza e punëtorive · Pedal i Krishtlindjeve",
+        "Falas",
+        "Ploumpo dhe Malamo"
+      ],
+      "ar": [
+        "حكاية وورشة إبداعية للأطفال من 5 إلى 10 سنوات. الحجز مطلوب.",
+        "أطفال",
+        "كوخ الورش · مهرجان كريسماس بيدال",
+        "مجاناً",
+        "بلومبو ومالامو"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-17-smouth-vevilonia",
+    "date": "2026-12-17",
+    "time": "21:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-daskalakis",
+    "date": "2026-12-18",
+    "time": "09:00–13:30 / 17:30–20:30",
+    "title": "Στέφανος Δασκαλάκης · Ζωγραφική 1993–2026",
+    "venue": "Στέγη Τέχνης & Πολιτισμού Ιδρύματος Μακρή",
+    "town": "Τρίκαλα",
+    "tags": "Εικαστικά",
+    "url": "https://www.trikalaidees.gr/o-stefanos-daskalakis-sta-trikala-mia-simantiki-ekthesi-zografikis-egkainiazei-ton-politistiko-thesmo-gefyres-7-noemvriou-2026-7-martiou-2027/",
+    "price": "Δωρεάν",
+    "description": "Αναδρομική έκθεση ζωγραφικής του Στέφανου Δασκαλάκη στο Ίδρυμα Μακρή.",
+    "translations": {
+      "en": [
+        "A retrospective of Stefanos Daskalakis’s paintings at the Makris Foundation.",
+        "Art",
+        "Makris Foundation Arts and Culture Centre",
+        "Free",
+        "Stefanos Daskalakis · Paintings 1993–2026"
+      ],
+      "sq": [
+        "Retrospektivë e pikturave të Stefanos Daskalakis në Fondacionin Makris.",
+        "Arte pamore",
+        "Qendra e Artit dhe Kulturës e Fondacionit Makris",
+        "Falas",
+        "Stefanos Daskalakis · Piktura 1993–2026"
+      ],
+      "ar": [
+        "معرض استعادي للوحات ستيفانوس داسكالاكيس في مؤسسة ماكريس.",
+        "فنون بصرية",
+        "مركز الفنون والثقافة بمؤسسة ماكريس",
+        "مجاناً",
+        "ستيفانوس داسكالاكيس · لوحات 1993–2026"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-diacheiros",
+    "date": "2026-12-18",
+    "time": "09:00–15:00 / 18:00–21:00",
+    "title": "Δια Χειρός",
+    "venue": "Παλαιό Διοικητήριο Φυλακών",
+    "town": "Τρίκαλα",
+    "tags": "Εικαστικά",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/εγκαίνια-με-επιτυχία-για-τη-χριστουγε/",
+    "price": "",
+    "description": "Χειροποίητα έργα του Συλλόγου Τρικαλινών Ζωγράφων. Τελευταία ημέρα στις 20/12.",
+    "translations": {
+      "en": [
+        "Handmade works by the Trikala Painters’ Association. Closes 20 December.",
+        "Art",
+        "Former prison administration building",
         "",
-        "Septima"
+        "By Hand"
+      ],
+      "sq": [
+        "Punime me dorë nga Shoqata e Piktorëve të Trikalës. Mbyllet më 20 dhjetor.",
+        "Arte pamore",
+        "Ish-ndërtesa e administratës së burgut",
+        "",
+        "Me dorë"
+      ],
+      "ar": [
+        "أعمال يدوية لجمعية رسامي تريكالا. يختتم المعرض في 20 ديسمبر.",
+        "فنون بصرية",
+        "مبنى إدارة السجن السابق",
+        "",
+        "صُنع باليد"
       ]
     }
   },
@@ -3955,84 +4165,84 @@
   {
     "id": "2026-12-18-r67",
     "date": "2026-12-18",
-    "time": "11:00–21:00",
-    "title": "Septima",
+    "time": "11:00–21:30",
+    "title": "SEPTIMA · Χριστουγεννιάτικη Έκθεση Χειροποίητου Κοσμήματος και το Γούρι του 2027",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Τμήμα Χειροποίητου Κοσμήματος των Λεσχών Πολιτισμού του Δήμου Λαρισαίων.",
     "tags": "Εικαστικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
     "translations": {
       "en": [
-        "",
+        "Organised by the Handmade Jewellery Department of the City of Larissa’s Cultural Clubs.",
         "Art",
         "Pappas Mill",
-        "",
-        "Septima"
+        "Free admission",
+        "SEPTIMA · Christmas exhibition of handmade jewellery and the 2027 lucky charm"
       ],
       "sq": [
-        "",
+        "Organizuar nga Seksioni i Bizhuterive të Punuar me Dorë i Klubeve Kulturore të Bashkisë së Larisës.",
         "Art",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "Mulliri i Papas",
+        "Hyrja falas",
+        "SEPTIMA · Ekspozitë e Krishtlindjeve me bizhuteri të punuara me dorë dhe hajmalia e vitit 2027"
       ],
       "ar": [
-        "",
+        "ينظّم المعرض قسم المجوهرات المصنوعة يدوياً في النوادي الثقافية التابعة لبلدية لاريسا.",
         "فن",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "طاحونة باباس",
+        "الدخول مجاني",
+        "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
       ]
     }
   },
   {
-    "id": "2026-12-18-r84",
+    "id": "2026-12-18-paradosi",
     "date": "2026-12-18",
-    "time": "17:00",
-    "title": "Συναυλία Σύγχρονου Ωδείου",
-    "venue": "Χατζηγιάννειο",
-    "town": "Λάρισα",
-    "description": "",
-    "tags": "Μουσική",
+    "time": "14:30",
+    "title": "Ημέρες Παράδοσης",
+    "venue": "Μύλος των Ξωτικών, Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/με-1-720-χορευτές-και-68-συλλόγους-οι-φετινές/",
     "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "description": "Διαδοχικές εμφανίσεις χορευτικών ομάδων στον Μύλο των Ξωτικών. Αναγράφεται η πρώτη εμφάνιση της ημέρας.",
     "translations": {
       "en": [
+        "Traditional dance groups perform throughout the day. The time shown is the first performance.",
+        "Dance",
+        "Mill of the Elves, Matsopoulos Park",
         "",
-        "Music",
-        "Hatzigianneio Cultural Centre",
-        "",
-        "Contemporary conservatory concert"
+        "Days of Tradition"
       ],
       "sq": [
+        "Grupe vallesh tradicionale shfaqen gjatë ditës. Ora tregon fillimin e shfaqjes së parë.",
+        "Vallëzim",
+        "Mulliri i kukudhëve, Parku Matsopoulos",
         "",
-        "Muzikë",
-        "Χατζηγιάννειο",
-        "",
-        "Συναυλία Σύγχρονου Ωδείου"
+        "Ditët e traditës"
       ],
       "ar": [
+        "تقدم فرق الرقص الشعبي عروضاً متتالية. الوقت المذكور هو موعد العرض الأول.",
+        "رقص",
+        "طاحونة الجان، متنزه ماتسوبولوس",
         "",
-        "موسيقى",
-        "Χατζηγιάννειο",
-        "",
-        "Συναυλία Σύγχρονου Ωδείου"
+        "أيام التراث"
       ]
     }
   },
   {
     "id": "2026-12-18-r85",
     "date": "2026-12-18",
-    "time": "17:00",
+    "time": "19:00",
     "title": "Χριστουγεννιάτικη εκδήλωση Make-A-Wish",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
     "description": "",
     "tags": "Μουσική",
     "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "url": "https://www.larissa.gov.gr/se-giortinous-rythmous-i-larisa-me-tin-apopsini-synavlia-tis-sol-junior-synechizetai-to-plousio-christougenniatiko-programma-ekdiloseon-tou-dimou-larisaion/",
     "translations": {
       "en": [
         "",
@@ -4054,6 +4264,76 @@
         "Μύλος του Παππά",
         "",
         "Χριστουγεννιάτικη εκδήλωση Make-A-Wish"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-kileler-rempetiko",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "title": "Ρεμπέτικο γλέντι",
+    "venue": "Κοινωνικό Κέντρο Κιλελέρ, Τζαβέλλα 83",
+    "town": "Λάρισα",
+    "description": "Οι πόρτες ανοίγουν στις 19:00. Πληροφορίες στο προφίλ του Κοινωνικού Κέντρου Κιλελέρ.",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.instagram.com/kileler.r/",
+    "translations": {
+      "en": [
+        "Doors open at 19:00. Details on the Kileler Social Centre profile.",
+        "Music",
+        "Kileler Social Centre, 83 Tzavella Street",
+        "",
+        "Rebetiko night"
+      ],
+      "sq": [
+        "Dyert hapen në orën 19:00. Hollësi në profilin e Qendrës Sociale Kileler.",
+        "Muzikë",
+        "Qendra Sociale Kileler, rruga Tzavella 83",
+        "",
+        "Mbrëmje me muzikë rebetiko"
+      ],
+      "ar": [
+        "تفتح الأبواب الساعة 19:00. التفاصيل في الملف الشخصي لمركز كيليلر الاجتماعي.",
+        "موسيقى",
+        "مركز كيليلر الاجتماعي، شارع تزافيلا 83",
+        "",
+        "أمسية موسيقى الريبيتيكو"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-pedal-polyfoniko",
+    "date": "2026-12-18",
+    "time": "19:00–22:00",
+    "title": "Χριστουγεννιάτικες μελωδίες από το Πολυφωνικό Ωδείο Καρδίτσας",
+    "venue": "Κεντρική Πλατεία Ελευθερίας",
+    "town": "Καρδίτσα",
+    "description": "Συναυλία στο πλαίσιο του φεστιβάλ Χριστουγεννιάτικα Pedal.",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenniatikes-melodies-apo-to-polyfoniko-odeio-karditsas",
+    "translations": {
+      "en": [
+        "Concert in the Christmas Pedal programme.",
+        "Music",
+        "Central Eleftherias Square",
+        "Free",
+        "Christmas melodies from the Polyphonic Conservatory of Karditsa"
+      ],
+      "sq": [
+        "Koncert në programin Pedal i Krishtlindjeve.",
+        "Muzikë",
+        "Sheshi qendror Eleftherias",
+        "Falas",
+        "Melodi të Krishtlindjeve nga Konservatori Polifonik i Kardicës"
+      ],
+      "ar": [
+        "حفل ضمن برنامج مهرجان كريسماس بيدال.",
+        "موسيقى",
+        "ساحة إلفثيرياس المركزية",
+        "مجاناً",
+        "ألحان عيد الميلاد من معهد كارديتسا للموسيقى متعددة الأصوات"
       ]
     }
   },
@@ -4093,37 +4373,142 @@
     }
   },
   {
-    "id": "2026-12-19-r38",
-    "date": "2026-12-19",
-    "time": "10:00–22:00",
-    "title": "Gameathlon Larissa 2026",
-    "venue": "Κλειστό Γυμναστήριο Νεάπολης",
+    "id": "2026-12-18-r84",
+    "date": "2026-12-18",
+    "time": "21:00",
+    "title": "Συναυλία Σύγχρονου Ωδείου",
+    "venue": "Χατζηγιάννειο",
     "town": "Λάρισα",
     "description": "",
-    "tags": "Εικαστικά",
-    "price": "Δωρεάν",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.larissa.gov.gr/se-giortinous-rythmous-i-larisa-me-tin-apopsini-synavlia-tis-sol-junior-synechizetai-to-plousio-christougenniatiko-programma-ekdiloseon-tou-dimou-larisaion/",
     "translations": {
       "en": [
         "",
-        "Art",
-        "Neapoli Indoor Arena",
-        "Δωρεάν",
-        "Gameathlon Larissa 2026"
+        "Music",
+        "Hatzigianneio Cultural Centre",
+        "",
+        "Contemporary conservatory concert"
       ],
       "sq": [
         "",
-        "Art",
-        "Κλειστό Γυμναστήριο Νεάπολης",
-        "Δωρεάν",
-        "Gameathlon Larissa 2026"
+        "Muzikë",
+        "Χατζηγιάννειο",
+        "",
+        "Συναυλία Σύγχρονου Ωδείου"
       ],
       "ar": [
         "",
-        "فن",
-        "Κλειστό Γυμναστήριο Νεάπολης",
-        "Δωρεάν",
-        "Gameathlon Larissa 2026"
+        "موسيقى",
+        "Χατζηγιάννειο",
+        "",
+        "Συναυλία Σύγχρονου Ωδείου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-smouth-vevilonia",
+    "date": "2026-12-18",
+    "time": "21:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-diacheiros",
+    "date": "2026-12-19",
+    "time": "09:00–15:00 / 18:00–21:00",
+    "title": "Δια Χειρός",
+    "venue": "Παλαιό Διοικητήριο Φυλακών",
+    "town": "Τρίκαλα",
+    "tags": "Εικαστικά",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/εγκαίνια-με-επιτυχία-για-τη-χριστουγε/",
+    "price": "",
+    "description": "Χειροποίητα έργα του Συλλόγου Τρικαλινών Ζωγράφων. Τελευταία ημέρα στις 20/12.",
+    "translations": {
+      "en": [
+        "Handmade works by the Trikala Painters’ Association. Closes 20 December.",
+        "Art",
+        "Former prison administration building",
+        "",
+        "By Hand"
+      ],
+      "sq": [
+        "Punime me dorë nga Shoqata e Piktorëve të Trikalës. Mbyllet më 20 dhjetor.",
+        "Arte pamore",
+        "Ish-ndërtesa e administratës së burgut",
+        "",
+        "Me dorë"
+      ],
+      "ar": [
+        "أعمال يدوية لجمعية رسامي تريكالا. يختتم المعرض في 20 ديسمبر.",
+        "فنون بصرية",
+        "مبنى إدارة السجن السابق",
+        "",
+        "صُنع باليد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-r38",
+    "date": "2026-12-19",
+    "time": "10:00–22:00",
+    "title": "Gameathlon Larissa 2026 · Pop Art & Τεχνολογία",
+    "venue": "Κλειστό Γυμναστήριο Νεάπολης",
+    "town": "Λάρισα",
+    "description": "Η δημοτική ανακοίνωση αναφέρει δωρεάν έκθεση Pop Art και τεχνολογίας. Η γενική είσοδος στο Gameathlon πωλείται χωριστά.",
+    "tags": "Εικαστικά",
+    "price": "Δωρεάν έκθεση · γενική είσοδος 10 € ανά ημέρα",
+    "url": "https://www.more.com/gr-el/tickets/happenings/festival/gameathlon-larissa-2026/",
+    "translations": {
+      "en": [
+        "The city lists the pop art and technology exhibition as free. Gameathlon general admission is ticketed separately.",
+        "Art",
+        "Neapoli Indoor Arena",
+        "Free exhibition · €10 general admission per day",
+        "Gameathlon Larissa · Pop Art and Technology"
+      ],
+      "sq": [
+        "Bashkia njofton hyrje falas për ekspozitën e artit pop dhe teknologjisë. Hyrja e përgjithshme në Gameathlon ka biletë më vete.",
+        "Arte pamore",
+        "Pallati i sportit Neapoli",
+        "Ekspozitë falas · hyrja e përgjithshme 10 € në ditë",
+        "Gameathlon Larisa · Art pop dhe teknologji"
+      ],
+      "ar": [
+        "تعلن البلدية عن معرض مجاني لفن البوب والتكنولوجيا. الدخول العام إلى Gameathlon بتذكرة منفصلة.",
+        "فنون بصرية",
+        "صالة نيابولي الرياضية",
+        "المعرض مجاني · الدخول العام 10 € يومياً",
+        "Gameathlon لاريسا · فن البوب والتكنولوجيا"
       ]
     }
   },
@@ -4165,35 +4550,70 @@
   {
     "id": "2026-12-19-r67",
     "date": "2026-12-19",
-    "time": "11:00–21:00",
-    "title": "Septima",
+    "time": "11:00–21:30",
+    "title": "SEPTIMA · Χριστουγεννιάτικη Έκθεση Χειροποίητου Κοσμήματος και το Γούρι του 2027",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Τμήμα Χειροποίητου Κοσμήματος των Λεσχών Πολιτισμού του Δήμου Λαρισαίων.",
     "tags": "Εικαστικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
     "translations": {
       "en": [
-        "",
+        "Organised by the Handmade Jewellery Department of the City of Larissa’s Cultural Clubs.",
         "Art",
         "Pappas Mill",
-        "",
-        "Septima"
+        "Free admission",
+        "SEPTIMA · Christmas exhibition of handmade jewellery and the 2027 lucky charm"
       ],
       "sq": [
-        "",
+        "Organizuar nga Seksioni i Bizhuterive të Punuar me Dorë i Klubeve Kulturore të Bashkisë së Larisës.",
         "Art",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "Mulliri i Papas",
+        "Hyrja falas",
+        "SEPTIMA · Ekspozitë e Krishtlindjeve me bizhuteri të punuara me dorë dhe hajmalia e vitit 2027"
       ],
       "ar": [
-        "",
+        "ينظّم المعرض قسم المجوهرات المصنوعة يدوياً في النوادي الثقافية التابعة لبلدية لاريسا.",
         "فن",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "طاحونة باباس",
+        "الدخول مجاني",
+        "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-daskalakis",
+    "date": "2026-12-19",
+    "time": "11:00–13:30",
+    "title": "Στέφανος Δασκαλάκης · Ζωγραφική 1993–2026",
+    "venue": "Στέγη Τέχνης & Πολιτισμού Ιδρύματος Μακρή",
+    "town": "Τρίκαλα",
+    "tags": "Εικαστικά",
+    "url": "https://www.trikalaidees.gr/o-stefanos-daskalakis-sta-trikala-mia-simantiki-ekthesi-zografikis-egkainiazei-ton-politistiko-thesmo-gefyres-7-noemvriou-2026-7-martiou-2027/",
+    "price": "Δωρεάν",
+    "description": "Αναδρομική έκθεση ζωγραφικής του Στέφανου Δασκαλάκη στο Ίδρυμα Μακρή.",
+    "translations": {
+      "en": [
+        "A retrospective of Stefanos Daskalakis’s paintings at the Makris Foundation.",
+        "Art",
+        "Makris Foundation Arts and Culture Centre",
+        "Free",
+        "Stefanos Daskalakis · Paintings 1993–2026"
+      ],
+      "sq": [
+        "Retrospektivë e pikturave të Stefanos Daskalakis në Fondacionin Makris.",
+        "Arte pamore",
+        "Qendra e Artit dhe Kulturës e Fondacionit Makris",
+        "Falas",
+        "Stefanos Daskalakis · Piktura 1993–2026"
+      ],
+      "ar": [
+        "معرض استعادي للوحات ستيفانوس داسكالاكيس في مؤسسة ماكريس.",
+        "فنون بصرية",
+        "مركز الفنون والثقافة بمؤسسة ماكريس",
+        "مجاناً",
+        "ستيفانوس داسكالاكيس · لوحات 1993–2026"
       ]
     }
   },
@@ -4229,6 +4649,41 @@
         "Μύλος του Παππά",
         "",
         "Το Μαγικό Εργαστήρι των Ξωτικών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-paradosi",
+    "date": "2026-12-19",
+    "time": "11:30",
+    "title": "Ημέρες Παράδοσης",
+    "venue": "Μύλος των Ξωτικών, Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/με-1-720-χορευτές-και-68-συλλόγους-οι-φετινές/",
+    "price": "",
+    "description": "Διαδοχικές εμφανίσεις χορευτικών ομάδων στον Μύλο των Ξωτικών. Αναγράφεται η πρώτη εμφάνιση της ημέρας.",
+    "translations": {
+      "en": [
+        "Traditional dance groups perform throughout the day. The time shown is the first performance.",
+        "Dance",
+        "Mill of the Elves, Matsopoulos Park",
+        "",
+        "Days of Tradition"
+      ],
+      "sq": [
+        "Grupe vallesh tradicionale shfaqen gjatë ditës. Ora tregon fillimin e shfaqjes së parë.",
+        "Vallëzim",
+        "Mulliri i kukudhëve, Parku Matsopoulos",
+        "",
+        "Ditët e traditës"
+      ],
+      "ar": [
+        "تقدم فرق الرقص الشعبي عروضاً متتالية. الوقت المذكور هو موعد العرض الأول.",
+        "رقص",
+        "طاحونة الجان، متنزه ماتسوبولوس",
+        "",
+        "أيام التراث"
       ]
     }
   },
@@ -4303,6 +4758,41 @@
     }
   },
   {
+    "id": "2026-12-19-septima-paidiko-ergastiri",
+    "date": "2026-12-19",
+    "time": "17:00–19:00",
+    "title": "SEPTIMA · Παιδικό εργαστήρι δημιουργίας γουριού",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "Δημιουργία βραχιολιού-γουριού SEPTIMA για παιδιά έως 15 ετών. Απαραίτητη κράτηση στο 6936 653052 (Βίλμα Βαλάση).",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
+    "translations": {
+      "en": [
+        "Make a SEPTIMA lucky-charm bracelet. For children up to age 15. Booking required on 6936 653052 (Vilma Valasi).",
+        "Children",
+        "Pappas Mill",
+        "Free",
+        "SEPTIMA · Lucky-charm bracelet workshop for children"
+      ],
+      "sq": [
+        "Punoni një byzylyk me hajmali SEPTIMA. Për fëmijë deri në 15 vjeç. Rezervimi është i detyrueshëm në 6936 653052 (Vilma Valasi).",
+        "Fëmijë",
+        "Mulliri i Papas",
+        "Falas",
+        "SEPTIMA · Punëtori për fëmijë për të krijuar byzylykë me hajmali"
+      ],
+      "ar": [
+        "يصنع الأطفال سواراً يحمل تميمة الحظ SEPTIMA. للأطفال حتى سن 15 عاماً. الحجز مطلوب على الرقم 6936 653052 (فيلما فالاسي).",
+        "أطفال",
+        "طاحونة باباس",
+        "مجاناً",
+        "SEPTIMA · ورشة للأطفال لصنع سوار بتميمة حظ"
+      ]
+    }
+  },
+  {
     "id": "2026-12-19-r89",
     "date": "2026-12-19",
     "time": "17:30",
@@ -4334,6 +4824,76 @@
         "Χατζηγιάννειο",
         "",
         "Πρόσεχε τι εύχεσαι"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-vasili",
+    "date": "2026-12-19",
+    "time": "18:00",
+    "title": "Άναμμα χριστουγεννιάτικου δέντρου με τους Αστροκιθαρίστες Νο 4",
+    "venue": "Βασιλί Φαρσάλων",
+    "town": "Φάρσαλα",
+    "tags": "Μουσική",
+    "url": "https://farsalapress.gr/i-christ%CE%AFna-s%CE%AClti-an%CE%ACvei-to-christougen/",
+    "price": "",
+    "description": "Μαθητές της Δημοτικής Μουσικής Σχολής παίζουν στο άναμμα του δέντρου.",
+    "translations": {
+      "en": [
+        "Municipal music school performers play at the village tree lighting.",
+        "Music",
+        "Vasili village, Farsala",
+        "",
+        "Christmas tree lighting with Astrokitharistes No. 4"
+      ],
+      "sq": [
+        "Muzikantë nga shkolla bashkiake luajnë në ndezjen e pemës së fshatit.",
+        "Muzikë",
+        "Fshati Vasili, Farsalë",
+        "",
+        "Ndezja e pemës së Krishtlindjeve me Astrokitharistes nr. 4"
+      ],
+      "ar": [
+        "يعزف موسيقيون من المدرسة البلدية في احتفال إضاءة شجرة القرية.",
+        "موسيقى",
+        "قرية فاسيلي، فارسالا",
+        "",
+        "إضاءة شجرة عيد الميلاد مع فرقة أستروكيثاريستس رقم 4"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-vivaldi",
+    "date": "2026-12-19",
+    "time": "18:00",
+    "title": "Candlelight · Οι Τέσσερις Εποχές του Βιβάλντι",
+    "venue": "Δημοτική Πινακοθήκη · Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "url": "https://feverup.com/m/784467",
+    "price": "από 23 €",
+    "description": "Κουαρτέτο Thessalic. Κουαρτέτο εγχόρδων παίζει τις Τέσσερις Εποχές. Από 8 ετών, κάτω των 16 με ενήλικα.",
+    "translations": {
+      "en": [
+        "Thessalic Quartet. String quartet performance of The Four Seasons. Ages 8+, under 16s with an adult.",
+        "Music",
+        "Municipal Art Gallery, Katsigras Museum",
+        "from 23 €",
+        "Candlelight · Vivaldi · The Four Seasons"
+      ],
+      "sq": [
+        "Kuarteti Thessalic. Kuartet harqesh interpreton Katër stinët. Nga 8 vjeç, nën 16 vjeç me një të rritur.",
+        "Muzikë",
+        "Pinakoteka bashkiake, Muzeu Katsigras",
+        "nga 23 €",
+        "Candlelight · Vivaldi · Katër stinët"
+      ],
+      "ar": [
+        "رباعية ثيساليك. يعزف رباعي وتري الفصول الأربعة. من سن 8 سنوات، ودون 16 برفقة بالغ.",
+        "موسيقى",
+        "متحف كاتسيغراس للفنون",
+        "ابتداءً من 23 €",
+        "Candlelight · فيفالدي · الفصول الأربعة"
       ]
     }
   },
@@ -4373,6 +4933,41 @@
     }
   },
   {
+    "id": "2026-12-19-smouth-vevilonia",
+    "date": "2026-12-19",
+    "time": "20:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
     "id": "2026-12-19-r90",
     "date": "2026-12-19",
     "time": "20:30",
@@ -4408,37 +5003,107 @@
     }
   },
   {
-    "id": "2026-12-20-r39",
-    "date": "2026-12-20",
-    "time": "10:00 / 12:00",
-    "title": "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια",
-    "venue": "Μουσείο Σιτηρών & Αλεύρων",
+    "id": "2026-12-19-jackson",
+    "date": "2026-12-19",
+    "time": "20:30",
+    "title": "Candlelight · Αφιέρωμα στον Michael Jackson",
+    "venue": "Δημοτική Πινακοθήκη · Μουσείο Κατσίγρα",
     "town": "Λάρισα",
-    "description": "",
-    "tags": "Παιδικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "tags": "Μουσική",
+    "url": "https://feverup.com/m/784468",
+    "price": "από 26,50 €",
+    "description": "Κουαρτέτο Thessalic. Μουσική του Michael Jackson σε διασκευές για έγχορδα. Από 8 ετών, κάτω των 16 με ενήλικα.",
     "translations": {
       "en": [
-        "",
-        "Children",
-        "Museum of Grain and Flour",
-        "",
-        "Christmas at the museum (ages 6–12)"
+        "Thessalic Quartet. Michael Jackson songs arranged for strings. Ages 8+, under 16s with an adult.",
+        "Music",
+        "Municipal Art Gallery, Katsigras Museum",
+        "from 26,50 €",
+        "Candlelight · Michael Jackson tribute"
       ],
       "sq": [
-        "",
-        "Fëmijë",
-        "Μουσείο Σιτηρών & Αλεύρων",
-        "",
-        "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια"
+        "Kuarteti Thessalic. Këngë të Michael Jackson të përshtatura për harqe. Nga 8 vjeç, nën 16 vjeç me një të rritur.",
+        "Muzikë",
+        "Pinakoteka bashkiake, Muzeu Katsigras",
+        "nga 26,50 €",
+        "Candlelight · Homazh për Michael Jackson"
       ],
       "ar": [
+        "رباعية ثيساليك. أغان لمايكل جاكسون بتوزيع وتري. من سن 8 سنوات، ودون 16 برفقة بالغ.",
+        "موسيقى",
+        "متحف كاتسيغراس للفنون",
+        "ابتداءً من 26,50 €",
+        "Candlelight · تحية إلى مايكل جاكسون"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-diacheiros",
+    "date": "2026-12-20",
+    "time": "09:00–15:00 / 18:00–21:00",
+    "title": "Δια Χειρός",
+    "venue": "Παλαιό Διοικητήριο Φυλακών",
+    "town": "Τρίκαλα",
+    "tags": "Εικαστικά",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/εγκαίνια-με-επιτυχία-για-τη-χριστουγε/",
+    "price": "",
+    "description": "Χειροποίητα έργα του Συλλόγου Τρικαλινών Ζωγράφων. Τελευταία ημέρα στις 20/12.",
+    "translations": {
+      "en": [
+        "Handmade works by the Trikala Painters’ Association. Closes 20 December.",
+        "Art",
+        "Former prison administration building",
         "",
-        "أطفال",
-        "Μουσείο Σιτηρών & Αλεύρων",
+        "By Hand"
+      ],
+      "sq": [
+        "Punime me dorë nga Shoqata e Piktorëve të Trikalës. Mbyllet më 20 dhjetor.",
+        "Arte pamore",
+        "Ish-ndërtesa e administratës së burgut",
         "",
-        "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια"
+        "Me dorë"
+      ],
+      "ar": [
+        "أعمال يدوية لجمعية رسامي تريكالا. يختتم المعرض في 20 ديسمبر.",
+        "فنون بصرية",
+        "مبنى إدارة السجن السابق",
+        "",
+        "صُنع باليد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r39",
+    "date": "2026-12-20",
+    "time": "10:00–11:30",
+    "title": "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια · με γονείς",
+    "venue": "Μουσείο Σιτηρών & Αλεύρων",
+    "town": "Λάρισα",
+    "description": "Παιδιά 6–12 ετών με γονείς λύνουν γρίφους και φτιάχνουν στολίδια. Κράτηση στο 2410 530083.",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "url": "https://www.larissa.gov.gr/events/christougenna-sto-mouseio-ethima-grifoi-kai-stolidia/",
+    "translations": {
+      "en": [
+        "Parents and children aged 6–12 solve puzzles and make ornaments. Booking required on 2410 530083.",
+        "Children",
+        "Museum of Grain and Flour",
+        "Free",
+        "Christmas at the Museum · with parents"
+      ],
+      "sq": [
+        "Prindërit dhe fëmijët 6–12 vjeç zgjidhin gjëegjëza dhe bëjnë zbukurime. Rezervimi në 2410 530083 është i detyrueshëm.",
+        "Për fëmijë",
+        "Muzeu i Drithit dhe Miellit",
+        "Falas",
+        "Krishtlindje në muze · me prindërit"
+      ],
+      "ar": [
+        "يحل الأطفال من 6 إلى 12 سنة مع والديهم ألغازاً ويصنعون زينة. الحجز إلزامي على 2410 530083.",
+        "للأطفال",
+        "متحف الحبوب والدقيق",
+        "مجاناً",
+        "عيد الميلاد في المتحف · مع الوالدين"
       ]
     }
   },
@@ -4446,34 +5111,34 @@
     "id": "2026-12-20-r38",
     "date": "2026-12-20",
     "time": "10:00–22:00",
-    "title": "Gameathlon Larissa 2026",
+    "title": "Gameathlon Larissa 2026 · Pop Art & Τεχνολογία",
     "venue": "Κλειστό Γυμναστήριο Νεάπολης",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Η δημοτική ανακοίνωση αναφέρει δωρεάν έκθεση Pop Art και τεχνολογίας. Η γενική είσοδος στο Gameathlon πωλείται χωριστά.",
     "tags": "Εικαστικά",
-    "price": "Δωρεάν",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Δωρεάν έκθεση · γενική είσοδος 10 € ανά ημέρα",
+    "url": "https://www.more.com/gr-el/tickets/happenings/festival/gameathlon-larissa-2026/",
     "translations": {
       "en": [
-        "",
+        "The city lists the pop art and technology exhibition as free. Gameathlon general admission is ticketed separately.",
         "Art",
         "Neapoli Indoor Arena",
-        "Δωρεάν",
-        "Gameathlon Larissa 2026"
+        "Free exhibition · €10 general admission per day",
+        "Gameathlon Larissa · Pop Art and Technology"
       ],
       "sq": [
-        "",
-        "Art",
-        "Κλειστό Γυμναστήριο Νεάπολης",
-        "Δωρεάν",
-        "Gameathlon Larissa 2026"
+        "Bashkia njofton hyrje falas për ekspozitën e artit pop dhe teknologjisë. Hyrja e përgjithshme në Gameathlon ka biletë më vete.",
+        "Arte pamore",
+        "Pallati i sportit Neapoli",
+        "Ekspozitë falas · hyrja e përgjithshme 10 € në ditë",
+        "Gameathlon Larisa · Art pop dhe teknologji"
       ],
       "ar": [
-        "",
-        "فن",
-        "Κλειστό Γυμναστήριο Νεάπολης",
-        "Δωρεάν",
-        "Gameathlon Larissa 2026"
+        "تعلن البلدية عن معرض مجاني لفن البوب والتكنولوجيا. الدخول العام إلى Gameathlon بتذكرة منفصلة.",
+        "فنون بصرية",
+        "صالة نيابولي الرياضية",
+        "المعرض مجاني · الدخول العام 10 € يومياً",
+        "Gameathlon لاريسا · فن البوب والتكنولوجيا"
       ]
     }
   },
@@ -4550,35 +5215,105 @@
   {
     "id": "2026-12-20-r67",
     "date": "2026-12-20",
-    "time": "11:00–21:00",
-    "title": "Septima",
+    "time": "11:00–21:30",
+    "title": "SEPTIMA · Χριστουγεννιάτικη Έκθεση Χειροποίητου Κοσμήματος και το Γούρι του 2027",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Τμήμα Χειροποίητου Κοσμήματος των Λεσχών Πολιτισμού του Δήμου Λαρισαίων.",
     "tags": "Εικαστικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
     "translations": {
       "en": [
-        "",
+        "Organised by the Handmade Jewellery Department of the City of Larissa’s Cultural Clubs.",
         "Art",
         "Pappas Mill",
-        "",
-        "Septima"
+        "Free admission",
+        "SEPTIMA · Christmas exhibition of handmade jewellery and the 2027 lucky charm"
       ],
       "sq": [
-        "",
+        "Organizuar nga Seksioni i Bizhuterive të Punuar me Dorë i Klubeve Kulturore të Bashkisë së Larisës.",
         "Art",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "Mulliri i Papas",
+        "Hyrja falas",
+        "SEPTIMA · Ekspozitë e Krishtlindjeve me bizhuteri të punuara me dorë dhe hajmalia e vitit 2027"
       ],
       "ar": [
-        "",
+        "ينظّم المعرض قسم المجوهرات المصنوعة يدوياً في النوادي الثقافية التابعة لبلدية لاريسا.",
         "فن",
-        "Μύλος του Παππά",
+        "طاحونة باباس",
+        "الدخول مجاني",
+        "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-daskalakis",
+    "date": "2026-12-20",
+    "time": "11:00–13:30",
+    "title": "Στέφανος Δασκαλάκης · Ζωγραφική 1993–2026",
+    "venue": "Στέγη Τέχνης & Πολιτισμού Ιδρύματος Μακρή",
+    "town": "Τρίκαλα",
+    "tags": "Εικαστικά",
+    "url": "https://www.trikalaidees.gr/o-stefanos-daskalakis-sta-trikala-mia-simantiki-ekthesi-zografikis-egkainiazei-ton-politistiko-thesmo-gefyres-7-noemvriou-2026-7-martiou-2027/",
+    "price": "Δωρεάν",
+    "description": "Αναδρομική έκθεση ζωγραφικής του Στέφανου Δασκαλάκη στο Ίδρυμα Μακρή.",
+    "translations": {
+      "en": [
+        "A retrospective of Stefanos Daskalakis’s paintings at the Makris Foundation.",
+        "Art",
+        "Makris Foundation Arts and Culture Centre",
+        "Free",
+        "Stefanos Daskalakis · Paintings 1993–2026"
+      ],
+      "sq": [
+        "Retrospektivë e pikturave të Stefanos Daskalakis në Fondacionin Makris.",
+        "Arte pamore",
+        "Qendra e Artit dhe Kulturës e Fondacionit Makris",
+        "Falas",
+        "Stefanos Daskalakis · Piktura 1993–2026"
+      ],
+      "ar": [
+        "معرض استعادي للوحات ستيفانوس داسكالاكيس في مؤسسة ماكريس.",
+        "فنون بصرية",
+        "مركز الفنون والثقافة بمؤسسة ماكريس",
+        "مجاناً",
+        "ستيفانوس داسكالاكيس · لوحات 1993–2026"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-paradosi",
+    "date": "2026-12-20",
+    "time": "11:00",
+    "title": "Ημέρες Παράδοσης",
+    "venue": "Μύλος των Ξωτικών, Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/με-1-720-χορευτές-και-68-συλλόγους-οι-φετινές/",
+    "price": "",
+    "description": "Διαδοχικές εμφανίσεις χορευτικών ομάδων στον Μύλο των Ξωτικών. Αναγράφεται η πρώτη εμφάνιση της ημέρας.",
+    "translations": {
+      "en": [
+        "Traditional dance groups perform throughout the day. The time shown is the first performance.",
+        "Dance",
+        "Mill of the Elves, Matsopoulos Park",
         "",
-        "Septima"
+        "Days of Tradition"
+      ],
+      "sq": [
+        "Grupe vallesh tradicionale shfaqen gjatë ditës. Ora tregon fillimin e shfaqjes së parë.",
+        "Vallëzim",
+        "Mulliri i kukudhëve, Parku Matsopoulos",
+        "",
+        "Ditët e traditës"
+      ],
+      "ar": [
+        "تقدم فرق الرقص الشعبي عروضاً متتالية. الوقت المذكور هو موعد العرض الأول.",
+        "رقص",
+        "طاحونة الجان، متنزه ماتسوبولوس",
+        "",
+        "أيام التراث"
       ]
     }
   },
@@ -4688,6 +5423,41 @@
     }
   },
   {
+    "id": "2026-12-20-r39-1200",
+    "date": "2026-12-20",
+    "time": "12:00–13:30",
+    "title": "Χριστούγεννα στο Μουσείο: έθιμα, γρίφοι και στολίδια · με παππούδες και γιαγιάδες",
+    "venue": "Μουσείο Σιτηρών & Αλεύρων",
+    "town": "Λάρισα",
+    "description": "Παιδιά 6–12 ετών με παππούδες ή γιαγιάδες λύνουν γρίφους και φτιάχνουν στολίδια. Κράτηση στο 2410 530083.",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "url": "https://www.larissa.gov.gr/events/christougenna-sto-mouseio-ethima-grifoi-kai-stolidia/",
+    "translations": {
+      "en": [
+        "Grandparents and grandchildren aged 6–12 solve puzzles and make ornaments. Booking required on 2410 530083.",
+        "Children",
+        "Museum of Grain and Flour",
+        "Free",
+        "Christmas at the Museum · with grandparents"
+      ],
+      "sq": [
+        "Gjyshërit dhe nipërit ose mbesat 6–12 vjeç zgjidhin gjëegjëza dhe bëjnë zbukurime. Rezervimi në 2410 530083 është i detyrueshëm.",
+        "Për fëmijë",
+        "Muzeu i Drithit dhe Miellit",
+        "Falas",
+        "Krishtlindje në muze · me gjyshërit"
+      ],
+      "ar": [
+        "يحل الأطفال من 6 إلى 12 سنة مع أجدادهم ألغازاً ويصنعون زينة. الحجز إلزامي على 2410 530083.",
+        "للأطفال",
+        "متحف الحبوب والدقيق",
+        "مجاناً",
+        "عيد الميلاد في المتحف · مع الأجداد"
+      ]
+    }
+  },
+  {
     "id": "2026-12-20-r40",
     "date": "2026-12-20",
     "time": "17:00",
@@ -4723,6 +5493,41 @@
     }
   },
   {
+    "id": "2026-12-20-septima-paidiko-ergastiri",
+    "date": "2026-12-20",
+    "time": "17:00–19:00",
+    "title": "SEPTIMA · Παιδικό εργαστήρι δημιουργίας γουριού",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "Δημιουργία βραχιολιού-γουριού SEPTIMA για παιδιά έως 15 ετών. Απαραίτητη κράτηση στο 6936 653052 (Βίλμα Βαλάση).",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
+    "translations": {
+      "en": [
+        "Make a SEPTIMA lucky-charm bracelet. For children up to age 15. Booking required on 6936 653052 (Vilma Valasi).",
+        "Children",
+        "Pappas Mill",
+        "Free",
+        "SEPTIMA · Lucky-charm bracelet workshop for children"
+      ],
+      "sq": [
+        "Punoni një byzylyk me hajmali SEPTIMA. Për fëmijë deri në 15 vjeç. Rezervimi është i detyrueshëm në 6936 653052 (Vilma Valasi).",
+        "Fëmijë",
+        "Mulliri i Papas",
+        "Falas",
+        "SEPTIMA · Punëtori për fëmijë për të krijuar byzylykë me hajmali"
+      ],
+      "ar": [
+        "يصنع الأطفال سواراً يحمل تميمة الحظ SEPTIMA. للأطفال حتى سن 15 عاماً. الحجز مطلوب على الرقم 6936 653052 (فيلما فالاسي).",
+        "أطفال",
+        "طاحونة باباس",
+        "مجاناً",
+        "SEPTIMA · ورشة للأطفال لصنع سوار بتميمة حظ"
+      ]
+    }
+  },
+  {
     "id": "2026-12-20-r94",
     "date": "2026-12-20",
     "time": "18:30",
@@ -4754,6 +5559,41 @@
         "Δημοτική Πινακοθήκη",
         "",
         "Ο Μολυβένιος Στρατιώτης"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-smouth-vevilonia",
+    "date": "2026-12-20",
+    "time": "20:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
       ]
     }
   },
@@ -4830,35 +5670,35 @@
   {
     "id": "2026-12-21-r67",
     "date": "2026-12-21",
-    "time": "11:00–21:00",
-    "title": "Septima",
+    "time": "11:00–21:30",
+    "title": "SEPTIMA · Χριστουγεννιάτικη Έκθεση Χειροποίητου Κοσμήματος και το Γούρι του 2027",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Τμήμα Χειροποίητου Κοσμήματος των Λεσχών Πολιτισμού του Δήμου Λαρισαίων.",
     "tags": "Εικαστικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
     "translations": {
       "en": [
-        "",
+        "Organised by the Handmade Jewellery Department of the City of Larissa’s Cultural Clubs.",
         "Art",
         "Pappas Mill",
-        "",
-        "Septima"
+        "Free admission",
+        "SEPTIMA · Christmas exhibition of handmade jewellery and the 2027 lucky charm"
       ],
       "sq": [
-        "",
+        "Organizuar nga Seksioni i Bizhuterive të Punuar me Dorë i Klubeve Kulturore të Bashkisë së Larisës.",
         "Art",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "Mulliri i Papas",
+        "Hyrja falas",
+        "SEPTIMA · Ekspozitë e Krishtlindjeve me bizhuteri të punuara me dorë dhe hajmalia e vitit 2027"
       ],
       "ar": [
-        "",
+        "ينظّم المعرض قسم المجوهرات المصنوعة يدوياً في النوادي الثقافية التابعة لبلدية لاريسا.",
         "فن",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "طاحونة باباس",
+        "الدخول مجاني",
+        "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
       ]
     }
   },
@@ -4970,35 +5810,35 @@
   {
     "id": "2026-12-22-r67",
     "date": "2026-12-22",
-    "time": "11:00–21:00",
-    "title": "Septima",
+    "time": "11:00–21:30",
+    "title": "SEPTIMA · Χριστουγεννιάτικη Έκθεση Χειροποίητου Κοσμήματος και το Γούρι του 2027",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Τμήμα Χειροποίητου Κοσμήματος των Λεσχών Πολιτισμού του Δήμου Λαρισαίων.",
     "tags": "Εικαστικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
     "translations": {
       "en": [
-        "",
+        "Organised by the Handmade Jewellery Department of the City of Larissa’s Cultural Clubs.",
         "Art",
         "Pappas Mill",
-        "",
-        "Septima"
+        "Free admission",
+        "SEPTIMA · Christmas exhibition of handmade jewellery and the 2027 lucky charm"
       ],
       "sq": [
-        "",
+        "Organizuar nga Seksioni i Bizhuterive të Punuar me Dorë i Klubeve Kulturore të Bashkisë së Larisës.",
         "Art",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "Mulliri i Papas",
+        "Hyrja falas",
+        "SEPTIMA · Ekspozitë e Krishtlindjeve me bizhuteri të punuara me dorë dhe hajmalia e vitit 2027"
       ],
       "ar": [
-        "",
+        "ينظّم المعرض قسم المجوهرات المصنوعة يدوياً في النوادي الثقافية التابعة لبلدية لاريسا.",
         "فن",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "طاحونة باباس",
+        "الدخول مجاني",
+        "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
       ]
     }
   },
@@ -5145,35 +5985,35 @@
   {
     "id": "2026-12-23-r67",
     "date": "2026-12-23",
-    "time": "11:00–21:00",
-    "title": "Septima",
+    "time": "11:00–21:30",
+    "title": "SEPTIMA · Χριστουγεννιάτικη Έκθεση Χειροποίητου Κοσμήματος και το Γούρι του 2027",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Τμήμα Χειροποίητου Κοσμήματος των Λεσχών Πολιτισμού του Δήμου Λαρισαίων.",
     "tags": "Εικαστικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/septima-christougenniatiki-ekthesi-cheiropoiitou-kosmimatos-to-gouri-tou-2027/?occurrence=2026-12-17",
     "translations": {
       "en": [
-        "",
+        "Organised by the Handmade Jewellery Department of the City of Larissa’s Cultural Clubs.",
         "Art",
         "Pappas Mill",
-        "",
-        "Septima"
+        "Free admission",
+        "SEPTIMA · Christmas exhibition of handmade jewellery and the 2027 lucky charm"
       ],
       "sq": [
-        "",
+        "Organizuar nga Seksioni i Bizhuterive të Punuar me Dorë i Klubeve Kulturore të Bashkisë së Larisës.",
         "Art",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "Mulliri i Papas",
+        "Hyrja falas",
+        "SEPTIMA · Ekspozitë e Krishtlindjeve me bizhuteri të punuara me dorë dhe hajmalia e vitit 2027"
       ],
       "ar": [
-        "",
+        "ينظّم المعرض قسم المجوهرات المصنوعة يدوياً في النوادي الثقافية التابعة لبلدية لاريسا.",
         "فن",
-        "Μύλος του Παππά",
-        "",
-        "Septima"
+        "طاحونة باباس",
+        "الدخول مجاني",
+        "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
       ]
     }
   },
@@ -5279,6 +6119,41 @@
         "Φρίξου & Δευκαλίωνος",
         "",
         "Χαρπαντίδου / Μοχλούλης / Δημητρίου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-pedal-istories",
+    "date": "2026-12-23",
+    "time": "19:30–20:30",
+    "title": "Ιστορίες που μας ζεσταίνουν",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "description": "Εργαστήριο ενηλίκων με την Αμαλία Βλάχου. Απαραίτητη κράτηση.",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "url": "https://www.karditsa-pedals.gr/activities/istories-poy-mas-zestainoyn",
+    "translations": {
+      "en": [
+        "Workshop for adults with Amalia Vlachou. Booking required.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Stories that warm us"
+      ],
+      "sq": [
+        "Punëtori për të rritur me Amalia Vlachou. Rezervimi është i detyrueshëm.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Histori që na ngrohin"
+      ],
+      "ar": [
+        "ورشة للكبار مع أماليا فلاخو. الحجز مطلوب.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "حكايات تمنحنا الدفء"
       ]
     }
   },
@@ -5493,6 +6368,76 @@
     }
   },
   {
+    "id": "2026-12-26-circus-kalytero-paidi",
+    "date": "2026-12-26",
+    "time": "11:30",
+    "title": "Το καλύτερο παιδί του κόσμου",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
+    "town": "Λάρισα",
+    "description": "Χριστουγεννιάτικη παράσταση για παιδιά 4–12 ετών.",
+    "tags": "Παιδικά",
+    "price": "Από 8 €",
+    "url": "https://www.more.com/gr-el/tickets/theater/christmas/to-kalytero-paidi-tou-kosmou-paidiki-xristougenniatiki-parastasi/?evId=979414",
+    "translations": {
+      "en": [
+        "Christmas show for children aged 4–12.",
+        "Children",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou Street",
+        "From €8",
+        "The best child in the world"
+      ],
+      "sq": [
+        "Shfaqje e Krishtlindjeve për fëmijë 4–12 vjeç.",
+        "Fëmijë",
+        "Circus Entertainment Hub, rruga Erythrou Stavrou 4",
+        "Nga 8 €",
+        "Fëmija më i mirë në botë"
+      ],
+      "ar": [
+        "عرض عيد الميلاد للأطفال من 4 إلى 12 سنة.",
+        "أطفال",
+        "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
+        "من 8 يورو",
+        "أفضل طفل في العالم"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-smouth-vevilonia",
+    "date": "2026-12-26",
+    "time": "20:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-r70",
     "date": "2026-12-27",
     "time": "10:00–22:00",
@@ -5524,6 +6469,41 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-circus-kalytero-paidi",
+    "date": "2026-12-27",
+    "time": "11:30",
+    "title": "Το καλύτερο παιδί του κόσμου",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
+    "town": "Λάρισα",
+    "description": "Χριστουγεννιάτικη παράσταση για παιδιά 4–12 ετών.",
+    "tags": "Παιδικά",
+    "price": "Από 8 €",
+    "url": "https://www.more.com/gr-el/tickets/theater/christmas/to-kalytero-paidi-tou-kosmou-paidiki-xristougenniatiki-parastasi/?evId=979414",
+    "translations": {
+      "en": [
+        "Christmas show for children aged 4–12.",
+        "Children",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou Street",
+        "From €8",
+        "The best child in the world"
+      ],
+      "sq": [
+        "Shfaqje e Krishtlindjeve për fëmijë 4–12 vjeç.",
+        "Fëmijë",
+        "Circus Entertainment Hub, rruga Erythrou Stavrou 4",
+        "Nga 8 €",
+        "Fëmija më i mirë në botë"
+      ],
+      "ar": [
+        "عرض عيد الميلاد للأطفال من 4 إلى 12 سنة.",
+        "أطفال",
+        "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
+        "من 8 يورو",
+        "أفضل طفل في العالم"
       ]
     }
   },
@@ -5598,6 +6578,41 @@
     }
   },
   {
+    "id": "2026-12-27-pedal-istories",
+    "date": "2026-12-27",
+    "time": "18:00–19:00",
+    "title": "Ιστορίες που μας ζεσταίνουν",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "description": "Εργαστήριο ενηλίκων με την Αμαλία Βλάχου. Απαραίτητη κράτηση.",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "url": "https://www.karditsa-pedals.gr/activities/istories-poy-mas-zestainoyn",
+    "translations": {
+      "en": [
+        "Workshop for adults with Amalia Vlachou. Booking required.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Stories that warm us"
+      ],
+      "sq": [
+        "Punëtori për të rritur me Amalia Vlachou. Rezervimi është i detyrueshëm.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Histori që na ngrohin"
+      ],
+      "ar": [
+        "ورشة للكبار مع أماليا فلاخو. الحجز مطلوب.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "حكايات تمنحنا الدفء"
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-r99",
     "date": "2026-12-27",
     "time": "19:30",
@@ -5629,6 +6644,41 @@
         "Ρούζβελτ & Πατρόκλου",
         "",
         "Χαρπαντίδου / Μοχλούλης / Δημητρίου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-smouth-vevilonia",
+    "date": "2026-12-27",
+    "time": "20:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
       ]
     }
   },
@@ -5738,6 +6788,41 @@
     }
   },
   {
+    "id": "2026-12-28-circus-kalytero-paidi",
+    "date": "2026-12-28",
+    "time": "11:30",
+    "title": "Το καλύτερο παιδί του κόσμου",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
+    "town": "Λάρισα",
+    "description": "Χριστουγεννιάτικη παράσταση για παιδιά 4–12 ετών.",
+    "tags": "Παιδικά",
+    "price": "Από 8 €",
+    "url": "https://www.more.com/gr-el/tickets/theater/christmas/to-kalytero-paidi-tou-kosmou-paidiki-xristougenniatiki-parastasi/?evId=979414",
+    "translations": {
+      "en": [
+        "Christmas show for children aged 4–12.",
+        "Children",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou Street",
+        "From €8",
+        "The best child in the world"
+      ],
+      "sq": [
+        "Shfaqje e Krishtlindjeve për fëmijë 4–12 vjeç.",
+        "Fëmijë",
+        "Circus Entertainment Hub, rruga Erythrou Stavrou 4",
+        "Nga 8 €",
+        "Fëmija më i mirë në botë"
+      ],
+      "ar": [
+        "عرض عيد الميلاد للأطفال من 4 إلى 12 سنة.",
+        "أطفال",
+        "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
+        "من 8 يورو",
+        "أفضل طفل في العالم"
+      ]
+    }
+  },
+  {
     "id": "2026-12-28-r53",
     "date": "2026-12-28",
     "time": "18:00",
@@ -5843,6 +6928,41 @@
     }
   },
   {
+    "id": "2026-12-28-smouth-vevilonia",
+    "date": "2026-12-28",
+    "time": "21:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
     "id": "2026-12-29-r70",
     "date": "2026-12-29",
     "time": "10:00–22:00",
@@ -5874,6 +6994,41 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-circus-kalytero-paidi",
+    "date": "2026-12-29",
+    "time": "11:30",
+    "title": "Το καλύτερο παιδί του κόσμου",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
+    "town": "Λάρισα",
+    "description": "Χριστουγεννιάτικη παράσταση για παιδιά 4–12 ετών.",
+    "tags": "Παιδικά",
+    "price": "Από 8 €",
+    "url": "https://www.more.com/gr-el/tickets/theater/christmas/to-kalytero-paidi-tou-kosmou-paidiki-xristougenniatiki-parastasi/?evId=979414",
+    "translations": {
+      "en": [
+        "Christmas show for children aged 4–12.",
+        "Children",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou Street",
+        "From €8",
+        "The best child in the world"
+      ],
+      "sq": [
+        "Shfaqje e Krishtlindjeve për fëmijë 4–12 vjeç.",
+        "Fëmijë",
+        "Circus Entertainment Hub, rruga Erythrou Stavrou 4",
+        "Nga 8 €",
+        "Fëmija më i mirë në botë"
+      ],
+      "ar": [
+        "عرض عيد الميلاد للأطفال من 4 إلى 12 سنة.",
+        "أطفال",
+        "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
+        "من 8 يورو",
+        "أفضل طفل في العالم"
       ]
     }
   },
@@ -5983,6 +7138,41 @@
     }
   },
   {
+    "id": "2026-12-29-smouth-vevilonia",
+    "date": "2026-12-29",
+    "time": "21:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
     "id": "2026-12-30-r70",
     "date": "2026-12-30",
     "time": "10:00–22:00",
@@ -6014,6 +7204,41 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-circus-kalytero-paidi",
+    "date": "2026-12-30",
+    "time": "11:30",
+    "title": "Το καλύτερο παιδί του κόσμου",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
+    "town": "Λάρισα",
+    "description": "Χριστουγεννιάτικη παράσταση για παιδιά 4–12 ετών.",
+    "tags": "Παιδικά",
+    "price": "Από 8 €",
+    "url": "https://www.more.com/gr-el/tickets/theater/christmas/to-kalytero-paidi-tou-kosmou-paidiki-xristougenniatiki-parastasi/?evId=979414",
+    "translations": {
+      "en": [
+        "Christmas show for children aged 4–12.",
+        "Children",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou Street",
+        "From €8",
+        "The best child in the world"
+      ],
+      "sq": [
+        "Shfaqje e Krishtlindjeve për fëmijë 4–12 vjeç.",
+        "Fëmijë",
+        "Circus Entertainment Hub, rruga Erythrou Stavrou 4",
+        "Nga 8 €",
+        "Fëmija më i mirë në botë"
+      ],
+      "ar": [
+        "عرض عيد الميلاد للأطفال من 4 إلى 12 سنة.",
+        "أطفال",
+        "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
+        "من 8 يورو",
+        "أفضل طفل في العالم"
       ]
     }
   },
@@ -6154,6 +7379,41 @@
         "Δημοτικό Θέατρο Βόλου «Βαγγέλης Παπαθανασίου»",
         "20€ / 25€ / 30€ / 35€",
         "The Tiger Lillies – Songs for the Dead"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-smouth-vevilonia",
+    "date": "2026-12-30",
+    "time": "21:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου Εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14€ / 10€ φοιτητικό",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "translations": {
+      "en": [
+        "Student tickets are available at the box office.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14 / €10 students",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Biletat për studentët ofrohen në biletari.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 € / 10 € për studentët",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "مسرح",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "١٤ يورو / ١٠ يورو للطلاب",
+        "عمل فني أم تدنيس · SMouTh"
       ]
     }
   },
