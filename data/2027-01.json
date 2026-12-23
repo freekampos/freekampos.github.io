@@ -35,6 +35,41 @@
     }
   },
   {
+    "id": "2027-01-01-wisedog-achilleas",
+    "date": "2027-01-01",
+    "time": "20:00",
+    "title": "Achilleas",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Achilleas"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Achilleas"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Achilleas"
+      ]
+    }
+  },
+  {
     "id": "2027-01-02-r70",
     "date": "2027-01-02",
     "time": "10:00–22:00",
@@ -66,6 +101,111 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-02",
+    "date": "2027-01-02",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-02-thessaliko-taxidi",
+    "date": "2027-01-02",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-02-wisedog-stiva-stereo",
+    "date": "2027-01-02",
+    "time": "20:00",
+    "title": "Stiva Stereo",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Stiva Stereo"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Stiva Stereo"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Stiva Stereo"
       ]
     }
   },
@@ -105,6 +245,111 @@
     }
   },
   {
+    "id": "LAR-KAT-MI2-RUN-2027-01-03",
+    "date": "2027-01-03",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-03-thessaliko-taxidi",
+    "date": "2027-01-03",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-03-ypogeia-revmata",
+    "date": "2027-01-03",
+    "time": "21:30",
+    "title": "Υπόγεια Ρεύματα",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "15€",
+    "description": "Οι πόρτες ανοίγουν στις 20:30.",
+    "url": "https://www.more.com/gr-el/music/ypogeia-reumata-tour-2027/",
+    "translations": {
+      "en": [
+        "Doors open at 20:30.",
+        "Music",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou St",
+        "€15",
+        "Ypogeia Revmata"
+      ],
+      "sq": [
+        "Dyert hapen në orën 20:30.",
+        "Muzikë",
+        "Circus Entertainment Hub, rruga Erythrou Stavrou 4",
+        "15 €",
+        "Ypogeia Revmata"
+      ],
+      "ar": [
+        "تفتح الأبواب الساعة 20:30.",
+        "موسيقى",
+        "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
+        "15 يورو",
+        "إيبوغيا ريفماتا"
+      ]
+    }
+  },
+  {
     "id": "2027-01-04-r70",
     "date": "2027-01-04",
     "time": "10:00–22:00",
@@ -136,6 +381,41 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-04-ypogeia-revmata",
+    "date": "2027-01-04",
+    "time": "20:30",
+    "title": "Υπόγεια Ρεύματα",
+    "venue": "Ανδρομέδα Μουσικό Στέκι, Στουρνάρα 10–12",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "15€",
+    "description": "Οι πόρτες ανοίγουν στις 20:30.",
+    "url": "https://www.more.com/gr-el/music/ypogeia-reumata-tour-2027/",
+    "translations": {
+      "en": [
+        "Doors open at 20:30.",
+        "Music",
+        "Andromeda Music Venue, 10–12 Stournara St",
+        "€15",
+        "Ypogeia Revmata"
+      ],
+      "sq": [
+        "Dyert hapen në orën 20:30.",
+        "Muzikë",
+        "Skena muzikore Andromeda, rruga Stournara 10–12",
+        "15 €",
+        "Ypogeia Revmata"
+      ],
+      "ar": [
+        "تفتح الأبواب الساعة 20:30.",
+        "موسيقى",
+        "قاعة أندروميدا للموسيقى، شارع ستورنارا 10–12",
+        "15 يورو",
+        "إيبوغيا ريفماتا"
       ]
     }
   },
@@ -175,6 +455,76 @@
     }
   },
   {
+    "id": "LAR-KAT-MI2-RUN-2027-01-05",
+    "date": "2027-01-05",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-05-wisedog-bellas",
+    "date": "2027-01-05",
+    "time": "21:00",
+    "title": "Bellas",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Bellas"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Bellas"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Bellas"
+      ]
+    }
+  },
+  {
     "id": "2027-01-06-r70",
     "date": "2027-01-06",
     "time": "10:00–22:00",
@@ -183,29 +533,1044 @@
     "town": "Τρίκαλα",
     "description": "",
     "tags": "Φεστιβάλ",
-    "price": "",
-    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.milosxotikon.gr/",
     "translations": {
       "en": [
         "",
         "Festival",
         "Πάρκο Ματσόπουλου",
-        "",
+        "Free admission",
         "Mill of the Elves"
       ],
       "sq": [
         "",
         "Festival",
         "Πάρκο Ματσόπουλου",
-        "",
+        "Hyrja falas",
         "Mulliri i kukudhëve"
       ],
       "ar": [
         "",
         "مهرجان",
         "Πάρκο Ματσόπουλου",
-        "",
+        "الدخول مجاني",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-06-thessaliko-taxidi",
+    "date": "2027-01-06",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-07",
+    "date": "2027-01-07",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-07-thessaliko-taxidi",
+    "date": "2027-01-07",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-08",
+    "date": "2027-01-08",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-08-thessaliko-taxidi",
+    "date": "2027-01-08",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-09",
+    "date": "2027-01-09",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-09-thessaliko-taxidi",
+    "date": "2027-01-09",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-10",
+    "date": "2027-01-10",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-10-thessaliko-taxidi",
+    "date": "2027-01-10",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-12",
+    "date": "2027-01-12",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-13",
+    "date": "2027-01-13",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-13-thessaliko-taxidi",
+    "date": "2027-01-13",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-14",
+    "date": "2027-01-14",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-14-thessaliko-taxidi",
+    "date": "2027-01-14",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-15",
+    "date": "2027-01-15",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-15-thessaliko-taxidi",
+    "date": "2027-01-15",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-16",
+    "date": "2027-01-16",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-16-thessaliko-taxidi",
+    "date": "2027-01-16",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-17",
+    "date": "2027-01-17",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-17-thessaliko-taxidi",
+    "date": "2027-01-17",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-19",
+    "date": "2027-01-19",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-20",
+    "date": "2027-01-20",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-21",
+    "date": "2027-01-21",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-22",
+    "date": "2027-01-22",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-23",
+    "date": "2027-01-23",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-24",
+    "date": "2027-01-24",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-26",
+    "date": "2027-01-26",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-27",
+    "date": "2027-01-27",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2027-01-28",
+    "date": "2027-01-28",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
       ]
     }
   }

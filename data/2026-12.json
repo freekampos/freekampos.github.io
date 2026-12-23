@@ -1750,6 +1750,41 @@
     }
   },
   {
+    "id": "2026-12-10-naza-outopia",
+    "date": "2026-12-10",
+    "time": "19:30",
+    "title": "NAZA · Προβολή ντοκιμαντέρ",
+    "venue": "Πολιτιστικός Χώρος Ουτοπία, Κίρκης 37",
+    "town": "Λάρισα",
+    "tags": "Κινηματογράφος",
+    "price": "Ελεύθερη είσοδος",
+    "description": "",
+    "url": "https://www.larissanet.gr/2026/12/05/ekdilosi-tis-antipolemikis-kinisis-larisas-me-provoli-tou-ntokimanter-naza/",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Outopia Cultural Space, 37 Kirkis St",
+        "Free admission",
+        "NAZA · Documentary screening"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Hapësira Kulturore Outopia, rruga Kirkis 37",
+        "Hyrja falas",
+        "NAZA · Shfaqje dokumentari"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "فضاء أوتوبيا الثقافي، شارع كيركيس 37",
+        "الدخول مجاني",
+        "نازا · عرض فيلم وثائقي"
+      ]
+    }
+  },
+  {
     "id": "2026-12-10-smouth-vevilonia",
     "date": "2026-12-10",
     "time": "21:15",
@@ -4136,28 +4171,28 @@
     "town": "Τρίκαλα",
     "description": "",
     "tags": "Φεστιβάλ",
-    "price": "",
-    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "price": "Δωρεάν",
+    "url": "https://www.milosxotikon.gr/ekdiloseis/",
     "translations": {
       "en": [
         "",
         "Festival",
         "Matsopoulos Park",
-        "",
+        "Free",
         "Mill of the Elves"
       ],
       "sq": [
         "",
         "Festival",
         "Πάρκο Ματσόπουλου",
-        "",
+        "Falas",
         "Mulliri i kukudhëve"
       ],
       "ar": [
         "",
         "مهرجان",
         "Πάρκο Ματσόπουλου",
-        "",
+        "مجاناً",
         "طاحونة الجان"
       ]
     }
@@ -4229,6 +4264,41 @@
         "طاحونة الجان، متنزه ماتسوبولوس",
         "",
         "أيام التراث"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-smouth-anapiria-cool-crips",
+    "date": "2026-12-18",
+    "time": "15:30",
+    "title": "Αναπηρία: Η γυμνή αλήθεια · Cool Crips, ΣΜουΘ και MAKE USE",
+    "venue": "Online μέσω Zoom",
+    "town": "Λάρισα",
+    "tags": "Εργαστήρια",
+    "price": "",
+    "description": "Απαραίτητη δήλωση συμμετοχής.",
+    "url": "https://forms.gle/1zaUbahL9gALF5Bb9",
+    "translations": {
+      "en": [
+        "Registration required.",
+        "Workshops",
+        "Online via Zoom",
+        "",
+        "Disability: The naked truth · Cool Crips, SMouTh and MAKE USE"
+      ],
+      "sq": [
+        "Kërkohet regjistrim.",
+        "Punëtori",
+        "Në internet me Zoom",
+        "",
+        "Aftësia e kufizuar: e vërteta e zhveshur · Cool Crips, SMouTh dhe MAKE USE"
+      ],
+      "ar": [
+        "التسجيل مطلوب.",
+        "ورش عمل",
+        "عبر زوم",
+        "",
+        "الإعاقة: الحقيقة العارية · Cool Crips وSMouTh وMAKE USE"
       ]
     }
   },
@@ -4373,6 +4443,41 @@
     }
   },
   {
+    "id": "LAR-KAT-MI2-OPEN",
+    "date": "2026-12-18",
+    "time": "19:30–21:30",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας · Εγκαίνια",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us · Opening"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh · Hapja"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا · الافتتاح"
+      ]
+    }
+  },
+  {
     "id": "2026-12-18-r84",
     "date": "2026-12-18",
     "time": "21:00",
@@ -4417,28 +4522,63 @@
     "tags": "Θέατρο",
     "price": "14€ / 10€ φοιτητικό",
     "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
-    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "description": "Με ταυτόχρονη διερμηνεία στην Ελληνική Νοηματική Γλώσσα. Φοιτητικό εισιτήριο 10 € στο ταμείο.",
     "translations": {
       "en": [
-        "Student tickets are available at the box office.",
+        "Simultaneous Greek Sign Language interpretation. €10 student tickets at the box office.",
         "Theatre",
         "SYNERGEIO, 22 Oikonomou ex Oikonomon",
         "€14 / €10 students",
         "Work of Art or Sacrilege · SMouTh"
       ],
       "sq": [
-        "Biletat për studentët ofrohen në biletari.",
+        "Interpretim i njëkohshëm në gjuhën greke të shenjave. Bileta studentore 10 € në biletari.",
         "Teatër",
         "SYNERGEIO, 22 Oikonomou ex Oikonomon",
         "14 € / 10 € për studentët",
         "Vepër arti apo përdhosje · SMouTh"
       ],
       "ar": [
-        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "ترجمة فورية إلى لغة الإشارة اليونانية. تذاكر الطلاب بـ10 يورو في شباك التذاكر.",
         "مسرح",
         "SYNERGEIO, 22 Oikonomou ex Oikonomon",
         "١٤ يورو / ١٠ يورو للطلاب",
         "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-18-unsilent-place-trio",
+    "date": "2026-12-18",
+    "time": "21:30",
+    "title": "Unsilent Place Trio",
+    "venue": "Linto Live Stage, Ηφαίστου 2",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "Κρατήσεις στο 2410 251108.",
+    "url": "https://www.larissorama.gr/exodos/4357-to-unsilent-place-trio-live-sto-klimaks-lindo.html",
+    "translations": {
+      "en": [
+        "Bookings on 2410 251108.",
+        "Music",
+        "Linto Live Stage, 2 Ifaistou St",
+        "",
+        "Unsilent Place Trio"
+      ],
+      "sq": [
+        "Rezervime në 2410 251108.",
+        "Muzikë",
+        "Linto Live Stage, rruga Ifaistou 2",
+        "",
+        "Unsilent Place Trio"
+      ],
+      "ar": [
+        "للحجز اتصل على 2410 251108.",
+        "موسيقى",
+        "Linto Live Stage، شارع إيفايستو 2",
+        "",
+        "Unsilent Place Trio"
       ]
     }
   },
@@ -4521,29 +4661,64 @@
     "town": "Τρίκαλα",
     "description": "",
     "tags": "Φεστιβάλ",
-    "price": "",
-    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "price": "Δωρεάν",
+    "url": "https://www.milosxotikon.gr/ekdiloseis/",
     "translations": {
       "en": [
         "",
         "Festival",
         "Matsopoulos Park",
-        "",
+        "Free",
         "Mill of the Elves"
       ],
       "sq": [
         "",
         "Festival",
         "Πάρκο Ματσόπουλου",
-        "",
+        "Falas",
         "Mulliri i kukudhëve"
       ],
       "ar": [
         "",
         "مهرجان",
         "Πάρκο Ματσόπουλου",
-        "",
+        "مجاناً",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2026-12-19",
+    "date": "2026-12-19",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
       ]
     }
   },
@@ -4620,35 +4795,35 @@
   {
     "id": "2026-12-19-r36",
     "date": "2026-12-19",
-    "time": "11:30",
-    "title": "Το Μαγικό Εργαστήρι των Ξωτικών",
+    "time": "11:30–14:00",
+    "title": "Μαγικό Χριστουγεννιάτικο Εργαστήρι",
     "venue": "Μύλος του Παππά",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Χειροτεχνίες, ζωγραφική και παιχνίδι για παιδιά όλων των ηλικιών.",
     "tags": "Παιδικά",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/magiko-christougenniatiko-ergastiri-gia-mikrous-kai-megalous-sto-mylo-tou-pappa/?occurrence=2026-12-19",
     "translations": {
       "en": [
-        "",
+        "Crafts, painting and games for children of all ages.",
         "Children",
         "Pappas Mill",
-        "",
-        "Magic elves workshop (ages 3–10)"
+        "Free admission",
+        "Magical Christmas Workshop"
       ],
       "sq": [
-        "",
+        "Punëdore, pikturë dhe lojëra për fëmijë të të gjitha moshave.",
         "Fëmijë",
         "Μύλος του Παππά",
-        "",
-        "Το Μαγικό Εργαστήρι των Ξωτικών"
+        "Hyrja falas",
+        "Punëtoria magjike e Krishtlindjeve"
       ],
       "ar": [
-        "",
+        "أشغال يدوية ورسم وألعاب للأطفال من جميع الأعمار.",
         "أطفال",
         "Μύλος του Παππά",
-        "",
-        "Το Μαγικό Εργαστήρι των Ξωτικών"
+        "الدخول مجاني",
+        "ورشة عيد الميلاد السحرية"
       ]
     }
   },
@@ -4726,34 +4901,34 @@
     "id": "2026-12-19-r88",
     "date": "2026-12-19",
     "time": "12:00",
-    "title": "Χριστουγεννιάτικη εκδήλωση Εργαστηρίου Ζωής",
-    "venue": "Λογοτεχνική Γωνία",
+    "title": "Η Πόλη που Γιορτάζει: Μνήμες Χριστουγέννων και Πρωτοχρονιάς στη Λάρισα",
+    "venue": "Λογοτεχνική Γωνία, Γαληνού 3",
     "town": "Λάρισα",
-    "description": "",
-    "tags": "Μουσική",
+    "description": "Μουσική, χορός, φωτογραφία και εργαστήριο στολιδιών για παιδιά.",
+    "tags": "Πολιτιστική εκδήλωση",
     "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "url": "https://www.larissa.gov.gr/events/i-poli-pou-giortazei-mnimes-christougennon-kai-protochronias-sti-larisa/?occurrence=2026-12-19",
     "translations": {
       "en": [
+        "Music, dance, photography and an ornament-making workshop for children.",
+        "Culture",
+        "Literary Corner, 3 Galinou St",
         "",
-        "Music",
-        "Literary Corner",
-        "",
-        "Christmas community event"
+        "The City Celebrates: Christmas and New Year memories in Larissa"
       ],
       "sq": [
+        "Muzikë, kërcim, fotografi dhe punëtori zbukurimesh për fëmijë.",
+        "Kulturë",
+        "Këndi Letrar, rruga Galinou 3",
         "",
-        "Muzikë",
-        "Λογοτεχνική Γωνία",
-        "",
-        "Χριστουγεννιάτικη εκδήλωση Εργαστηρίου Ζωής"
+        "Qyteti feston: kujtime nga Krishtlindjet dhe Viti i Ri në Larisë"
       ],
       "ar": [
+        "موسيقى ورقص وتصوير وورشة لصنع الزينة للأطفال.",
+        "ثقافة",
+        "الركن الأدبي، شارع غالينو 3",
         "",
-        "موسيقى",
-        "Λογοτεχνική Γωνία",
-        "",
-        "Χριστουγεννιάτικη εκδήλωση Εργαστηρίου Ζωής"
+        "المدينة تحتفل: ذكريات عيد الميلاد ورأس السنة في لاريسا"
       ]
     }
   },
@@ -4976,28 +5151,28 @@
     "town": "Λάρισα",
     "description": "",
     "tags": "Μουσική",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "12 € / 10 €",
+    "url": "https://www.larissa.gov.gr/se-giortinous-rythmous-i-larisa-me-tin-apopsini-synavlia-tis-sol-junior-synechizetai-to-plousio-christougenniatiko-programma-ekdiloseon-tou-dimou-larisaion/",
     "translations": {
       "en": [
         "",
         "Music",
         "Municipal Conservatory",
-        "",
+        "€12 / €10",
         "Larissa Symphony Orchestra concert"
       ],
       "sq": [
         "",
         "Muzikë",
         "Δημοτικό Ωδείο",
-        "",
+        "12 € / 10 €",
         "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
       ],
       "ar": [
         "",
         "موسيقى",
         "Δημοτικό Ωδείο",
-        "",
+        "12 / 10 يورو",
         "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
       ]
     }
@@ -5034,6 +5209,76 @@
         "متحف كاتسيغراس للفنون",
         "ابتداءً من 26,50 €",
         "Candlelight · تحية إلى مايكل جاكسون"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-eosk-party",
+    "date": "2026-12-19",
+    "time": "20:30",
+    "title": "Πάρτι του ΕΟΣ Καρδίτσας",
+    "venue": "Στέκι ΕΟΣΚ, Αντιμάχου 3",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/e.o.s_karditsas/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Karditsa Mountaineering Club, 3 Antimachou St",
+        "",
+        "Karditsa Mountaineering Club party"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Klubi i Alpinizmit i Kardicës, rruga Antimachou 3",
+        "",
+        "Festa e Klubit të Alpinizmit të Kardicës"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "نادي تسلق الجبال في كارديتسا، شارع أنتيماخو 3",
+        "",
+        "حفل نادي تسلق الجبال في كارديتسا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-19-football-syn-plyn",
+    "date": "2026-12-19",
+    "time": "21:00",
+    "title": "Football · Συν Πλην",
+    "venue": "Σκηνή Χρήστος Καράκης, Λογιωτάτου και Σμολένσκι",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "12€ · κρατήσεις 698 090 7800",
+    "description": "",
+    "url": "https://www.larissapress.gr/2026/12/15/dyo-teleftaies-parastaseis-gia-to-football-tou-thanasi-triaridi/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Christos Karakis Stage, Logiotatou and Smolenski Streets",
+        "€12 · book on 698 090 7800",
+        "Football · Syn Plyn"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Skena Christos Karakis, rrugët Logiotatou dhe Smolenski",
+        "12 € · rezervime në 698 090 7800",
+        "Football · Syn Plyn"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح خريستوس كاراكيس، تقاطع شارعي لوغيوتاتو وسمولينسكي",
+        "12 يورو · للحجز 698 090 7800",
+        "فوتبول · سين بلين"
       ]
     }
   },
@@ -5151,29 +5396,99 @@
     "town": "Τρίκαλα",
     "description": "",
     "tags": "Φεστιβάλ",
-    "price": "",
-    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "price": "Δωρεάν",
+    "url": "https://www.milosxotikon.gr/ekdiloseis/",
     "translations": {
       "en": [
         "",
         "Festival",
         "Matsopoulos Park",
-        "",
+        "Free",
         "Mill of the Elves"
       ],
       "sq": [
         "",
         "Festival",
         "Πάρκο Ματσόπουλου",
-        "",
+        "Falas",
         "Mulliri i kukudhëve"
       ],
       "ar": [
         "",
         "مهرجان",
         "Πάρκο Ματσόπουλου",
-        "",
+        "مجاناً",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-pedal-christoygenniatikes-kartes-gia-toys-agapimenoys-mas",
+    "date": "2026-12-20",
+    "time": "10:00–11:00",
+    "title": "Χριστουγεννιάτικες κάρτες για τους αγαπημένους μας · 8–15 ετών",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenniatikes-kartes-gia-toys-agapimenoys-mas",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas cards for our loved ones · ages 8–15"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Kartolina Krishtlindjesh për të dashurit · moshat 8–15"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "بطاقات عيد الميلاد لأحبائنا · للأعمار 8–15"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2026-12-20",
+    "date": "2026-12-20",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
       ]
     }
   },
@@ -5318,72 +5633,212 @@
     }
   },
   {
-    "id": "2026-12-20-r36",
+    "id": "2026-12-20-karditsa-arts-bazaar",
     "date": "2026-12-20",
-    "time": "11:30",
-    "title": "Το Μαγικό Εργαστήρι των Ξωτικών",
-    "venue": "Μύλος του Παππά",
-    "town": "Λάρισα",
-    "description": "",
-    "tags": "Παιδικά",
+    "time": "11:00",
+    "title": "Χριστουγεννιάτικο Μπαζάρ · Εικαστικός Όμιλος Καρδίτσας και Ηλιοτρόπιο, με τη συμμετοχή του υποστηρίΖΩ",
+    "venue": "Εικαστικός Όμιλος, Κτίριο Νέας Αγοράς",
+    "town": "Καρδίτσα",
+    "tags": "Παζάρι",
     "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "description": "",
+    "url": "https://www.instagram.com/karditsa_arts_culture/",
     "translations": {
       "en": [
         "",
-        "Children",
-        "Pappas Mill",
+        "Market",
+        "Arts Club, New Market Building",
         "",
-        "Magic elves workshop (ages 3–10)"
+        "Christmas bazaar · Karditsa Arts Club and Iliotropio, with Ypostirizo"
       ],
       "sq": [
         "",
-        "Fëmijë",
-        "Μύλος του Παππά",
+        "Pazar",
+        "Klubi i Arteve, Ndërtesa e Tregut të Ri",
         "",
-        "Το Μαγικό Εργαστήρι των Ξωτικών"
+        "Pazar Krishtlindjesh · Klubi i Arteve i Kardicës dhe Iliotropio, me Ypostirizo"
       ],
       "ar": [
         "",
+        "بازار",
+        "نادي الفنون، مبنى السوق الجديد",
+        "",
+        "بازار عيد الميلاد · نادي الفنون في كارديتسا وإليوتروبيو بمشاركة إبوستيريزو"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-scouts",
+    "date": "2026-12-20",
+    "time": "11:00–20:00",
+    "title": "Χριστουγεννιάτικο bazaar του 3ου Συστήματος Προσκόπων",
+    "venue": "Αρχή πεζόδρομου Ασκληπιού",
+    "town": "Τρίκαλα",
+    "tags": "Πολιτισμός",
+    "price": "",
+    "description": "",
+    "url": "https://trikalaculture.gr/events/χριστουγεννιάτικο-bazaar-από-το-3ο-σύστημα-π/",
+    "translations": {
+      "en": [
+        "",
+        "Culture",
+        "Entrance to Asklipiou pedestrian street",
+        "",
+        "Christmas bazaar by the 3rd Scout Group"
+      ],
+      "sq": [
+        "",
+        "Kulturë",
+        "Hyrja e rrugës këmbësore Asklipiou",
+        "",
+        "Pazar Krishtlindjesh i Grupit të 3-të të Skautëve"
+      ],
+      "ar": [
+        "",
+        "ثقافة",
+        "مدخل شارع أسكليبيو للمشاة",
+        "",
+        "بازار عيد الميلاد لفرقة الكشافة الثالثة"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-20",
+    "date": "2026-12-20",
+    "time": "11:00–14:00",
+    "title": "Let Yourself Be Loved — Resistance: Can You Receive? · Νάντια Αγγελούλη / SciArt Research",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Let Yourself Be Loved — Resistance: Can You Receive? · Nadia Angelouli / SciArt Research"
+      ],
+      "sq": [
+        "",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Let Yourself Be Loved — Resistance: Can You Receive? · Nadia Angelouli / SciArt Research"
+      ],
+      "ar": [
+        "",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "Let Yourself Be Loved — Resistance: Can You Receive? · Nadia Angelouli / SciArt Research"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-r36",
+    "date": "2026-12-20",
+    "time": "11:30–14:00",
+    "title": "Μαγικό Χριστουγεννιάτικο Εργαστήρι",
+    "venue": "Μύλος του Παππά",
+    "town": "Λάρισα",
+    "description": "Χειροτεχνίες, ζωγραφική και παιχνίδι για παιδιά όλων των ηλικιών.",
+    "tags": "Παιδικά",
+    "price": "Ελεύθερη είσοδος",
+    "url": "https://www.larissa.gov.gr/events/magiko-christougenniatiko-ergastiri-gia-mikrous-kai-megalous-sto-mylo-tou-pappa/?occurrence=2026-12-19",
+    "translations": {
+      "en": [
+        "Crafts, painting and games for children of all ages.",
+        "Children",
+        "Pappas Mill",
+        "Free admission",
+        "Magical Christmas Workshop"
+      ],
+      "sq": [
+        "Punëdore, pikturë dhe lojëra për fëmijë të të gjitha moshave.",
+        "Fëmijë",
+        "Μύλος του Παππά",
+        "Hyrja falas",
+        "Punëtoria magjike e Krishtlindjeve"
+      ],
+      "ar": [
+        "أشغال يدوية ورسم وألعاب للأطفال من جميع الأعمار.",
         "أطفال",
         "Μύλος του Παππά",
-        "",
-        "Το Μαγικό Εργαστήρι των Ξωτικών"
+        "الدخول مجاني",
+        "ورشة عيد الميلاد السحرية"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-pedal-mpoykitses-gia-ton-agio-vasili",
+    "date": "2026-12-20",
+    "time": "11:30–12:30",
+    "title": "Μπουκίτσες για τον Άγιο Βασίλη · 5–10 ετών",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/mpoykitses-gia-ton-agio-vasili",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Treats for Santa · ages 5–10"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Ëmbëlsira për Babagjyshin · moshat 5–10"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "حلويات لسانتا · للأعمار 5–10"
       ]
     }
   },
   {
     "id": "2026-12-20-r93",
     "date": "2026-12-20",
-    "time": "12:00",
-    "title": "Μουσικές και παιδικές δράσεις",
-    "venue": "Πατρόκλου & Μ. Αλεξάνδρου",
+    "time": "12:00–15:00",
+    "title": "Frozen Christmas: Η μαγεία του Παγωμένου Βασιλείου",
+    "venue": "Μ. Αλεξάνδρου & Πατρόκλου",
     "town": "Λάρισα",
-    "description": "",
+    "description": "Μουσικοκινητικά παιχνίδια, παιχνίδι στόχου και ζωγραφική προσώπου.",
     "tags": "Παιδικά",
     "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "url": "https://www.larissa.gov.gr/events/magika-christougenna-apo-ton-eboriko-syllogo-larisas-kai-tin-antidimarchia-politismou-tou-dimou-larisaion/?occurrence=2026-12-20",
     "translations": {
       "en": [
-        "",
+        "Music and movement games, a target game and face painting.",
         "Children",
-        "Patroklou & Megalou Alexandrou",
+        "M. Alexandrou and Patroklou Streets",
         "",
-        "Music and children’s activities"
+        "Frozen Christmas: The Magic of the Frozen Kingdom"
       ],
       "sq": [
-        "",
+        "Lojëra me muzikë dhe lëvizje, lojë me objektiv dhe pikturim fytyre.",
         "Fëmijë",
-        "Πατρόκλου & Μ. Αλεξάνδρου",
+        "Rrugët M. Alexandrou dhe Patroklou",
         "",
-        "Μουσικές και παιδικές δράσεις"
+        "Krishtlindje të ngrira: Magjia e mbretërisë së akullt"
       ],
       "ar": [
-        "",
+        "ألعاب موسيقية وحركية ولعبة تصويب ورسم على الوجوه.",
         "أطفال",
-        "Πατρόκλου & Μ. Αλεξάνδρου",
+        "تقاطع شارعي م. ألكساندرو وباتروكلو",
         "",
-        "Μουσικές και παιδικές δράσεις"
+        "عيد الميلاد المتجمّد: سحر المملكة الجليدية"
       ]
     }
   },
@@ -5462,31 +5917,31 @@
     "date": "2026-12-20",
     "time": "17:00",
     "title": "Η Νύχτα των Ευχών",
-    "venue": "Φάρσαλα",
+    "venue": "Κεντρική Πλατεία",
     "town": "Φάρσαλα",
     "description": "",
     "tags": "Φεστιβάλ",
     "price": "",
-    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "url": "https://www.ifarsala.gr/2026/12/14/farsala-i-nychta-ton-efchon-tin-kyriaki-20-dekemvriou-stin-kentriki-plateia-dorean-fanarakia-mousiki-kai-edesmata/",
     "translations": {
       "en": [
         "",
         "Festival",
-        "Farsala",
+        "Central Square",
         "",
         "Η Νύχτα των Ευχών"
       ],
       "sq": [
         "",
         "Festival",
-        "Φάρσαλα",
+        "Sheshi Qendror",
         "",
         "Η Νύχτα των Ευχών"
       ],
       "ar": [
         "",
         "مهرجان",
-        "Φάρσαλα",
+        "الساحة المركزية",
         "",
         "Η Νύχτα των Ευχών"
       ]
@@ -5528,6 +5983,111 @@
     }
   },
   {
+    "id": "2026-12-20-mouzaki-serenata",
+    "date": "2026-12-20",
+    "time": "18:00",
+    "title": "Το Μουσικό Σπίτι της Σερενάτας",
+    "venue": "Κινηματοθέατρο Μουζακίου",
+    "town": "Μουζάκι",
+    "tags": "Παιδικά",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mouzaki Cinema Theatre",
+        "",
+        "The Musical House of Serenata"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Kinoteatri i Mouzakit",
+        "",
+        "Shtëpia muzikore e Serenatës"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "دار السينما والمسرح في موزاكي",
+        "",
+        "بيت سيريناتا الموسيقي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-pedal-christoygenniatiki-cheirotechnia",
+    "date": "2026-12-20",
+    "time": "18:00–19:00",
+    "title": "Γούρι σε δύο ρόδες · ενήλικες",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenniatiki-cheirotechnia",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "A lucky charm on two wheels · adults"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Hajmali me dy rrota · për të rritur"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "تميمة حظ على عجلتين · للكبار"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-mill-1815-1",
+    "date": "2026-12-20",
+    "time": "18:15–19:15",
+    "title": "Χριστουγεννιάτικο Show – Σχολή Χορού Μαρία Βασιλοπούλου",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "Christmas show · Maria Vasilopoulou Dance School"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shfaqje Krishtlindjesh · Shkolla e Kërcimit Maria Vasilopoulou"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "عرض عيد الميلاد · مدرسة ماريا فاسيلوبولو للرقص"
+      ]
+    }
+  },
+  {
     "id": "2026-12-20-r94",
     "date": "2026-12-20",
     "time": "18:30",
@@ -5563,6 +6123,146 @@
     }
   },
   {
+    "id": "2026-12-20-ven-seremos-anniversary-rempetiko",
+    "date": "2026-12-20",
+    "time": "19:00–23:00",
+    "title": "1 χρόνος Ven, seremos · Ρεμπέτικο live με Κώστα Γκαϊφυλλιά και Χρήστο Καρρά",
+    "venue": "Κοινωνικός Χώρος Ven, seremos, Καλλιάρχου 14–16",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Ven, seremos Social Space, 14–16 Kalliarchou St",
+        "",
+        "One year of Ven, seremos · Live rebetiko with Kostas Gaifyllias and Christos Karras"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Hapësira Sociale Ven, seremos, rruga Kalliarchou 14–16",
+        "",
+        "Një vit Ven, seremos · Rebetiko live me Kostas Gaifyllias dhe Christos Karras"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "فضاء Ven, seremos الاجتماعي، شارع كاليارخو 14–16",
+        "",
+        "عام على Ven, seremos · ريبيتيكو حي مع كوستاس غايفيلياس وخريستوس كاراس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-pedal-christoygenna-me-chilies-koykides",
+    "date": "2026-12-20",
+    "time": "19:30–20:30",
+    "title": "Χριστούγεννα με χίλιες κουκίδες · ενήλικες",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenna-me-chilies-koykides",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas in a thousand dots · adults"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Krishtlindje me një mijë pika · për të rritur"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "عيد الميلاد بألف نقطة · للكبار"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-dogville",
+    "date": "2026-12-20",
+    "time": "20:00",
+    "title": "Dogville (2003) · Προβολή από την κινηματογραφική ομάδα L’Écran Libre",
+    "venue": "Κοινωνικός Χώρος Αλληλεγγύης και Αγώνα Καρδίτσας",
+    "town": "Καρδίτσα",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/l_ecran_libre/",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Karditsa Social Space for Solidarity and Struggle",
+        "",
+        "Dogville (2003) · Screening by L’Écran Libre"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Hapësira Sociale e Solidaritetit dhe Luftës në Kardicë",
+        "",
+        "Dogville (2003) · Shfaqje nga L’Écran Libre"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "فضاء التضامن والنضال الاجتماعي في كارديتسا",
+        "",
+        "دوغفيل (2003) · عرض من مجموعة L’Écran Libre"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-20-football-syn-plyn",
+    "date": "2026-12-20",
+    "time": "20:00",
+    "title": "Football · Συν Πλην",
+    "venue": "Σκηνή Χρήστος Καράκης, Λογιωτάτου και Σμολένσκι",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "12€ · κρατήσεις 698 090 7800",
+    "description": "",
+    "url": "https://www.larissapress.gr/2026/12/15/dyo-teleftaies-parastaseis-gia-to-football-tou-thanasi-triaridi/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Christos Karakis Stage, Logiotatou and Smolenski Streets",
+        "€12 · book on 698 090 7800",
+        "Football · Syn Plyn"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Skena Christos Karakis, rrugët Logiotatou dhe Smolenski",
+        "12 € · rezervime në 698 090 7800",
+        "Football · Syn Plyn"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح خريستوس كاراكيس، تقاطع شارعي لوغيوتاتو وسمولينسكي",
+        "12 يورو · للحجز 698 090 7800",
+        "فوتبول · سين بلين"
+      ]
+    }
+  },
+  {
     "id": "2026-12-20-smouth-vevilonia",
     "date": "2026-12-20",
     "time": "20:15",
@@ -5572,24 +6272,24 @@
     "tags": "Θέατρο",
     "price": "14€ / 10€ φοιτητικό",
     "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
-    "description": "Μειωμένο φοιτητικό εισιτήριο μόνο στο ταμείο.",
+    "description": "Ακολουθεί συζήτηση για την τέχνη με τον Χρήστο Παπανικολάου και τον Δημήτρη Ζουρούδη. Κρατήσεις 2411 812432. Φοιτητικό 10 € στο ταμείο.",
     "translations": {
       "en": [
-        "Student tickets are available at the box office.",
+        "Followed by an art discussion with Christos Papanikolaou and Dimitris Zouroudis. Booking 2411 812432. €10 student tickets at the box office.",
         "Theatre",
         "SYNERGEIO, 22 Oikonomou ex Oikonomon",
         "€14 / €10 students",
         "Work of Art or Sacrilege · SMouTh"
       ],
       "sq": [
-        "Biletat për studentët ofrohen në biletari.",
+        "Më pas diskutim mbi artin me Christos Papanikolaou dhe Dimitris Zouroudis. Rezervime në 2411 812432. Bileta studentore 10 € në biletari.",
         "Teatër",
         "SYNERGEIO, 22 Oikonomou ex Oikonomon",
         "14 € / 10 € për studentët",
         "Vepër arti apo përdhosje · SMouTh"
       ],
       "ar": [
-        "تذاكر الطلاب متاحة في شباك التذاكر.",
+        "يتبع العرض نقاش عن الفن مع خريستوس بابانيكولاو وديميتريس زوروديس. للحجز 2411 812432. تذاكر الطلاب بـ10 يورو في شباك التذاكر.",
         "مسرح",
         "SYNERGEIO, 22 Oikonomou ex Oikonomon",
         "١٤ يورو / ١٠ يورو للطلاب",
@@ -5606,28 +6306,28 @@
     "town": "Λάρισα",
     "description": "",
     "tags": "Μουσική",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "12 € / 10 €",
+    "url": "https://www.larissa.gov.gr/se-giortinous-rythmous-i-larisa-me-tin-apopsini-synavlia-tis-sol-junior-synechizetai-to-plousio-christougenniatiko-programma-ekdiloseon-tou-dimou-larisaion/",
     "translations": {
       "en": [
         "",
         "Music",
         "Municipal Conservatory",
-        "",
+        "€12 / €10",
         "Larissa Symphony Orchestra concert"
       ],
       "sq": [
         "",
         "Muzikë",
         "Δημοτικό Ωδείο",
-        "",
+        "12 € / 10 €",
         "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
       ],
       "ar": [
         "",
         "موسيقى",
         "Δημοτικό Ωδείο",
-        "",
+        "12 / 10 يورو",
         "Εορταστική Συναυλία Συμφωνικής Ορχήστρας Λάρισας"
       ]
     }
@@ -5668,6 +6368,41 @@
     }
   },
   {
+    "id": "2026-12-21-mill-1030-2",
+    "date": "2026-12-21",
+    "time": "10:30–11:00",
+    "title": "«Ο Μάγος του Οζ και το Μυστικό της Ανακύκλωσης»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz and the Secret of Recycling"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit dhe sekreti i riciklimit"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز وسر إعادة التدوير"
+      ]
+    }
+  },
+  {
     "id": "2026-12-21-r67",
     "date": "2026-12-21",
     "time": "11:00–21:30",
@@ -5699,6 +6434,111 @@
         "طاحونة باباس",
         "الدخول مجاني",
         "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-pedal-to-moysiko-scholeio-karditsas-dinei-rythmo-sta-christoygenna",
+    "date": "2026-12-21",
+    "time": "11:30",
+    "title": "Γιορτινές μελωδίες · Μουσικό Σχολείο Καρδίτσας",
+    "venue": "Κεντρική Πλατεία Ελευθερίας",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/to-moysiko-scholeio-karditsas-dinei-rythmo-sta-christoygenna",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Central Eleftherias Square",
+        "Free",
+        "Festive melodies · Karditsa Music School"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Sheshi qendror Eleftherias",
+        "Falas",
+        "Melodi festive · Shkolla e Muzikës e Kardicës"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "ساحة إلفثيرياس المركزية",
+        "مجاناً",
+        "ألحان احتفالية · مدرسة الموسيقى في كارديتسا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-mill-1130-3",
+    "date": "2026-12-21",
+    "time": "11:30–12:00",
+    "title": "«Ο Μάγος του Οζ και το Μυστικό της Ανακύκλωσης»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz and the Secret of Recycling"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit dhe sekreti i riciklimit"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز وسر إعادة التدوير"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-mill-1215-4",
+    "date": "2026-12-21",
+    "time": "12:15–12:45",
+    "title": "7ο Δημοτικό Σχολείο Τρικάλων",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Πολιτισμός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Culture",
+        "Mill of the Elves",
+        "Free",
+        "7th Primary School of Trikala"
+      ],
+      "sq": [
+        "",
+        "Kulturë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shkolla Fillore e 7-të e Trikalës"
+      ],
+      "ar": [
+        "",
+        "ثقافة",
+        "طاحونة الجان",
+        "مجاناً",
+        "المدرسة الابتدائية السابعة في تريكالا"
       ]
     }
   },
@@ -5738,37 +6578,247 @@
     }
   },
   {
+    "id": "2026-12-21-mill-1700-5",
+    "date": "2026-12-21",
+    "time": "17:00–18:00",
+    "title": "Στον ρυθμό των Χριστουγέννων – Σχολή Χορού «Χοροβήματα»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "To the Rhythm of Christmas · Chorovimata Dance School"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Në ritmin e Krishtlindjeve · Shkolla e Kërcimit Chorovimata"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "على إيقاع عيد الميلاد · مدرسة خوروفيماتا للرقص"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-mouzaki-odeio",
+    "date": "2026-12-21",
+    "time": "18:00",
+    "title": "Χριστουγεννιάτικη συναυλία Δημοτικού Ωδείου Μουζακίου",
+    "venue": "Κινηματοθέατρο Μουζακίου",
+    "town": "Μουζάκι",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mouzaki Cinema Theatre",
+        "",
+        "Christmas concert · Mouzaki Municipal Conservatory"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Kinoteatri i Mouzakit",
+        "",
+        "Koncert Krishtlindjesh · Konservatori Bashkiak i Mouzakit"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "دار السينما والمسرح في موزاكي",
+        "",
+        "حفل عيد الميلاد · المعهد الموسيقي البلدي في موزاكي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-pedal-i-ploympo-kai-i-malamo",
+    "date": "2026-12-21",
+    "time": "18:00–19:00",
+    "title": "Η Πλουμπώ και η Μαλάμω · 5–10 ετών",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Πλήρες κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/i-ploympo-kai-i-malamo",
+    "translations": {
+      "en": [
+        "Fully booked at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Ploumpo and Malamo · ages 5–10"
+      ],
+      "sq": [
+        "Vendet ishin plot në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Ploumpo dhe Malamo · moshat 5–10"
+      ],
+      "ar": [
+        "كانت جميع الأماكن محجوزة عند التحقق.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "بلومبو ومالامو · للأعمار 5–10"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-flautissimo",
+    "date": "2026-12-21",
+    "time": "19:00–20:00",
+    "title": "Flautissimo · Χριστουγεννιάτικη συναυλία",
+    "venue": "Μουσείο Τσιτσάνη",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://trikalaculture.gr/events/χριστουγεννιάτικη-συναυλία-του-μουσ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Tsitsanis Museum",
+        "",
+        "Flautissimo · Christmas concert"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Muzeu Tsitsanis",
+        "",
+        "Flautissimo · Koncert Krishtlindjesh"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "متحف تسيتسانيس",
+        "",
+        "Flautissimo · حفل عيد الميلاد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-pedal-zeygara-synaylia",
+    "date": "2026-12-21",
+    "time": "19:00–22:00",
+    "title": "Χριστουγεννιάτικη συναυλία · Κατερίνα Ζευγαρά",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/zeygara-synaylia",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Christmas Pedal",
+        "Free",
+        "Christmas concert · Katerina Zevgara"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Koncert Krishtlindjesh · Katerina Zevgara"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "حفل عيد الميلاد · كاترينا زيفغارا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-21-pedal-christoygenna-sto-piato-mas",
+    "date": "2026-12-21",
+    "time": "19:30–20:30",
+    "title": "Χριστούγεννα στο πιάτο μας · ενήλικες",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenna-sto-piato-mas",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas on our plate · adults"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Krishtlindjet në pjatën tonë · për të rritur"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "عيد الميلاد في أطباقنا · للكبار"
+      ]
+    }
+  },
+  {
     "id": "2026-12-21-r42",
     "date": "2026-12-21",
     "time": "21:00",
     "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
-    "venue": "Θέατρο Κώστας Τσιάνος",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
     "town": "Λάρισα",
     "description": "",
     "tags": "Θέατρο",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "url": "https://www.thessaliko-theatre.gr/general-news/deltio-typou-kentriki-skini-taxidi-mias-megalis-meras-mesa-sti-nychta-afisa-trailer/",
     "translations": {
       "en": [
         "",
         "Theatre",
-        "Kostas Tsianos Theatre",
-        "",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
         "Long Day’s Journey into Night"
       ],
       "sq": [
         "",
         "Teatër",
-        "Θέατρο Κώστας Τσιάνος",
-        "",
-        "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα"
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
       ],
       "ar": [
         "",
         "مسرح",
-        "Θέατρο Κώστας Τσιάνος",
-        "",
-        "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα"
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
       ]
     }
   },
@@ -5808,6 +6858,76 @@
     }
   },
   {
+    "id": "LAR-KAT-MI2-RUN-2026-12-22",
+    "date": "2026-12-22",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-mill-1030-6",
+    "date": "2026-12-22",
+    "time": "10:30–11:00",
+    "title": "«Ο Μάγος Του Οζ και το Μυστικό της Ανακύκλωσης»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz and the Secret of Recycling"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit dhe sekreti i riciklimit"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز وسر إعادة التدوير"
+      ]
+    }
+  },
+  {
     "id": "2026-12-22-r67",
     "date": "2026-12-22",
     "time": "11:00–21:30",
@@ -5843,6 +6963,76 @@
     }
   },
   {
+    "id": "2026-12-22-mill-1130-7",
+    "date": "2026-12-22",
+    "time": "11:30–12:00",
+    "title": "«Ο Μάγος Του Οζ και το Μυστικό της Ανακύκλωσης»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz and the Secret of Recycling"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit dhe sekreti i riciklimit"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز وسر إعادة التدوير"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-mill-1700-8",
+    "date": "2026-12-22",
+    "time": "17:00–18:00",
+    "title": "Αθλητικός Σύλλογος Budokai – Μαχητές Tρικάλων",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "Budokai Sports Club · Trikala Fighters"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Klubi Sportiv Budokai · Luftëtarët e Trikalës"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "نادي بودوكاي الرياضي · مقاتلو تريكالا"
+      ]
+    }
+  },
+  {
     "id": "2026-12-22-r44",
     "date": "2026-12-22",
     "time": "18:00",
@@ -5874,6 +7064,111 @@
         "Πολιτιστικό Κέντρο",
         "",
         "Ταξίδι στο φως των Χριστουγέννων"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-irthan-ta-christougenna-dol",
+    "date": "2026-12-22",
+    "time": "18:00",
+    "title": "Ήρθαν τα Χριστούγεννα! · Φιλαρμονική και Παιδική Χορωδία Δ.Ω.Λ.",
+    "venue": "Αίθριο Δημοτικού Ωδείου Λάρισας",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "Ελεύθερη είσοδος",
+    "description": "",
+    "url": "https://www.larissa.gov.gr/events/irthan-ta-christougenna-sto-dimotiko-odeio-larisas/?occurrence=2026-12-22",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Larissa Municipal Conservatory atrium",
+        "Free admission",
+        "Christmas is here! · Larissa Municipal Conservatory Philharmonic and Children’s Choir"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Atriumi i Konservatorit Bashkiak të Larisës",
+        "Hyrja falas",
+        "Erdhën Krishtlindjet! · Filarmonia dhe Kori i Fëmijëve i Konservatorit Bashkiak të Larisës"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "بهو معهد لاريسا البلدي للموسيقى",
+        "الدخول مجاني",
+        "حلّ عيد الميلاد! · الفرقة الفيلهارمونية وجوقة الأطفال التابعة لمعهد لاريسا البلدي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-mill-1800-9",
+    "date": "2026-12-22",
+    "time": "18:00–19:00",
+    "title": "Πολιτιστικός και Χορευτικός Σύλλογος «Μετεώρων Παρέα»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "Meteóron Paréa Cultural and Dance Association"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shoqata Kulturore dhe e Kërcimit Meteóron Paréa"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "جمعية ميتيورون باريا للثقافة والرقص"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-pedal-dj-panagiotis-doylopoylos",
+    "date": "2026-12-22",
+    "time": "18:00–21:00",
+    "title": "DJ set · Παναγιώτης Δουλόπουλος",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/dj-panagiotis-doylopoylos",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Christmas Pedal",
+        "Free",
+        "DJ set · Panagiotis Doulopoulos"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Set DJ · Panagiotis Doulopoulos"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "عرض دي جي · باناغيوتيس دولوبولوس"
       ]
     }
   },
@@ -5948,6 +7243,111 @@
     }
   },
   {
+    "id": "2026-12-22-pedal-odeio-karditsas-konstantinos-eythymiadis",
+    "date": "2026-12-22",
+    "time": "20:00–22:00",
+    "title": "Συναυλία Ωδείου Καρδίτσας Κωνσταντίνος Ευθυμιάδης",
+    "venue": "Πλατεία Πλαστήρα",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/odeio-karditsas-konstantinos-eythymiadis",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Plastira Square",
+        "Free",
+        "Karditsa Conservatory concert · Konstantinos Efthymiadis"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Sheshi Plastira",
+        "Falas",
+        "Koncert i Konservatorit të Kardicës · Konstantinos Efthymiadis"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "ساحة بلاستيرا",
+        "مجاناً",
+        "حفل معهد كارديتسا الموسيقي · كونستانتينوس إفثيمياديس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-scrooge",
+    "date": "2026-12-22",
+    "time": "20:30",
+    "title": "Τα Χριστούγεννα του Τσιγγούνη · Vocialίστες",
+    "venue": "Μουσείο Τσιτσάνη",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "",
+    "description": "",
+    "url": "https://www.trikalanews.gr/trikala-christougenna-tsiggouni-mouseio-tsitsani/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Tsitsanis Museum",
+        "",
+        "A Miser’s Christmas · Vocialistes"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Muzeu Tsitsanis",
+        "",
+        "Krishtlindjet e një koprraci · Vocialistes"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "متحف تسيتسانيس",
+        "",
+        "عيد ميلاد البخيل · Vocialistes"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-22-thessaliko-taxidi",
+    "date": "2026-12-22",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
     "id": "2026-12-23-r70",
     "date": "2026-12-23",
     "time": "10:00–22:00",
@@ -5983,6 +7383,76 @@
     }
   },
   {
+    "id": "LAR-KAT-MI2-RUN-2026-12-23",
+    "date": "2026-12-23",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-mill-1030-10",
+    "date": "2026-12-23",
+    "time": "10:30–11:00",
+    "title": "«Ο Μάγος του Οζ και το Μυστικό της Ανακύκλωσης»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz and the Secret of Recycling"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit dhe sekreti i riciklimit"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز وسر إعادة التدوير"
+      ]
+    }
+  },
+  {
     "id": "2026-12-23-r67",
     "date": "2026-12-23",
     "time": "11:00–21:30",
@@ -6014,6 +7484,76 @@
         "طاحونة باباس",
         "الدخول مجاني",
         "SEPTIMA · معرض عيد الميلاد للمجوهرات المصنوعة يدوياً وتميمة الحظ لعام 2027"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-mill-1115-11",
+    "date": "2026-12-23",
+    "time": "11:15–11:45",
+    "title": "Ο Μαγος του Οζ: «Ο Δρόμος προς την Σμαραγδένια Πύλη» – 9ο Δημοτικό Σχολείο",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz: The Road to the Emerald Gate · 9th Primary School"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit: Rruga drejt portës së smeraldit · Shkolla Fillore e 9-të"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز: الطريق إلى بوابة الزمرد · المدرسة الابتدائية التاسعة"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-mill-1145-12",
+    "date": "2026-12-23",
+    "time": "11:45–12:15",
+    "title": "«Ο Μάγος του Οζ και το Μυστικό της Ανακύκλωσης»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz and the Secret of Recycling"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit dhe sekreti i riciklimit"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز وسر إعادة التدوير"
       ]
     }
   },
@@ -6088,6 +7628,146 @@
     }
   },
   {
+    "id": "2026-12-23-pedal-mpoykitses-gia-ton-agio-vasili",
+    "date": "2026-12-23",
+    "time": "18:00–19:00",
+    "title": "Μπουκίτσες για τον Άγιο Βασίλη · 5–10 ετών",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/mpoykitses-gia-ton-agio-vasili",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Treats for Santa · ages 5–10"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Ëmbëlsira për Babagjyshin · moshat 5–10"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "حلويات لسانتا · للأعمار 5–10"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-giortini-lixi-baletou",
+    "date": "2026-12-23",
+    "time": "19:00",
+    "title": "Γιορτινή λήξη των ανοιχτών μαθημάτων της Δημοτικής Σχολής Μπαλέτου",
+    "venue": "Σκηνή Μπαλέτου, Μύλος του Παππά",
+    "town": "Λάρισα",
+    "tags": "Χορός",
+    "price": "Ελεύθερη είσοδος · χωρίς κράτηση",
+    "description": "",
+    "url": "https://www.larissa.gov.gr/giortina-anoichta-mathimata-i-mian-efchi-allios-sti-dimotiki-scholi-baletou-larisas/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Ballet Stage, Pappas Mill",
+        "Free admission · no booking required",
+        "Festive finale of the Municipal Ballet School’s open classes"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Skena e Baletit, Mulliri i Papas",
+        "Hyrja falas · pa rezervim",
+        "Mbyllja festive e orëve të hapura të Shkollës Bashkiake të Baletit"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "منصة الباليه، طاحونة باباس",
+        "الدخول مجاني · دون حجز",
+        "ختام احتفالي لدروس مدرسة الباليه البلدية المفتوحة"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-mill-1900-13",
+    "date": "2026-12-23",
+    "time": "19:00–21:00",
+    "title": "Drums Over the Rainbow – Kostas Milonas Drums Academy",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Drums Over the Rainbow – Kostas Milonas Drums Academy"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Drums Over the Rainbow – Kostas Milonas Drums Academy"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Drums Over the Rainbow – Kostas Milonas Drums Academy"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-pedal-xristoygenniatiko-party-disco-night",
+    "date": "2026-12-23",
+    "time": "19:00–21:30",
+    "title": "Disco Night · Τμήμα Μουσικής Τεχνολογίας",
+    "venue": "Κεντρική Πλατεία Ελευθερίας",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/xristoygenniatiko-party-disco-night",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Central Eleftherias Square",
+        "Free",
+        "Disco Night · Music Technology Department"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Sheshi qendror Eleftherias",
+        "Falas",
+        "Natë disko · Departamenti i Teknologjisë Muzikore"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "ساحة إلفثيرياس المركزية",
+        "مجاناً",
+        "ليلة ديسكو · قسم تكنولوجيا الموسيقى"
+      ]
+    }
+  },
+  {
     "id": "2026-12-23-r98",
     "date": "2026-12-23",
     "time": "19:30",
@@ -6158,6 +7838,76 @@
     }
   },
   {
+    "id": "2026-12-23-wisedog-placelessness",
+    "date": "2026-12-23",
+    "time": "20:00",
+    "title": "Placelessness",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Placelessness"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Placelessness"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Placelessness"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-23-thessaliko-taxidi",
+    "date": "2026-12-23",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
     "id": "2026-12-24-r70",
     "date": "2026-12-24",
     "time": "10:00–22:00",
@@ -6189,6 +7939,41 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-pedal-christoygenniatikes-vomves-sporon",
+    "date": "2026-12-24",
+    "time": "10:00–11:00",
+    "title": "Χριστουγεννιάτικες βόμβες σπόρων · 6–12 ετών",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenniatikes-vomves-sporon",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas seed bombs · ages 6–12"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Bomba me fara për Krishtlindje · moshat 6–12"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "كرات البذور لعيد الميلاد · للأعمار 6–12"
       ]
     }
   },
@@ -6228,6 +8013,76 @@
     }
   },
   {
+    "id": "2026-12-24-mouzaki-kalanta",
+    "date": "2026-12-24",
+    "time": "11:00",
+    "title": "Κάλαντα της Φιλαρμονικής του Ωδείου",
+    "venue": "Οδός Αντώνη Βασιλείου",
+    "town": "Μουζάκι",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Antoni Vasiliou St",
+        "",
+        "Carols by the Conservatory Philharmonic"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Rruga Antoni Vasiliou",
+        "",
+        "Këngë Krishtlindjesh nga Filarmonia e Konservatorit"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "شارع أنطوني فاسيليو",
+        "",
+        "ترانيم عيد الميلاد مع الفرقة الفيلهارمونية للمعهد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-pedal-face-painting",
+    "date": "2026-12-24",
+    "time": "11:30–12:30",
+    "title": "Χριστουγεννιάτικο face painting",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/face-painting",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas face painting"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Pikturim fytyre për Krishtlindje"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "رسم على الوجوه بمناسبة عيد الميلاد"
+      ]
+    }
+  },
+  {
     "id": "2026-12-24-r45",
     "date": "2026-12-24",
     "time": "12:00",
@@ -6259,6 +8114,146 @@
         "Εμπορικό κέντρο",
         "",
         "Κάλαντα – Φιλαρμονική"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-mill-1230-14",
+    "date": "2026-12-24",
+    "time": "12:30–13:30",
+    "title": "«Ο Μάγος του Οζ» – Θεατρική Παράσταση",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz · Theatre performance"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit · Shfaqje teatrore"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز · عرض مسرحي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-mill-1730-15",
+    "date": "2026-12-24",
+    "time": "17:30–18:00",
+    "title": "«Ενα Πιάνο μια Φωνή» LIVE",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "One Piano, One Voice · Live"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Një piano, një zë · Live"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "بيانو واحد وصوت واحد · عرض حي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-mill-1900-16",
+    "date": "2026-12-24",
+    "time": "19:00–21:00",
+    "title": "Sunset Groove Live",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Sunset Groove Live"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Sunset Groove Live"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Sunset Groove Live"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-24-kileler-christmas-party",
+    "date": "2026-12-24",
+    "time": "19:00",
+    "title": "Christmas Party",
+    "venue": "Κοινωνικό Κέντρο Κιλελέρ, Τζαβέλλα 83",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "Οι πόρτες ανοίγουν στις 19:00.",
+    "url": "https://www.instagram.com/kileler.r/",
+    "translations": {
+      "en": [
+        "Doors open at 19:00.",
+        "Music",
+        "Kileler Social Centre, 83 Tzavella St",
+        "",
+        "Christmas Party"
+      ],
+      "sq": [
+        "Dyert hapen në orën 19:00.",
+        "Muzikë",
+        "Qendra Sociale Kileler, rruga Tzavella 83",
+        "",
+        "Christmas Party"
+      ],
+      "ar": [
+        "تفتح الأبواب الساعة 19:00.",
+        "موسيقى",
+        "مركز كيليلر الاجتماعي، شارع تزافيلا 83",
+        "",
+        "Christmas Party"
       ]
     }
   },
@@ -6298,6 +8293,41 @@
     }
   },
   {
+    "id": "2026-12-24-wisedog-sotirisotirisotiris",
+    "date": "2026-12-24",
+    "time": "20:00",
+    "title": "SOTIRISOTIRISOTIRIS",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "SOTIRISOTIRISOTIRIS"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "SOTIRISOTIRISOTIRIS"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "SOTIRISOTIRISOTIRIS"
+      ]
+    }
+  },
+  {
     "id": "2026-12-25-r70",
     "date": "2026-12-25",
     "time": "10:00–22:00",
@@ -6329,6 +8359,181 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-mill-1200-17",
+    "date": "2026-12-25",
+    "time": "12:00–13:00",
+    "title": "Christmas Saxophone LIVE",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Christmas Saxophone LIVE"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Christmas Saxophone LIVE"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Christmas Saxophone LIVE"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-mill-1300-18",
+    "date": "2026-12-25",
+    "time": "13:00–14:00",
+    "title": "«Ο Μάγος του Οζ» – Θεατρική Παράσταση",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz · Theatre performance"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit · Shfaqje teatrore"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز · عرض مسرحي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-mill-1700-19",
+    "date": "2026-12-25",
+    "time": "17:00–19:30",
+    "title": "Aladala Band Live",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Aladala Band Live"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Aladala Band Live"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Aladala Band Live"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-mill-1730-20",
+    "date": "2026-12-25",
+    "time": "17:30–18:30",
+    "title": "Magical Violin Live by Stefanos Sekeroglou",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Magical Violin Live by Stefanos Sekeroglou"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magical Violin Live by Stefanos Sekeroglou"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Magical Violin Live by Stefanos Sekeroglou"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-25-wisedog-achilleas",
+    "date": "2026-12-25",
+    "time": "20:00",
+    "title": "Achilleas",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Achilleas"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Achilleas"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Achilleas"
       ]
     }
   },
@@ -6403,6 +8608,321 @@
     }
   },
   {
+    "id": "2026-12-26-mouzaki-magic",
+    "date": "2026-12-26",
+    "time": "11:30",
+    "title": "Magic Show",
+    "venue": "Κεντρική Πλατεία Μουζακίου",
+    "town": "Μουζάκι",
+    "tags": "Παιδικά",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mouzaki Central Square",
+        "",
+        "Magic Show"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Sheshi Qendror i Mouzakit",
+        "",
+        "Magic Show"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "الساحة المركزية في موزاكي",
+        "",
+        "Magic Show"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-mill-1200-21",
+    "date": "2026-12-26",
+    "time": "12:00–13:00",
+    "title": "«Mια πιτσιλιά χάους»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mill of the Elves",
+        "Free",
+        "A Splash of Chaos"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Një spërkatje kaosi"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "طاحونة الجان",
+        "مجاناً",
+        "رشة من الفوضى"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-mill-1300-22",
+    "date": "2026-12-26",
+    "time": "13:00–14:00",
+    "title": "Βιβλιοπαρουσίαση «Το Tέλειο Πάρτυ»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Βιβλίο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Books",
+        "Mill of the Elves",
+        "Free",
+        "Book presentation · The Perfect Party"
+      ],
+      "sq": [
+        "",
+        "Libra",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Prezantim libri · Festa e përkryer"
+      ],
+      "ar": [
+        "",
+        "كتب",
+        "طاحونة الجان",
+        "مجاناً",
+        "تقديم كتاب · الحفلة المثالية"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-mill-1500-23",
+    "date": "2026-12-26",
+    "time": "15:00–17:00",
+    "title": "Christmas Party by Stavros Mertsiotis",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Christmas Party by Stavros Mertsiotis"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Christmas Party by Stavros Mertsiotis"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Christmas Party by Stavros Mertsiotis"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-mill-1700-24",
+    "date": "2026-12-26",
+    "time": "17:00–18:00",
+    "title": "«Mια πιτσιλιά χάους»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mill of the Elves",
+        "Free",
+        "A Splash of Chaos"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Një spërkatje kaosi"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "طاحونة الجان",
+        "مجاناً",
+        "رشة من الفوضى"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-thessaliko-taxidi",
+    "date": "2026-12-26",
+    "time": "19:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "Η προπώληση εμφανιζόταν εξαντλημένη στον έλεγχο της 22/12.",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "Advance tickets showed as sold out on 22 December.",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "Biletat në parashitje rezultonin të shitura më 22 dhjetor.",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "ظهرت تذاكر الحجز المسبق نافدة في 22 ديسمبر.",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-oros",
+    "date": "2026-12-26",
+    "time": "19:30",
+    "title": "Oros Ensemble · Μουσική δωματίου",
+    "venue": "Μουσείο Τσιτσάνη",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.trikalanews.gr/oros-ensemble-trikala-mouseio-tsitsani/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Tsitsanis Museum",
+        "Free",
+        "Oros Ensemble · Chamber music"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Muzeu Tsitsanis",
+        "Falas",
+        "Oros Ensemble · Muzikë dhome"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "متحف تسيتسانيس",
+        "مجاناً",
+        "فرقة أوروس · موسيقى الحجرة"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-mill-1930-26",
+    "date": "2026-12-26",
+    "time": "19:30–20:30",
+    "title": "Ξυλοπόδαρος BENDO",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Matsopoulos Park",
+        "Free",
+        "BENDO · Stilt walker"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Parku Matsopoulos",
+        "Falas",
+        "BENDO · Ecje mbi këmbaleca"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "حديقة ماتسوبولوس",
+        "مجاناً",
+        "بندو · عرض المشي على العصي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-26-mill-1930-25",
+    "date": "2026-12-26",
+    "time": "19:30–21:30",
+    "title": "Velvet Riot LIVE",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Velvet Riot LIVE"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Velvet Riot LIVE"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Velvet Riot LIVE"
+      ]
+    }
+  },
+  {
     "id": "2026-12-26-smouth-vevilonia",
     "date": "2026-12-26",
     "time": "20:15",
@@ -6438,6 +8958,41 @@
     }
   },
   {
+    "id": "2026-12-26-wisedog-lucas-the-third",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "title": "Lucas The Third",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Lucas The Third"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Lucas The Third"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Lucas The Third"
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-r70",
     "date": "2026-12-27",
     "time": "10:00–22:00",
@@ -6469,6 +9024,146 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-pedal-fotografisi-paidia-oikogeneies",
+    "date": "2026-12-27",
+    "time": "10:00–12:00",
+    "title": "Οι γιορτές μας σε φωτογραφία · Κατερίνα Γρηγοράκου",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/fotografisi-paidia-oikogeneies",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Our holidays in photographs · Katerina Grigorakou"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Festat tona në fotografi · Katerina Grigorakou"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "أعيادنا في الصور · كاترينا غريغوراكو"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2026-12-27",
+    "date": "2026-12-27",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1100-27",
+    "date": "2026-12-27",
+    "time": "11:00–11:30",
+    "title": "Εκπολιτιστικός Λαογραφικός Μορφωτικός Σύλλογος Μυρίνης Καρδίτσας",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Πολιτισμός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Culture",
+        "Mill of the Elves",
+        "Free",
+        "Myrini Karditsa Cultural, Folklore and Educational Association"
+      ],
+      "sq": [
+        "",
+        "Kulturë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shoqata Kulturore, Folklorike dhe Arsimore e Myrinit të Kardicës"
+      ],
+      "ar": [
+        "",
+        "ثقافة",
+        "طاحونة الجان",
+        "مجاناً",
+        "جمعية ميريني كارديتسا الثقافية والفولكلورية والتعليمية"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-holiday-maker-market",
+    "date": "2026-12-27",
+    "time": "11:00–19:00",
+    "title": "Holiday Maker Market · Karditsa Robotics",
+    "venue": "Αίθριο Δημοτικής Αγοράς",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "",
+    "description": "Παρουσιάσεις ρομποτικής, εργαστήρια και φιλανθρωπικό παζάρι.",
+    "url": "https://www.instagram.com/karditsarobotics/",
+    "translations": {
+      "en": [
+        "Robotics demonstrations, hands-on workshops and a fundraising bazaar.",
+        "Workshops",
+        "Municipal Market atrium",
+        "",
+        "Holiday Maker Market · Karditsa Robotics"
+      ],
+      "sq": [
+        "Demonstrime robotike, punëtori praktike dhe pazar për mbledhje fondesh.",
+        "Punëtori",
+        "Atriumi i Tregut Bashkiak",
+        "",
+        "Holiday Maker Market · Karditsa Robotics"
+      ],
+      "ar": [
+        "عروض روبوتات وورش تطبيقية وبازار لجمع التبرعات.",
+        "ورش عمل",
+        "بهو السوق البلدي",
+        "",
+        "Holiday Maker Market · Karditsa Robotics"
       ]
     }
   },
@@ -6543,37 +9238,352 @@
     }
   },
   {
+    "id": "2026-12-27-mouzaki-circus",
+    "date": "2026-12-27",
+    "time": "12:00",
+    "title": "Circus Day · Μια πιτσιλιά χάος",
+    "venue": "Κεντρική Πλατεία Μουζακίου",
+    "town": "Μουζάκι",
+    "tags": "Παιδικά",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mouzaki Central Square",
+        "",
+        "Circus Day · A Splash of Chaos"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Sheshi Qendror i Mouzakit",
+        "",
+        "Dita e Cirkut · Një spërkatje kaosi"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "الساحة المركزية في موزاكي",
+        "",
+        "يوم السيرك · رشة من الفوضى"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1200-28",
+    "date": "2026-12-27",
+    "time": "12:00–12:30",
+    "title": "GYM OXYZEN",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "GYM OXYZEN"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "GYM OXYZEN"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "GYM OXYZEN"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-sofades-ntanta",
+    "date": "2026-12-27",
+    "time": "12:00–14:00",
+    "title": "Η Νταντά των Χριστουγέννων",
+    "venue": "Πνευματικό Κέντρο Σοφάδων",
+    "town": "Σοφάδες",
+    "tags": "Παιδικά",
+    "price": "",
+    "description": "",
+    "url": "https://sofades.gr/christougenna-2026-protochronia-2027-ston-dimo-sofadon/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Sofades Cultural Centre",
+        "",
+        "The Christmas Nanny"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Qendra Kulturore e Sofadesit",
+        "",
+        "Dadoja e Krishtlindjeve"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "مركز سوفاديس الثقافي",
+        "",
+        "مربية عيد الميلاد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1230-29",
+    "date": "2026-12-27",
+    "time": "12:30–13:30",
+    "title": "«Ο Μάγος του Οζ» – Θεατρική Παράσταση",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz · Theatre performance"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit · Shfaqje teatrore"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز · عرض مسرحي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1330-30",
+    "date": "2026-12-27",
+    "time": "13:30–14:30",
+    "title": "Fly Aerial Dance",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "Fly Aerial Dance"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Fly Aerial Dance"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "Fly Aerial Dance"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1430-31",
+    "date": "2026-12-27",
+    "time": "14:30–15:00",
+    "title": "«Φρουτοπία The Bio Project»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mill of the Elves",
+        "Free",
+        "Froutopia · The Bio Project"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Froutopia · The Bio Project"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "طاحونة الجان",
+        "مجاناً",
+        "فروتوبيا · The Bio Project"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1530-33",
+    "date": "2026-12-27",
+    "time": "15:30–16:00",
+    "title": "Ξυλοπόδαρος Των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Matsopoulos Park",
+        "Free",
+        "The Elves’ Stilt Walker"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Parku Matsopoulos",
+        "Falas",
+        "Ecësi mbi këmbaleca i elfëve"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "حديقة ماتسوبولوس",
+        "مجاناً",
+        "عرض المشي على العصي مع الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1530-32",
+    "date": "2026-12-27",
+    "time": "15:30–16:30",
+    "title": "«Μια φορά και ένα καιρό ένα Τσίρκο» Fitness Lab",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mill of the Elves",
+        "Free",
+        "Once Upon a Time There Was a Circus · Fitness Lab"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Na ishte njëherë një cirk · Fitness Lab"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "طاحونة الجان",
+        "مجاناً",
+        "كان يا ما كان هناك سيرك · Fitness Lab"
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-r50",
     "date": "2026-12-27",
     "time": "16:00",
     "title": "3ο Santa Walk",
-    "venue": "Φάρσαλα",
+    "venue": "Αφετηρία Πλατεία Δημαρχείου",
     "town": "Φάρσαλα",
-    "description": "",
+    "description": "Πριν από τον περίπατο, DJ set και ζωγραφική προσώπου.",
     "tags": "Φεστιβάλ",
     "price": "",
-    "url": "https://dimosfarsalon.gr/η-χριστίνα-σάλτη-ανάβει-το-χριστουγεν/",
+    "url": "https://www.onlarissa.gr/2026/12/21/christougenniatikos-peripatos-sta-farsala-me-to-santa-walk-farsala/",
     "translations": {
       "en": [
-        "",
+        "DJ set and face painting before the walk.",
         "Festival",
-        "Farsala",
+        "Starts at Town Hall Square",
         "",
         "3ο Santa Walk"
       ],
       "sq": [
-        "",
+        "Set DJ dhe pikturim fytyre para ecjes.",
         "Festival",
-        "Φάρσαλα",
+        "Nisja nga Sheshi i Bashkisë",
         "",
         "3ο Santa Walk"
       ],
       "ar": [
-        "",
+        "عرض دي جي ورسم على الوجوه قبل المسير.",
         "مهرجان",
-        "Φάρσαλα",
+        "الانطلاق من ساحة البلدية",
         "",
         "3ο Santa Walk"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1730-34",
+    "date": "2026-12-27",
+    "time": "17:30–18:30",
+    "title": "Circus Show – Acrokuko",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mill of the Elves",
+        "Free",
+        "Circus Show – Acrokuko"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Circus Show – Acrokuko"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "طاحونة الجان",
+        "مجاناً",
+        "Circus Show – Acrokuko"
       ]
     }
   },
@@ -6613,6 +9623,111 @@
     }
   },
   {
+    "id": "2026-12-27-tyrnavos-kalytero-paidi",
+    "date": "2026-12-27",
+    "time": "18:00",
+    "title": "Το καλύτερο παιδί του κόσμου",
+    "venue": "Δημοτικό Θέατρο Τυρνάβου",
+    "town": "Τύρναβος",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.tirnavos.gr/χριστουγεννιάτικη-παιδική-παράσταση/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Tyrnavos Municipal Theatre",
+        "Free",
+        "The Best Child in the World"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Teatri Bashkiak i Tirnavosit",
+        "Falas",
+        "Fëmija më i mirë në botë"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "مسرح تيرنافوس البلدي",
+        "مجاناً",
+        "أفضل طفل في العالم"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1900-36",
+    "date": "2026-12-27",
+    "time": "19:00–20:00",
+    "title": "Ξυλοπόδαρος Των Ξωτικών",
+    "venue": "Πάρκο Ματσόπουλου",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Matsopoulos Park",
+        "Free",
+        "The Elves’ Stilt Walker"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Parku Matsopoulos",
+        "Falas",
+        "Ecësi mbi këmbaleca i elfëve"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "حديقة ماتسوبولوس",
+        "مجاناً",
+        "عرض المشي على العصي مع الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-mill-1900-35",
+    "date": "2026-12-27",
+    "time": "19:00–21:30",
+    "title": "Τhe Teasers Live",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "The Teasers Live"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "The Teasers Live"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "ذا تيزرز · عرض حي"
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-r99",
     "date": "2026-12-27",
     "time": "19:30",
@@ -6644,6 +9759,41 @@
         "Ρούζβελτ & Πατρόκλου",
         "",
         "Χαρπαντίδου / Μοχλούλης / Δημητρίου"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-pedal-christoygenniatikes-kataskeyes-me-fytika-ylika",
+    "date": "2026-12-27",
+    "time": "19:30–20:30",
+    "title": "Χριστουγεννιάτικα δώρα από φυτικά υλικά · Γιώργος Σπύρου · ενήλικες",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenniatikes-kataskeyes-me-fytika-ylika",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas gifts from plant materials · Giorgos Spyrou · adults"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Dhurata Krishtlindjesh nga materiale bimore · Giorgos Spyrou · për të rritur"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "هدايا عيد الميلاد من مواد نباتية · يورغوس سبيرو · للكبار"
       ]
     }
   },
@@ -6683,37 +9833,142 @@
     }
   },
   {
+    "id": "2026-12-27-grouves-ven-seremos",
+    "date": "2026-12-27",
+    "time": "20:15",
+    "title": "Συνέλευση κουίρ ομάδας «Γρούβες»",
+    "venue": "Ven, Seremos, Καλλιάρχου 14–16",
+    "town": "Λάρισα",
+    "tags": "Συζήτηση",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/grouves_/",
+    "translations": {
+      "en": [
+        "",
+        "Discussion",
+        "Ven, Seremos, 14–16 Kalliarchou St",
+        "",
+        "Grouves queer group assembly"
+      ],
+      "sq": [
+        "",
+        "Diskutim",
+        "Ven, Seremos, rruga Kalliarchou 14–16",
+        "",
+        "Asamble e grupit queer Grouves"
+      ],
+      "ar": [
+        "",
+        "نقاش",
+        "Ven, Seremos، شارع كاليارخو 14–16",
+        "",
+        "اجتماع مجموعة غروفِس الكويرية"
+      ]
+    }
+  },
+  {
     "id": "2026-12-27-9",
     "date": "2026-12-27",
-    "time": "",
+    "time": "20:30",
     "title": "Hidden In The Basement / Στράφι / Sanoya",
-    "venue": "Circus Entertainment Hub",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
     "town": "Λάρισα",
+    "description": "Οι πόρτες ανοίγουν στις 20:30.",
+    "tags": "Μουσική",
+    "price": "13 €",
+    "url": "https://www.more.com/gr-el/music/hidden-in-the-basement/strafi/sanoya-live/",
+    "translations": {
+      "en": [
+        "Doors open at 20:30.",
+        "Music",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou St",
+        "€13",
+        "Hidden In The Basement / Strafi / Sanoya"
+      ],
+      "sq": [
+        "Dyert hapen në orën 20:30.",
+        "Muzikë",
+        "Circus Entertainment Hub, rruga Erythrou Stavrou 4",
+        "13 €",
+        "Hidden In The Basement / Strafi / Sanoya"
+      ],
+      "ar": [
+        "تفتح الأبواب الساعة 20:30.",
+        "موسيقى",
+        "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
+        "13 يورو",
+        "Hidden In The Basement / Strafi / Sanoya"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-thessaliko-taxidi",
+    "date": "2026-12-27",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
     "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-27-wisedog-lud-luv",
+    "date": "2026-12-27",
+    "time": "21:00",
+    "title": "LUD LUV",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
     "tags": "Μουσική",
     "price": "",
-    "url": "https://www.more.com/gr-ro/venues/circus-entertainment-hub/",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
     "translations": {
       "en": [
         "",
         "Music",
-        "Circus Entertainment Hub",
+        "Wisedog",
         "",
-        "Hidden In The Basement / Strafi / Sanoya"
+        "LUD LUV"
       ],
       "sq": [
         "",
         "Muzikë",
-        "Circus Entertainment Hub",
+        "Wisedog",
         "",
-        "Hidden In The Basement / Strafi / Sanoya"
+        "LUD LUV"
       ],
       "ar": [
         "",
         "موسيقى",
-        "Circus Entertainment Hub",
+        "Wisedog",
         "",
-        "Hidden In The Basement / Strafi / Sanoya"
+        "LUD LUV"
       ]
     }
   },
@@ -6749,6 +10004,41 @@
         "Πάρκο Ματσόπουλου",
         "",
         "طاحونة الجان"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-pedal-christoygenniatiko-komik",
+    "date": "2026-12-28",
+    "time": "10:00–11:00",
+    "title": "Το κόμικ του Άγιου Βασίλη · Apoken · παιδιά δημοτικού",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenniatiko-komik",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Santa’s comic · Apoken · primary school ages"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Komiku i Babagjyshit · Apoken · fëmijë të shkollës fillore"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "قصة سانتا المصورة · Apoken · للأطفال في سن المدرسة الابتدائية"
       ]
     }
   },
@@ -6823,6 +10113,216 @@
     }
   },
   {
+    "id": "2026-12-28-pedal-i-efimerida-toy-voreioy-poloy",
+    "date": "2026-12-28",
+    "time": "11:30–12:30",
+    "title": "Η εφημερίδα του Βόρειου Πόλου · 8–12 ετών",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/i-efimerida-toy-voreioy-poloy",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "The North Pole newspaper · ages 8–12"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Gazeta e Polit të Veriut · moshat 8–12"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "جريدة القطب الشمالي · للأعمار 8–12"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-mill-1200-37",
+    "date": "2026-12-28",
+    "time": "12:00–12:45",
+    "title": "«Ο Μάγος του Οζ» – Θεατρική Παράσταση",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz · Theatre performance"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit · Shfaqje teatrore"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز · عرض مسرحي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-mill-1300-38",
+    "date": "2026-12-28",
+    "time": "13:00–13:30",
+    "title": "Χορευτικό Τμήμα Φιλύρου Δήμου Πυλαίας Χορτιάτη",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "Filyro Dance Group · Municipality of Pylaia–Chortiatis"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Grupi i Kërcimit i Filyros · Bashkia Pylaia–Chortiatis"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "فرقة فيليرو للرقص · بلدية بيلايا خورتياتيس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-mill-1500-39",
+    "date": "2026-12-28",
+    "time": "15:00–15:30",
+    "title": "Σύλλογος Φιλοπρόοδης Κίνησης Κοσμηράς Ιωαννίνων",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Πολιτισμός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Culture",
+        "Mill of the Elves",
+        "Free",
+        "Kosmira Cultural Association, Ioannina"
+      ],
+      "sq": [
+        "",
+        "Kulturë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shoqata Kulturore e Kosmirës, Janinë"
+      ],
+      "ar": [
+        "",
+        "ثقافة",
+        "طاحونة الجان",
+        "مجاناً",
+        "جمعية كوسميرا الثقافية، يوانينا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-mill-1630-40",
+    "date": "2026-12-28",
+    "time": "16:30–17:00",
+    "title": "Μορφωτικός Λαογραφικός Σύλλογος Νίκαιας Λάρισας «Θεοκλητος Φαρμακίδης» – Χορωδία και Χορευτικό Τμήμα",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Χορός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Dance",
+        "Mill of the Elves",
+        "Free",
+        "Theoklitos Farmakidis Folklore Association, Nikaia · Choir and dance group"
+      ],
+      "sq": [
+        "",
+        "Kërcim",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shoqata Folklorike Theoklitos Farmakidis, Nikaia · Kor dhe grup kërcimi"
+      ],
+      "ar": [
+        "",
+        "رقص",
+        "طاحونة الجان",
+        "مجاناً",
+        "جمعية ثيوكليتوس فارماكيديس للفولكلور في نيكيا · جوقة وفرقة رقص"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-mouzaki-kdap",
+    "date": "2026-12-28",
+    "time": "17:00–18:00",
+    "title": "Εικαστικό εργαστήρι για παιδιά · ΚΔΑΠ Μουζακίου",
+    "venue": "Κινηματοθέατρο Μουζακίου",
+    "town": "Μουζάκι",
+    "tags": "Παιδικά",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mouzaki Cinema Theatre",
+        "",
+        "Art workshop for children · Mouzaki Creative Activity Centre"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Kinoteatri i Mouzakit",
+        "",
+        "Punëtori arti për fëmijë · Qendra e Aktiviteteve Krijuese e Mouzakit"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "دار السينما والمسرح في موزاكي",
+        "",
+        "ورشة فنية للأطفال · مركز موزاكي للأنشطة الإبداعية"
+      ]
+    }
+  },
+  {
     "id": "2026-12-28-r53",
     "date": "2026-12-28",
     "time": "18:00",
@@ -6893,6 +10393,111 @@
     }
   },
   {
+    "id": "2026-12-28-mill-1800-41",
+    "date": "2026-12-28",
+    "time": "18:00–19:00",
+    "title": "«Τα Χριστούγεννα του Καραγκιόζη»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "Karagiozis’ Christmas"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Krishtlindjet e Karagiozisit"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "عيد ميلاد كاراغيوزيس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-mouzaki-film",
+    "date": "2026-12-28",
+    "time": "18:00–19:30",
+    "title": "Προβολή χριστουγεννιάτικης ταινίας",
+    "venue": "Κινηματοθέατρο Μουζακίου",
+    "town": "Μουζάκι",
+    "tags": "Κινηματογράφος",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Cinema",
+        "Mouzaki Cinema Theatre",
+        "",
+        "Christmas film screening"
+      ],
+      "sq": [
+        "",
+        "Kinema",
+        "Kinoteatri i Mouzakit",
+        "",
+        "Shfaqje filmi për Krishtlindje"
+      ],
+      "ar": [
+        "",
+        "سينما",
+        "دار السينما والمسرح في موزاكي",
+        "",
+        "عرض فيلم بمناسبة عيد الميلاد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-pedal-dj",
+    "date": "2026-12-28",
+    "time": "18:00–21:00",
+    "title": "DJ set · Alex Varsamis",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/dj",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Christmas Pedal",
+        "Free",
+        "DJ set · Alex Varsamis"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "DJ set · Alex Varsamis"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "DJ set · Alex Varsamis"
+      ]
+    }
+  },
+  {
     "id": "2026-12-28-r51",
     "date": "2026-12-28",
     "time": "19:30",
@@ -6924,6 +10529,76 @@
         "Κούμα – στοά Αστεριάδη",
         "",
         "Συναυλία Συνόλου Πνευστών"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-wisedog-gogi",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "title": "Gogi",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Gogi"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Gogi"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Gogi"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-thessaliko-taxidi",
+    "date": "2026-12-28",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
       ]
     }
   },
@@ -6998,6 +10673,76 @@
     }
   },
   {
+    "id": "2026-12-29-pedal-fotografisi-paidia-oikogeneies",
+    "date": "2026-12-29",
+    "time": "10:00–12:00",
+    "title": "Οι γιορτές μας σε φωτογραφία · Κατερίνα Γρηγοράκου",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/fotografisi-paidia-oikogeneies",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Our holidays in photographs · Katerina Grigorakou"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Festat tona në fotografi · Katerina Grigorakou"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "أعيادنا في الصور · كاترينا غريغوراكو"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2026-12-29",
+    "date": "2026-12-29",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
     "id": "2026-12-29-circus-kalytero-paidi",
     "date": "2026-12-29",
     "time": "11:30",
@@ -7068,6 +10813,76 @@
     }
   },
   {
+    "id": "2026-12-29-mill-1300-42",
+    "date": "2026-12-29",
+    "time": "13:00–14:00",
+    "title": "Πολιτιστικός Σύλλογος Δίου Πνευματική Κίνηση Λεπτοκαρυάς & ΜΠΣ Δίου «Ολύμπιος Ζεύς»",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Πολιτισμός",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Culture",
+        "Mill of the Elves",
+        "Free",
+        "Cultural associations of Dion and Leptokarya · Olympios Zeus"
+      ],
+      "sq": [
+        "",
+        "Kulturë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shoqatat kulturore të Dionit dhe Leptokaryas · Olympios Zeus"
+      ],
+      "ar": [
+        "",
+        "ثقافة",
+        "طاحونة الجان",
+        "مجاناً",
+        "الجمعيات الثقافية في ديون وليبتوكاريا · أوليمبيوس زيوس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-pedal-dj-leandros",
+    "date": "2026-12-29",
+    "time": "18:00–21:00",
+    "title": "DJ set · Leandros",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/dj-leandros",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Christmas Pedal",
+        "Free",
+        "DJ set · Leandros"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "DJ set · Leandros"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "DJ set · Leandros"
+      ]
+    }
+  },
+  {
     "id": "2026-12-29-r56",
     "date": "2026-12-29",
     "time": "19:00",
@@ -7103,6 +10918,76 @@
     }
   },
   {
+    "id": "2026-12-29-adrianos-golemis",
+    "date": "2026-12-29",
+    "time": "19:00",
+    "title": "Αφιέρωμα στον Αδριανό Γολέμη",
+    "venue": "Αίθουσα Δημοτικού Συμβουλίου",
+    "town": "Λάρισα",
+    "tags": "Ομιλίες",
+    "price": "",
+    "description": "",
+    "url": "https://www.larissa.gov.gr/events/o-dimos-larisaion-tima-ton-adriano-golemi-ton-proto-ellina-astronafti-pou-etoimazetai-na-taxidepsei-sto-diastima/?occurrence=2026-12-29",
+    "translations": {
+      "en": [
+        "",
+        "Talks",
+        "Municipal Council Chamber",
+        "",
+        "Tribute to Adrianos Golemis"
+      ],
+      "sq": [
+        "",
+        "Biseda",
+        "Salla e Këshillit Bashkiak",
+        "",
+        "Homazh për Adrianos Golemis"
+      ],
+      "ar": [
+        "",
+        "ندوات",
+        "قاعة المجلس البلدي",
+        "",
+        "تكريم أدريانوس غوليميس"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-mill-1900-43",
+    "date": "2026-12-29",
+    "time": "19:00–21:30",
+    "title": "Good Wines Live",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Good Wines Live"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Good Wines Live"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Good Wines Live"
+      ]
+    }
+  },
+  {
     "id": "2026-12-29-r101",
     "date": "2026-12-29",
     "time": "19:30",
@@ -7134,6 +11019,41 @@
         "Πεζόδρομος Παπαναστασίου",
         "",
         "Cambos Jazz Trio"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-thessaliko-taxidi",
+    "date": "2026-12-29",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
       ]
     }
   },
@@ -7208,6 +11128,111 @@
     }
   },
   {
+    "id": "2026-12-30-pedal-christoygenniatiko-komik",
+    "date": "2026-12-30",
+    "time": "10:00–11:00",
+    "title": "Το κόμικ του Άγιου Βασίλη · Apoken · παιδιά δημοτικού",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/christoygenniatiko-komik",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Santa’s comic · Apoken · primary school ages"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Komiku i Babagjyshit · Apoken · fëmijë të shkollës fillore"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "قصة سانتا المصورة · Apoken · للأطفال في سن المدرسة الابتدائية"
+      ]
+    }
+  },
+  {
+    "id": "LAR-KAT-MI2-RUN-2026-12-30",
+    "date": "2026-12-30",
+    "time": "10:00–14:00 / 18:00–21:00",
+    "title": "Μικρές Ιστορήσεις ΙΙ – Ο χρόνος ανάμεσά μας",
+    "venue": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Κατσίγρα",
+    "town": "Λάρισα",
+    "tags": "Εικαστικά",
+    "price": "",
+    "description": "Ομαδική έκθεση σύγχρονης τέχνης έως 28 Ιανουαρίου. Επιμέλεια Μαριάννα Καλτσά και Σοφία Στραβέλα.",
+    "url": "https://www.larissa.gov.gr/events/mikres-istoriseis-ii-o-chronos-anamesa-mas/?occurrence=2026-12-18",
+    "translations": {
+      "en": [
+        "Group exhibition of contemporary art through 28 January. Curated by Marianna Kaltsa and Sofia Stravela.",
+        "Art",
+        "Larissa Municipal Gallery – Katsigras Museum",
+        "",
+        "Small Narratives II – The Time Between Us"
+      ],
+      "sq": [
+        "Ekspozitë kolektive e artit bashkëkohor deri më 28 janar. Kuruar nga Marianna Kaltsa dhe Sofia Stravela.",
+        "Arte pamore",
+        "Galeria Bashkiake e Larisës – Muzeu Katsigras",
+        "",
+        "Rrëfime të vogla II – Koha mes nesh"
+      ],
+      "ar": [
+        "معرض جماعي للفن المعاصر حتى 28 يناير، بإشراف ماريانا كالتسا وصوفيا سترافيلا.",
+        "فنون بصرية",
+        "معرض لاريسا البلدي – متحف كاتسيغراس",
+        "",
+        "حكايات صغيرة ٢ – الوقت بيننا"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-holiday-maker-market",
+    "date": "2026-12-30",
+    "time": "11:00–19:00",
+    "title": "Holiday Maker Market · Karditsa Robotics",
+    "venue": "Αίθριο Δημοτικής Αγοράς",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "",
+    "description": "Παρουσιάσεις ρομποτικής, εργαστήρια και φιλανθρωπικό παζάρι.",
+    "url": "https://www.instagram.com/karditsarobotics/",
+    "translations": {
+      "en": [
+        "Robotics demonstrations, hands-on workshops and a fundraising bazaar.",
+        "Workshops",
+        "Municipal Market atrium",
+        "",
+        "Holiday Maker Market · Karditsa Robotics"
+      ],
+      "sq": [
+        "Demonstrime robotike, punëtori praktike dhe pazar për mbledhje fondesh.",
+        "Punëtori",
+        "Atriumi i Tregut Bashkiak",
+        "",
+        "Holiday Maker Market · Karditsa Robotics"
+      ],
+      "ar": [
+        "عروض روبوتات وورش تطبيقية وبازار لجمع التبرعات.",
+        "ورش عمل",
+        "بهو السوق البلدي",
+        "",
+        "Holiday Maker Market · Karditsa Robotics"
+      ]
+    }
+  },
+  {
     "id": "2026-12-30-circus-kalytero-paidi",
     "date": "2026-12-30",
     "time": "11:30",
@@ -7239,6 +11264,76 @@
         "Circus Entertainment Hub، شارع إريثرو ستافرو 4",
         "من 8 يورو",
         "أفضل طفل في العالم"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-pedal-face-painting",
+    "date": "2026-12-30",
+    "time": "11:30–12:30",
+    "title": "Χριστουγεννιάτικο face painting",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/face-painting",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas face painting"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Pikturim fytyre për Krishtlindje"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "رسم على الوجوه بمناسبة عيد الميلاد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-mill-1200-44",
+    "date": "2026-12-30",
+    "time": "12:00–13:00",
+    "title": "Magic show με τους Magic brothers",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Παιδικά",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Mill of the Elves",
+        "Free",
+        "Magic show with the Magic Brothers"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Shfaqje magjie me Magic Brothers"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "طاحونة الجان",
+        "مجاناً",
+        "عرض سحر مع ماجيك براذرز"
       ]
     }
   },
@@ -7313,37 +11408,212 @@
     }
   },
   {
-    "id": "2026-12-30-r102",
+    "id": "2026-12-30-mouzaki-santa",
     "date": "2026-12-30",
-    "time": "20:30",
-    "title": "Μία Γη, χίλιες ευχές",
-    "venue": "Δημοτικό Ωδείο",
-    "town": "Λάρισα",
-    "description": "",
-    "tags": "Μουσική",
+    "time": "17:30",
+    "title": "Συνάντηση με τον Άη Βασίλη",
+    "venue": "Σπίτι του Άη Βασίλη",
+    "town": "Μουζάκι",
+    "tags": "Παιδικά",
     "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Children",
+        "Santa’s House",
+        "",
+        "Meet Santa Claus"
+      ],
+      "sq": [
+        "",
+        "Fëmijë",
+        "Shtëpia e Babagjyshit",
+        "",
+        "Takim me Babagjyshin"
+      ],
+      "ar": [
+        "",
+        "أطفال",
+        "بيت سانتا",
+        "",
+        "لقاء سانتا كلوز"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-mouzaki-book",
+    "date": "2026-12-30",
+    "time": "18:00",
+    "title": "Χάρισε ένα βιβλίο, δυνάμωσε το φως",
+    "venue": "Σπίτι του Άη Βασίλη",
+    "town": "Μουζάκι",
+    "tags": "Βιβλίο",
+    "price": "",
+    "description": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "translations": {
+      "en": [
+        "",
+        "Books",
+        "Santa’s House",
+        "",
+        "Give a book, make the light shine brighter"
+      ],
+      "sq": [
+        "",
+        "Libra",
+        "Shtëpia e Babagjyshit",
+        "",
+        "Dhuro një libër, shto dritën"
+      ],
+      "ar": [
+        "",
+        "كتب",
+        "بيت سانتا",
+        "",
+        "أهدِ كتاباً وزد النور إشراقاً"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-mill-1900-45",
+    "date": "2026-12-30",
+    "time": "19:00–21:30",
+    "title": "Rock School Of Music – The Wizard of Rock",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
     "translations": {
       "en": [
         "",
         "Music",
-        "Municipal Conservatory",
-        "",
-        "One Earth, a thousand wishes"
+        "Mill of the Elves",
+        "Free",
+        "Rock School Of Music – The Wizard of Rock"
       ],
       "sq": [
         "",
         "Muzikë",
-        "Δημοτικό Ωδείο",
-        "",
-        "Μία Γη, χίλιες ευχές"
+        "Mulliri i Elfëve",
+        "Falas",
+        "Rock School Of Music – The Wizard of Rock"
       ],
       "ar": [
         "",
         "موسيقى",
-        "Δημοτικό Ωδείο",
+        "طاحونة الجان",
+        "مجاناً",
+        "Rock School Of Music – The Wizard of Rock"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-pedal-alla-ntala-synaylia",
+    "date": "2026-12-30",
+    "time": "19:00–22:00",
+    "title": "Μουσικό φινάλε με τους ALADALA",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/alla-ntala-synaylia",
+    "translations": {
+      "en": [
         "",
-        "Μία Γη, χίλιες ευχές"
+        "Music",
+        "Christmas Pedal",
+        "Free",
+        "Musical finale with ALADALA"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Finale muzikore me ALADALA"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "ختام موسيقي مع ALADALA"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-wisedog-le-comte",
+    "date": "2026-12-30",
+    "time": "20:00",
+    "title": "Le Comte",
+    "venue": "Wisedog",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "",
+    "description": "",
+    "url": "https://www.instagram.com/wisedog.gr/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Wisedog",
+        "",
+        "Le Comte"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Wisedog",
+        "",
+        "Le Comte"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Wisedog",
+        "",
+        "Le Comte"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-r102",
+    "date": "2026-12-30",
+    "time": "20:30",
+    "title": "Μία Γη, χίλιες ευχές… · Μικτή Χορωδία ΔΩΛ",
+    "venue": "Αίθουσα Συναυλιών Δημοτικού Ωδείου Λάρισας",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "8 €",
+    "url": "https://eticket.larissa.gov.gr/tc-events/mia-gh-xilies-eyxes-30-12-2026/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Larissa Municipal Conservatory Concert Hall",
+        "€8",
+        "One Earth, a thousand wishes · Larissa Municipal Conservatory Mixed Choir"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Salla e Koncerteve e Konservatorit Bashkiak të Larisës",
+        "8 €",
+        "Një Tokë, një mijë urime · Kori i Përzier i Konservatorit Bashkiak të Larisës"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "قاعة الحفلات في معهد لاريسا البلدي للموسيقى",
+        "8 يورو",
+        "أرض واحدة وألف أمنية · الجوقة المختلطة لمعهد لاريسا البلدي للموسيقى"
       ]
     }
   },
@@ -7379,6 +11649,41 @@
         "Δημοτικό Θέατρο Βόλου «Βαγγέλης Παπαθανασίου»",
         "20€ / 25€ / 30€ / 35€",
         "The Tiger Lillies – Songs for the Dead"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-thessaliko-taxidi",
+    "date": "2026-12-30",
+    "time": "21:00",
+    "title": "Ταξίδι μιας μεγάλης μέρας μέσα στη νύχτα",
+    "venue": "Θέατρο Κώστας Τσιάνος, Γεωργιάδου 53",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "18 € · προπώληση 15 € · μειωμένο 12 €",
+    "description": "",
+    "url": "https://www.more.com/gr-el/theater/taksidi-mias-megalis-meras-mesa-sti-nyxta/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Kostas Tsianos Theatre, 53 Georgiadou St",
+        "€18 · advance €15 · concession €12",
+        "Long Day’s Journey into Night"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Teatri Kostas Tsianos, rruga Georgiadou 53",
+        "18 € · në parashitje 15 € · me ulje 12 €",
+        "Udhëtimi i një dite të gjatë drejt natës"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
+        "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
+        "رحلة يوم طويل إلى الليل"
       ]
     }
   },
@@ -7488,6 +11793,41 @@
     }
   },
   {
+    "id": "2026-12-31-pedal-face-painting",
+    "date": "2026-12-31",
+    "time": "10:00–11:00",
+    "title": "Χριστουγεννιάτικο face painting",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://www.karditsa-pedals.gr/activities/face-painting",
+    "translations": {
+      "en": [
+        "",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Christmas face painting"
+      ],
+      "sq": [
+        "",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Pikturim fytyre për Krishtlindje"
+      ],
+      "ar": [
+        "",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "رسم على الوجوه بمناسبة عيد الميلاد"
+      ]
+    }
+  },
+  {
     "id": "2026-12-31-r61",
     "date": "2026-12-31",
     "time": "11:00",
@@ -7554,6 +11894,111 @@
         "Εμπορικό κέντρο",
         "",
         "Κάλαντα – Φιλαρμονική"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-mill-1230-46",
+    "date": "2026-12-31",
+    "time": "12:30–13:15",
+    "title": "«Ο Μάγος του Οζ» – Θεατρική Παράσταση",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Θέατρο",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Theatre",
+        "Mill of the Elves",
+        "Free",
+        "The Wizard of Oz · Theatre performance"
+      ],
+      "sq": [
+        "",
+        "Teatër",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Magjistari i Ozit · Shfaqje teatrore"
+      ],
+      "ar": [
+        "",
+        "مسرح",
+        "طاحونة الجان",
+        "مجاناً",
+        "ساحر أوز · عرض مسرحي"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-pedal-fotografisi-paidia-oikogeneies",
+    "date": "2026-12-31",
+    "time": "12:30–13:30",
+    "title": "Οι γιορτές μας σε φωτογραφία · Κατερίνα Γρηγοράκου",
+    "venue": "Χριστουγεννιάτικα Pedal",
+    "town": "Καρδίτσα",
+    "tags": "Εργαστήρια",
+    "price": "Δωρεάν",
+    "description": "Λίστα αναμονής κατά τον έλεγχο της κράτησης.",
+    "url": "https://www.karditsa-pedals.gr/activities/fotografisi-paidia-oikogeneies",
+    "translations": {
+      "en": [
+        "Waitlist at the time of the booking check.",
+        "Workshops",
+        "Christmas Pedal",
+        "Free",
+        "Our holidays in photographs · Katerina Grigorakou"
+      ],
+      "sq": [
+        "Listë pritjeje në momentin e kontrollit.",
+        "Punëtori",
+        "Pedal i Krishtlindjeve",
+        "Falas",
+        "Festat tona në fotografi · Katerina Grigorakou"
+      ],
+      "ar": [
+        "كانت هناك قائمة انتظار عند التحقق من الحجز.",
+        "ورش عمل",
+        "مهرجان كريسماس بيدال",
+        "مجاناً",
+        "أعيادنا في الصور · كاترينا غريغوراكو"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-mill-1730-47",
+    "date": "2026-12-31",
+    "time": "17:30–18:30",
+    "title": "Opera meets Broadway -A Magical Night by Ioanna Tsili",
+    "venue": "Μύλος των Ξωτικών",
+    "town": "Τρίκαλα",
+    "tags": "Μουσική",
+    "price": "Δωρεάν",
+    "description": "",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "Mill of the Elves",
+        "Free",
+        "Opera meets Broadway -A Magical Night by Ioanna Tsili"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Mulliri i Elfëve",
+        "Falas",
+        "Opera meets Broadway -A Magical Night by Ioanna Tsili"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "طاحونة الجان",
+        "مجاناً",
+        "Opera meets Broadway -A Magical Night by Ioanna Tsili"
       ]
     }
   },
