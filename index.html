@@ -23,7 +23,10 @@
 #dayhead .weekday{font-size:.67em;margin:0;order:2}
 #events .event{grid-template-columns:clamp(49px,12vw,100px) minmax(0,1fr) 44px;gap:clamp(6px,1.8vw,22px);align-items:start}
 #events .event a{display:grid;place-items:center;min-height:44px;width:44px;margin:0;font-size:30px;line-height:1;text-decoration:none}
-#events .event a:hover{background:#000;color:#fff}
+@media(hover:hover) and (pointer:fine){
+  #events .event a:hover{background:#000;color:#fff;-webkit-text-fill-color:currentColor}
+}
+#events .event a:active,#searchresults .event a:active{outline:2px solid currentColor;outline-offset:-2px}
 #events .event a:focus-visible{outline:2px solid #000;outline-offset:2px}
 @media(max-width:420px){#events .event{grid-template-columns:49px minmax(0,1fr) 36px;gap:8px}#events .event a{width:36px;font-size:26px}}
 
@@ -65,7 +68,20 @@ footer svg.external {width:15px; height:15px}
 #searchpanel[dir=rtl] select{background-position:left 10px center}
 #searchpanel :is(input,select):focus{outline:2px solid #000;outline-offset:2px;border-color:#000}
 .event a,footer a,#searchtoggle{color:#000;-webkit-text-fill-color:#000}
-svg.external{stroke:#000}
+.event .new-label {
+  display: inline-block;
+  margin-inline-start: .5em;
+  border: 1px solid currentColor;
+  padding: .08em .35em;
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: 1.15;
+  vertical-align: .12em;
+  white-space: nowrap;
+}
+svg.external{stroke:currentColor}
+#events .event a[hidden],#searchresults .event a[hidden]{display:none}
 #identity{margin:22px 0 0;font-size:14px;line-height:1.5;text-align:start;color:#000;text-wrap:pretty}#identity strong{display:block}#identity .note{margin:7px 0 0;font-size:12px}@media(max-width:600px){#identity{font-size:13px;margin-top:18px}#identity .note{font-size:11px}}</style></head><body class="intro">
 <div id="intro" aria-label="FREE κάμπος"><button id="enter" aria-label="Ημερολόγιο">↓</button></div><div id="mark" class="floating initial" tabindex="0" role="img" aria-label="FREE κάμπος — σύρε για να παίξεις"><img draggable="false" alt="FREE κάμπος" src="assets/logo.png"></div>
 <main id="main"><header><div id="headertext"><div id="langbar" aria-label="Language"><button data-lang="el" lang="el">GR</button><button data-lang="en" lang="en">EN</button><button data-lang="sq" lang="sq">AL</button><button data-lang="ar" lang="ar">العربية</button><button id="searchtoggle" aria-label="Search" aria-expanded="false" aria-controls="searchpanel"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></div><h1 id="monthheading">Δεκέμβριος<span>2026</span></h1><div id="monthcontrols"><button id="prevmonth">←</button><button id="nextmonth">→</button></div></div><div id="target"></div></header><section id="searchpanel" hidden><input id="searchquery" type="search" autocomplete="off"><div class="filters"><select id="searchtown"></select><select id="searchcategory"></select><select id="searchperiod"></select></div><p id="searchcount" aria-live="polite"></p><div id="searchresults"></div></section><div class="calendar" id="calendar"></div><div id="identity"><strong></strong><div></div><p class="note" id="testnotice"></p></div><section id="dayview" hidden aria-label="Εκδηλώσεις ημέρας"><div id="dayhead"><h2 id="heading" tabindex="-1"><span class="weekday" id="weekday"></span><span id="dateheading"></span></h2></div><div id="events" aria-live="polite"></div></section><p id="loaderror" hidden>Αδυναμία φόρτωσης / Unable to load events</p><footer><a href="https://www.instagram.com/freekampos/" target="_blank" rel="noopener noreferrer">Instagram <svg class="external" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19L19 5M5 5H19V19"/></svg></a><a href="mailto:freekampos1@gmail.com">freekampos1@gmail.com <svg class="external" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19L19 5M5 5H19V19"/></svg></a></footer></main>
@@ -84,9 +100,9 @@ introBox();
 let localized={en:[],sq:[],ar:[]};
 const strings={el:{days:['ΔΕΥ','ΤΡΙ','ΤΕΤ','ΠΕΜ','ΠΑΡ','ΣΑΒ','ΚΥΡ'],prev:'Προηγούμενος μήνας',next:'Επόμενος μήνας',empty:'Δεν υπάρχουν ακόμη καταχωρήσεις στην ημερομηνία αυτή.',note:'Ενδεικτικές καταχωρήσεις · Δοκιμαστική έκδοση',source:'Αρχική ανακοίνωση',town:'Λάρισα',entry:'Ημερολόγιο',play:'Σύρε το λογότυπο για να παίξεις',events:'Εκδηλώσεις ημέρας'},en:{days:['MON','TUE','WED','THU','FRI','SAT','SUN'],prev:'Previous month',next:'Next month',empty:'No events recorded for this date yet.',note:'Sample listings · Prototype',source:'Original announcement',town:'Larissa',entry:'Calendar',play:'Drag the logo to play',events:'Events for the day'},sq:{days:['HËN','MAR','MËR','ENJ','PRE','SHT','DIE'],prev:'Muaji i mëparshëm',next:'Muaji tjetër',empty:'Nuk ka ende evente për këtë datë.',note:'Evente shembull · Version provë',source:'Njoftimi origjinal',town:'Larisa',entry:'Kalendari',play:'Tërhiq logon për të luajtur',events:'Eventet e ditës'},ar:{days:['الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت','الأحد'],prev:'الشهر السابق',next:'الشهر التالي',empty:'لا توجد فعاليات مسجلة لهذا التاريخ بعد.',note:'فعاليات توضيحية · نسخة تجريبية',source:'الإعلان الأصلي',town:'لاريسا',entry:'التقويم',play:'اسحب الشعار للعب',events:'فعاليات اليوم'}};
 let records=[], selected=0,year=2026,month=11,lang='el';
-const englishTowns={"Βόλος": "Volos", "Ελάτη": "Elati", "Καλαμπάκα": "Kalambaka", "Καρδίτσα": "Karditsa", "Καρδιτσομαγούλα": "Karditsomagoula", "Κατωχώρι Φαρσάλων": "Katochori, Farsala", "Λάρισα": "Larissa", "Ναρθάκι Φαρσάλων": "Narthaki, Farsala", "Σοφάδες": "Sofades", "Τρίκαλα": "Trikala", "Τύρναβος": "Tyrnavos", "Φάρσαλα": "Farsala"};
+const englishTowns={"Βόλος": "Volos", "Ελάτη": "Elati", "Καλαμπάκα": "Kalambaka", "Καρδίτσα": "Karditsa", "Καρδιτσομαγούλα": "Karditsomagoula", "Κατωχώρι Φαρσάλων": "Katochori, Farsala", "Λάρισα": "Larissa", "Μουζάκι": "Mouzaki", "Ναρθάκι Φαρσάλων": "Narthaki, Farsala", "Σοφάδες": "Sofades", "Τρίκαλα": "Trikala", "Τύρναβος": "Tyrnavos", "Φάρσαλα": "Farsala"};
 function townLabel(t){return lang==="en"?englishTowns[t]||t:t==="Λάρισα"?strings[lang].town:t}
-function diaryListings(entries) {
+function diaryListings(entries, newIds) {
   const byId = new Map(entries.map(entry => [entry.id, entry]));
   const grouped = new Map();
   const hidden = new Set();
@@ -98,13 +114,33 @@ function diaryListings(entries) {
     const towns = [...new Set(members.map(item => item.town))];
     const keywords = members.flatMap(item => [item.title, item.description, item.venue,
       item.town, ...Object.values(item.translations || {}).flat()]).join(' ');
-    grouped.set(entry.id, {...entry, ...programme, towns, keywords,
+    const isNew = newIds.has(entry.id) || members.some(item => newIds.has(item.id));
+    grouped.set(entry.id, {...entry, ...programme, towns, keywords, isNew,
       town: towns.length === 1 ? towns[0] : 'Φάρσαλα'});
     for (const item of members) if (item.id !== entry.id) hidden.add(item.id);
   }
-  return entries.filter(item => !hidden.has(item.id)).map(item => grouped.get(item.id) || item);
+  return entries.filter(item => !hidden.has(item.id))
+    .map(item => grouped.get(item.id) || {...item, isNew: newIds.has(item.id)});
 }
+const newListingLabels = {el: 'Νέο', en: 'New', sq: 'E re', ar: 'جديد'};
+
+function renderEventTitle(heading, title, event) {
+  heading.textContent = title;
+  heading.dir = 'auto';
+  if (event.isNew) {
+    const label = document.createElement('span');
+    label.className = 'new-label';
+    label.dir = 'auto';
+    label.textContent = newListingLabels[lang];
+    heading.append(label);
+  }
+}
+
 function configureLink(link, event, name) {
+  if (!event.url) {
+    link.hidden = true;
+    return;
+  }
   if (event.url.startsWith('tel:')) {
     link.href = event.url;
     link.textContent = '☎';
@@ -118,8 +154,21 @@ function configureLink(link, event, name) {
   link.append(document.querySelector('footer svg').cloneNode(true));
   link.setAttribute('aria-label', strings[lang].source + ' · ' + name);
 }
-async function loadData(){try{const r=await fetch('data/months.json',{cache:'no-cache'});if(!r.ok)throw Error('manifest');const months=await r.json();const batches=await Promise.all(months.map(async m=>{const r=await fetch('data/'+m+'.json',{cache:'no-cache'});if(!r.ok)throw Error(m);return r.json()}));for(const item of batches.flat())if(item.translations?.en?.[2]==='Πάρκο Ματσόπουλου')item.translations.en[2]='Matsopoulos Park';
-records=diaryListings(batches.flat()).map((e,i)=>({...e,i}));for(const l of ['en','sq','ar'])localized[l]=records.map(e=>e.translations?.[l]||[e.description,e.tags,e.venue,e.price,e.title]);render()}catch(e){document.querySelector('#loaderror').hidden=false;console.error(e)}}
+async function loadNewListingIds() {
+  try {
+    const response = await fetch('data/new.json', {cache: 'no-cache'});
+    if (response.ok) {
+      const ids = await response.json();
+      if (Array.isArray(ids)) return new Set(ids);
+    }
+  } catch {
+    // Listing data is still available when the announcement file cannot be loaded.
+  }
+  return new Set();
+}
+
+async function loadData(){try{const newIdsRequest = loadNewListingIds();const r=await fetch('data/months.json',{cache:'no-cache'});if(!r.ok)throw Error('manifest');const months=await r.json();const batches=await Promise.all(months.map(async m=>{const r=await fetch('data/'+m+'.json',{cache:'no-cache'});if(!r.ok)throw Error(m);return r.json()}));for(const item of batches.flat())if(item.translations?.en?.[2]==='Πάρκο Ματσόπουλου')item.translations.en[2]='Matsopoulos Park';
+records=diaryListings(batches.flat(), await newIdsRequest).map((e,i)=>({...e,i}));for(const l of ['en','sq','ar'])localized[l]=records.map(e=>e.translations?.[l]||[e.description,e.tags,e.venue,e.price,e.title]);render()}catch(e){document.querySelector('#loaderror').hidden=false;console.error(e)}}
 try{const old=localStorage.getItem('free-kampos-lang');if(strings[old])lang=old}catch(e){}
 const locale=()=>lang==='ar'?'ar-u-nu-latn':lang;
 const format=(d,opts)=>new Intl.DateTimeFormat(locale(),opts).format(d);
@@ -143,8 +192,8 @@ function renderDay(scroll=false){
     t.append(line);
   }
   const info=document.createElement('div'),name=document.createElement('strong'),venue=document.createElement('p'),description=document.createElement('p'),meta=document.createElement('small'),link=document.createElement('a');
-  name.textContent=loc?.[4]||e.title;name.dir='auto';venue.textContent=(loc?loc[2]:e.venue)+' · '+townLabel(e.town);description.textContent=loc?loc[0]:e.description;const price=loc?loc[3]:e.price;meta.textContent=(loc?loc[1]:e.tags)+(price?' · '+price:'');
-  configureLink(link,e,name.textContent);info.append(name,venue,description,meta);a.append(t,info,link);list.append(a);
+  const title=loc?.[4]||e.title;renderEventTitle(name,title,e);venue.textContent=(loc?loc[2]:e.venue)+' · '+townLabel(e.town);description.textContent=loc?loc[0]:e.description;const price=loc?loc[3]:e.price;meta.textContent=(loc?loc[1]:e.tags)+(price?' · '+price:'');
+  configureLink(link,e,title);info.append(name,venue,description,meta);a.append(t,info,link);list.append(a);
  }
  if(scroll)requestAnimationFrame(()=>{const r=$('#dayview').getBoundingClientRect();const room=innerHeight-r.top;if(room<90)window.scrollBy({top:Math.max(0,90-room),behavior:reduce?'auto':'smooth'})});
 }
@@ -233,11 +282,12 @@ function categoryOptions() {
 }
 function options(id,values){const el=$(id),old=el.value;el.replaceChildren();for(const [v,t] of values){const o=document.createElement('option');o.value=v;o.textContent=t;el.append(o)}if(values.some(x=>x[0]===old))el.value=old;}
 function refreshSearch(){const w=searchWords[lang];$('#searchpanel').dir=lang==='ar'?'rtl':'ltr';$('#searchtoggle').setAttribute('aria-label',w[6]);$('#searchquery').placeholder=w[0];$('#searchquery').setAttribute('aria-label',w[0]);options('#searchtown',[['',w[1]],...Array.from(new Set(records.flatMap(e=>[e.town,...(e.towns||[])]))).sort().map(t=>[t,townLabel(t)])]);options('#searchcategory',[['',w[2]],...categoryOptions()]);options('#searchperiod',[['',w[3]],['month',w[4]]]);for(const [id,i] of [['#searchtown',1],['#searchcategory',2],['#searchperiod',3]])$(id).setAttribute('aria-label',w[i]);if(!$('#searchpanel').hidden)runSearch()}
-function runSearch(){const q=norm($('#searchquery').value).trim().split(/\s+/).filter(Boolean),town=$('#searchtown').value,cat=$('#searchcategory').value,period=$('#searchperiod').value;const found=records.filter(e=>{const hay=norm([englishTowns[e.town],...(e.towns||[]).map(t=>englishTowns[t]),e.keywords,e.title,e.description,e.venue,e.town,e.tags,e.price,...Object.values(localized).flatMap(a=>a[e.i]||[]),...(e.town==='Λάρισα'?Object.values(strings).map(t=>t.town):[])].join(' '));return q.every(t=>hay.includes(t))&&(!town||e.town===town||e.towns?.includes(town))&&(!cat||e.tags.split(' / ').includes(cat))&&(!period||e.date.startsWith(dateKey(1).slice(0,7)))});const list=$('#searchresults');list.replaceChildren();if(!q.length&&!town&&!cat&&!period){$('#searchcount').textContent='';return}$('#searchcount').textContent=searchWords[lang][5]+': '+found.length;for(const e of found){const loc=lang==='el'?null:localized[lang][e.i],a=document.createElement('article');a.className='event';const t=document.createElement('span');t.className='time';for (const range of e.time.split(' / ')) {
+function runSearch(){
+ const q=norm($('#searchquery').value).trim().split(/\s+/).filter(Boolean),town=$('#searchtown').value,cat=$('#searchcategory').value,period=$('#searchperiod').value;const found=records.filter(e=>{const hay=norm([englishTowns[e.town],...(e.towns||[]).map(t=>englishTowns[t]),e.keywords,e.title,e.description,e.venue,e.town,e.tags,e.price,...Object.values(localized).flatMap(a=>a[e.i]||[]),...(e.town==='Λάρισα'?Object.values(strings).map(t=>t.town):[])].join(' '));return q.every(t=>hay.includes(t))&&(!town||e.town===town||e.towns?.includes(town))&&(!cat||e.tags.split(' / ').includes(cat))&&(!period||e.date.startsWith(dateKey(1).slice(0,7)))});const list=$('#searchresults');list.replaceChildren();if(!q.length&&!town&&!cat&&!period){$('#searchcount').textContent='';return}$('#searchcount').textContent=searchWords[lang][5]+': '+found.length;for(const e of found){const loc=lang==='el'?null:localized[lang][e.i],a=document.createElement('article');a.className='event';const t=document.createElement('span');t.className='time';for (const range of e.time.split(' / ')) {
     const line = document.createElement('span');
     line.textContent = range;
     t.append(line);
-  }const d=document.createElement('small');d.textContent=e.date.slice(8)+'.'+e.date.slice(5,7)+'.'+e.date.slice(0,4);t.append(d);const info=document.createElement('div'),name=document.createElement('strong'),venue=document.createElement('p'),desc=document.createElement('p'),meta=document.createElement('small'),link=document.createElement('a');name.textContent=loc?.[4]||e.title;name.dir='auto';venue.textContent=(loc?loc[2]:e.venue)+' · '+townLabel(e.town);desc.textContent=loc?loc[0]:e.description;const price=loc?loc[3]:e.price;meta.textContent=(loc?loc[1]:e.tags)+(price?' · '+price:'');configureLink(link,e,name.textContent);info.append(name,venue,desc,meta);a.append(t,info,link);list.append(a)}}
+  }const d=document.createElement('small');d.textContent=e.date.slice(8)+'.'+e.date.slice(5,7)+'.'+e.date.slice(0,4);t.append(d);const info=document.createElement('div'),name=document.createElement('strong'),venue=document.createElement('p'),desc=document.createElement('p'),meta=document.createElement('small'),link=document.createElement('a');const title=loc?.[4]||e.title;renderEventTitle(name,title,e);venue.textContent=(loc?loc[2]:e.venue)+' · '+townLabel(e.town);desc.textContent=loc?loc[0]:e.description;const price=loc?loc[3]:e.price;meta.textContent=(loc?loc[1]:e.tags)+(price?' · '+price:'');configureLink(link,e,title);info.append(name,venue,desc,meta);a.append(t,info,link);list.append(a)}}
 $('#searchtoggle').onclick=()=>{const p=$('#searchpanel');p.hidden=!p.hidden;$('#searchtoggle').setAttribute('aria-expanded',String(!p.hidden));if(!p.hidden){refreshSearch();$('#searchquery').focus()}};$('#searchquery').oninput=runSearch;for(const id of ['#searchtown','#searchcategory','#searchperiod'])$(id).onchange=runSearch;$('#searchpanel').addEventListener('keydown',e=>{if(e.key==='Escape'){$('#searchtoggle').click();$('#searchtoggle').focus()}});
 render();loadData();
 
