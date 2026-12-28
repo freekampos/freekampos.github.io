@@ -10498,6 +10498,76 @@
     }
   },
   {
+    "id": "2026-12-28-puppet-1800",
+    "date": "2026-12-28",
+    "time": "18:00",
+    "title": "Το μαγικό φασόλι",
+    "venue": "Όλα ΚΥΚΛΟΣ, Ρόδου 47",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "5 €",
+    "url": "https://www.larissanet.gr/2026/12/28/christougenna-kai-protochronia-me-kouklotheatro-sto-ola-kyklos/",
+    "description": "Κουκλοθέατρο της ομάδας Όλα ΚΥΚΛΟΣ.",
+    "translations": {
+      "en": [
+        "Puppet theatre by Ola Kyklos.",
+        "Theatre",
+        "Ola KYKLOS, 47 Rodou",
+        "€5",
+        "The Magic Bean"
+      ],
+      "sq": [
+        "Teatër kukullash nga Ola Kyklos.",
+        "Teatër",
+        "Ola KYKLOS, 47 Rodou",
+        "5 €",
+        "Fasulja magjike"
+      ],
+      "ar": [
+        "عرض دمى تقدمه فرقة أولا كيكلوس.",
+        "مسرح",
+        "أولا كيكلوس، ٤٧ رودو",
+        "٥ يورو",
+        "حبة الفاصولياء السحرية"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-28-art-1800",
+    "date": "2026-12-28",
+    "time": "18:00–19:30",
+    "title": "Ποδήλατο · Εικαστικός Όμιλος Καρδίτσας · Περισσότερες ημερομηνίες διαθέσιμες, δείτε τον σύνδεσμο",
+    "venue": "Δημοτική Αγορά, Ι10–Ι11",
+    "town": "Καρδίτσα",
+    "tags": "Εικαστικά",
+    "price": "Δωρεάν",
+    "url": "https://www.karditsa-pedals.gr/activities/eikastiki-ekthesi-podilato-apo-ton-eikastiko-omilo-karditsas",
+    "description": "Ομαδική έκθεση με έργα εμπνευσμένα από το ποδήλατο.",
+    "translations": {
+      "en": [
+        "Group exhibition of artworks inspired by the bicycle.",
+        "Visual Arts",
+        "Municipal Market, I10–I11",
+        "Free",
+        "Bicycle · Karditsa Art Group · See link for more dates"
+      ],
+      "sq": [
+        "Ekspozitë kolektive me vepra të frymëzuara nga biçikleta.",
+        "Arte pamore",
+        "Tregu Bashkiak, I10–I11",
+        "Falas",
+        "Biçikleta · Grupi i arteve pamore i Kardicës · Shihni lidhjen për data të tjera"
+      ],
+      "ar": [
+        "معرض جماعي لأعمال مستوحاة من الدراجة.",
+        "فنون بصرية",
+        "السوق البلدي، I10–I11",
+        "مجاناً",
+        "الدراجة · مجموعة كارديتسا للفنون البصرية · راجع الرابط لمواعيد إضافية"
+      ]
+    }
+  },
+  {
     "id": "2026-12-28-r51",
     "date": "2026-12-28",
     "time": "19:30",
@@ -10883,6 +10953,76 @@
     }
   },
   {
+    "id": "2026-12-29-puppet-1800",
+    "date": "2026-12-29",
+    "time": "18:00",
+    "title": "Τα τρία γουρουνάκια",
+    "venue": "Όλα ΚΥΚΛΟΣ, Ρόδου 47",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "5 €",
+    "url": "https://www.larissanet.gr/2026/12/28/christougenna-kai-protochronia-me-kouklotheatro-sto-ola-kyklos/",
+    "description": "Κουκλοθέατρο της ομάδας Όλα ΚΥΚΛΟΣ.",
+    "translations": {
+      "en": [
+        "Puppet theatre by Ola Kyklos.",
+        "Theatre",
+        "Ola KYKLOS, 47 Rodou",
+        "€5",
+        "The Three Little Pigs"
+      ],
+      "sq": [
+        "Teatër kukullash nga Ola Kyklos.",
+        "Teatër",
+        "Ola KYKLOS, 47 Rodou",
+        "5 €",
+        "Tre derrkucët"
+      ],
+      "ar": [
+        "عرض دمى تقدمه فرقة أولا كيكلوس.",
+        "مسرح",
+        "أولا كيكلوس، ٤٧ رودو",
+        "٥ يورو",
+        "الخنازير الثلاثة الصغيرة"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-sof-1800",
+    "date": "2026-12-29",
+    "time": "18:00–20:00",
+    "title": "Χριστουγεννιάτικη παιδική ημέρα",
+    "venue": "Κεντρική Πλατεία",
+    "town": "Σοφάδες",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://www.karditsalive.net/karditsa/ekdilosis/κάλεσμα-στη-χριστουγεννιάτικη-παιδική-ημέρα-και-στη-«βραδιά-ευχών»-στην-κεντρική-πλατεία-σοφάδων",
+    "description": "Γιορτινή δράση για παιδιά.",
+    "translations": {
+      "en": [
+        "Holiday activity for children.",
+        "Children",
+        "Central Square",
+        "",
+        "Children’s Christmas Day"
+      ],
+      "sq": [
+        "Veprimtari festive për fëmijë.",
+        "Fëmijë",
+        "Sheshi qendror",
+        "",
+        "Ditë Krishtlindjesh për fëmijë"
+      ],
+      "ar": [
+        "نشاط احتفالي للأطفال.",
+        "أطفال",
+        "الساحة المركزية",
+        "",
+        "يوم عيد الميلاد للأطفال"
+      ]
+    }
+  },
+  {
     "id": "2026-12-29-r56",
     "date": "2026-12-29",
     "time": "19:00",
@@ -11019,6 +11159,76 @@
         "Πεζόδρομος Παπαναστασίου",
         "",
         "Cambos Jazz Trio"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-ven-1930",
+    "date": "2026-12-29",
+    "time": "19:30",
+    "title": "142 χρόνια · Στέλιος Κούλογλου",
+    "venue": "Ven, seremos, Καλλιάρχου 14–16",
+    "town": "Λάρισα",
+    "tags": "Πολιτιστική εκδήλωση",
+    "price": "",
+    "url": "https://www.451.gr/embedded/20261225/facebook_com_837156302823739_122154999267185491.html",
+    "description": "Προβολή του ντοκιμαντέρ του Στέλιου Κούλογλου και βραδιά οικονομικής ενίσχυσης.",
+    "translations": {
+      "en": [
+        "Screening of Stelios Kouloglou’s documentary 142 Years, followed by a fundraiser.",
+        "Cultural event",
+        "Ven, seremos, 14–16 Kalliarchou",
+        "",
+        "142 Years · Stelios Kouloglou"
+      ],
+      "sq": [
+        "Shfaqje e dokumentarit 142 vjet të Stelios Kouloglou, pasuar nga mbledhje fondesh.",
+        "Veprimtari kulturore",
+        "Ven, seremos, 14–16 Kalliarchou",
+        "",
+        "142 vjet · Stelios Kouloglou"
+      ],
+      "ar": [
+        "عرض وثائقي «١٤٢ عاماً» لستيليوس كولوغلو يليه جمع تبرعات.",
+        "فعالية ثقافية",
+        "فين سيريموس، ١٤–١٦ كاليارخو",
+        "",
+        "١٤٢ عاماً · ستيليوس كولوغلو"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-29-sofades-vradia-efchon",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "title": "Βραδιά Ευχών με φαναράκια",
+    "venue": "Κεντρική Πλατεία",
+    "town": "Σοφάδες",
+    "tags": "Πολιτιστική εκδήλωση",
+    "price": "",
+    "url": "https://www.karditsalive.net/karditsa/ekdilosis/κάλεσμα-στη-χριστουγεννιάτικη-παιδική-ημέρα-και-στη-«βραδιά-ευχών»-στην-κεντρική-πλατεία-σοφάδων",
+    "description": "",
+    "translations": {
+      "en": [
+        "",
+        "Cultural event",
+        "Central Square",
+        "",
+        "Evening of Wishes with Lanterns"
+      ],
+      "sq": [
+        "",
+        "Veprimtari kulturore",
+        "Sheshi qendror",
+        "",
+        "Mbrëmja e urimeve me fenerë"
+      ],
+      "ar": [
+        "",
+        "فعالية ثقافية",
+        "الساحة المركزية",
+        "",
+        "أمسية الأمنيات مع الفوانيس"
       ]
     }
   },
@@ -11478,6 +11688,76 @@
     }
   },
   {
+    "id": "2026-12-30-r58",
+    "date": "2026-12-30",
+    "time": "18:00",
+    "title": "Εορταστική παρέλαση · Η Αλίκη στη ζαχαρένια χώρα των θαυμάτων",
+    "venue": "Κέντρο πόλης",
+    "town": "Λάρισα",
+    "description": "",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://www.onlarissa.gr/2026/12/28/i-larisa-ypodechetai-to-2027-me-mia-lamperi-protochroniatiki-ekdilosi-stin-kentriki-plateia-tin-tetarti-i-megali-eortastiki-parelasi/",
+    "translations": {
+      "en": [
+        "",
+        "Music",
+        "City centre",
+        "",
+        "Festive Parade · Alice in Sugar Wonderland"
+      ],
+      "sq": [
+        "",
+        "Muzikë",
+        "Κέντρο πόλης",
+        "",
+        "Paradë festive · Alisa në vendin e çudirave prej sheqeri"
+      ],
+      "ar": [
+        "",
+        "موسيقى",
+        "Κέντρο πόλης",
+        "",
+        "موكب احتفالي · أليس في بلاد عجائب السكر"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-30-puppet-1800",
+    "date": "2026-12-30",
+    "time": "18:00",
+    "title": "Η Μάγισσα Μπαχλεβίτσα",
+    "venue": "Όλα ΚΥΚΛΟΣ, Ρόδου 47",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "5 €",
+    "url": "https://www.larissanet.gr/2026/12/28/christougenna-kai-protochronia-me-kouklotheatro-sto-ola-kyklos/",
+    "description": "Κουκλοθέατρο της ομάδας Όλα ΚΥΚΛΟΣ.",
+    "translations": {
+      "en": [
+        "Puppet theatre by Ola Kyklos.",
+        "Theatre",
+        "Ola KYKLOS, 47 Rodou",
+        "€5",
+        "The Witch Bachlevitsa"
+      ],
+      "sq": [
+        "Teatër kukullash nga Ola Kyklos.",
+        "Teatër",
+        "Ola KYKLOS, 47 Rodou",
+        "5 €",
+        "Shtriga Bahlevica"
+      ],
+      "ar": [
+        "عرض دمى تقدمه فرقة أولا كيكلوس.",
+        "مسرح",
+        "أولا كيكلوس، ٤٧ رودو",
+        "٥ يورو",
+        "الساحرة باخليفيتسا"
+      ]
+    }
+  },
+  {
     "id": "2026-12-30-mill-1900-45",
     "date": "2026-12-30",
     "time": "19:00–21:30",
@@ -11723,41 +12003,6 @@
     }
   },
   {
-    "id": "2026-12-30-r58",
-    "date": "2026-12-30",
-    "time": "",
-    "title": "Εορταστική παρέλαση",
-    "venue": "Κέντρο πόλης",
-    "town": "Λάρισα",
-    "description": "",
-    "tags": "Μουσική",
-    "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
-    "translations": {
-      "en": [
-        "",
-        "Music",
-        "City centre",
-        "",
-        "Festive parade"
-      ],
-      "sq": [
-        "",
-        "Muzikë",
-        "Κέντρο πόλης",
-        "",
-        "Εορταστική παρέλαση"
-      ],
-      "ar": [
-        "",
-        "موسيقى",
-        "Κέντρο πόλης",
-        "",
-        "Εορταστική παρέλαση"
-      ]
-    }
-  },
-  {
     "id": "2026-12-31-r70",
     "date": "2026-12-31",
     "time": "10:00–22:00",
@@ -11824,6 +12069,41 @@
         "مهرجان كريسماس بيدال",
         "مجاناً",
         "رسم على الوجوه بمناسبة عيد الميلاد"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-31-puppet-1030",
+    "date": "2026-12-31",
+    "time": "10:30–12:30",
+    "title": "Η πρωτοχρονιάτικη πινιάτα της οικογένειας",
+    "venue": "Όλα ΚΥΚΛΟΣ, Ρόδου 47",
+    "town": "Λάρισα",
+    "tags": "Εργαστήρια",
+    "price": "20 € / οικογένεια",
+    "url": "https://radiolarissa.gr/%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%8D%CE%B3%CE%B5%CE%BD%CE%BD%CE%B1-%CE%BA%CE%B1%CE%B9-%CF%80%CF%81%CF%89%CF%84%CE%BF%CF%87%CF%81%CE%BF%CE%BD%CE%B9%CE%AC-%CF%83%CF%84%CE%BF-%CF%8C%CE%BB/",
+    "description": "Γονείς και παιδιά φτιάχνουν πρωτοχρονιάτικη πινιάτα. Τα υλικά περιλαμβάνονται.",
+    "translations": {
+      "en": [
+        "Families make a New Year piñata. Materials included.",
+        "Workshops",
+        "Ola KYKLOS, 47 Rodou",
+        "€20 per family",
+        "The Family’s New Year Piñata"
+      ],
+      "sq": [
+        "Familjet punojnë një pinjatë për Vitin e Ri. Materialet përfshihen.",
+        "Punëtori",
+        "Ola KYKLOS, 47 Rodou",
+        "20 € për familje",
+        "Pinjata familjare e Vitit të Ri"
+      ],
+      "ar": [
+        "تصنع العائلات بينياتا لرأس السنة. المواد مشمولة.",
+        "ورش عمل",
+        "أولا كيكلوس، ٤٧ رودو",
+        "٢٠ يورو للعائلة",
+        "بينياتا العائلة لرأس السنة"
       ]
     }
   },
@@ -12005,14 +12285,14 @@
   {
     "id": "2026-12-31-r104",
     "date": "2026-12-31",
-    "time": "",
+    "time": "23:00",
     "title": "Αλλαγή χρόνου",
     "venue": "Κεντρική Πλατεία",
     "town": "Λάρισα",
     "description": "",
     "tags": "Μουσική",
     "price": "",
-    "url": "https://www.larissa.gov.gr/ston-rythmo-ton-christougennon-i-larisa-magiki-vradia-me-fotagogisi-tou-dentrou-kai-synavlia-tou-giorgou-sabani/",
+    "url": "https://www.onlarissa.gr/2026/12/28/i-larisa-ypodechetai-to-2027-me-mia-lamperi-protochroniatiki-ekdilosi-stin-kentriki-plateia-tin-tetarti-i-megali-eortastiki-parelasi/",
     "translations": {
       "en": [
         "",

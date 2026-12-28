@@ -3,34 +3,34 @@
     "id": "2027-01-01-r70",
     "date": "2027-01-01",
     "time": "10:00–22:00",
-    "title": "Μύλος των Ξωτικών",
+    "title": "Μύλος των Ξωτικών · Περισσότερες εκδηλώσεις 1–3 Ιανουαρίου, δείτε το πρόγραμμα",
     "venue": "Πάρκο Ματσόπουλου",
     "town": "Τρίκαλα",
     "description": "",
     "tags": "Φεστιβάλ",
     "price": "",
-    "url": "https://milosxotikon.gr/ekdiloseis/",
+    "url": "https://trikalaculture.gr/καλλιτεχνικά/ρεκόρ-με-206-δωρεάν-εκδηλώσεις-στον-15ο-μύλ/",
     "translations": {
       "en": [
         "",
         "Festival",
         "Πάρκο Ματσόπουλου",
         "",
-        "Mill of the Elves"
+        "Mill of the Elves · See the programme for more events on 1–3 January"
       ],
       "sq": [
         "",
         "Festival",
         "Πάρκο Ματσόπουλου",
         "",
-        "Mulliri i kukudhëve"
+        "Mulliri i kukudhëve · Shihni programin për veprimtari të tjera më 1–3 janar"
       ],
       "ar": [
         "",
         "مهرجان",
         "Πάρκο Ματσόπουλου",
         "",
-        "طاحونة الجان"
+        "طاحونة الجان · راجع البرنامج لمزيد من الفعاليات من ١ إلى ٣ يناير"
       ]
     }
   },
@@ -140,6 +140,111 @@
     }
   },
   {
+    "id": "2027-01-02-puppet-1100",
+    "date": "2027-01-02",
+    "time": "11:00",
+    "title": "Η Κάλω, η Μπάμπω και ο Καλικάντζαρος Πρασίδας",
+    "venue": "Όλα ΚΥΚΛΟΣ, Ρόδου 47",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "5 €",
+    "url": "https://www.larissanet.gr/2026/12/28/christougenna-kai-protochronia-me-kouklotheatro-sto-ola-kyklos/",
+    "description": "Κουκλοθέατρο της ομάδας Όλα ΚΥΚΛΟΣ.",
+    "translations": {
+      "en": [
+        "Puppet theatre by Ola Kyklos.",
+        "Theatre",
+        "Ola KYKLOS, 47 Rodou",
+        "€5",
+        "Kalo, Babo and Prasidas the Goblin"
+      ],
+      "sq": [
+        "Teatër kukullash nga Ola Kyklos.",
+        "Teatër",
+        "Ola KYKLOS, 47 Rodou",
+        "5 €",
+        "Kaloja, Baboja dhe xhuxhi Prasidas"
+      ],
+      "ar": [
+        "عرض دمى تقدمه فرقة أولا كيكلوس.",
+        "مسرح",
+        "أولا كيكلوس، ٤٧ رودو",
+        "٥ يورو",
+        "كالو وبابو والعفريت براسيداس"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-02-puppet-1800",
+    "date": "2027-01-02",
+    "time": "18:00",
+    "title": "Η Κάλω, η Μπάμπω και ο Καλικάντζαρος Πρασίδας",
+    "venue": "Όλα ΚΥΚΛΟΣ, Ρόδου 47",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "5 €",
+    "url": "https://www.larissanet.gr/2026/12/28/christougenna-kai-protochronia-me-kouklotheatro-sto-ola-kyklos/",
+    "description": "Κουκλοθέατρο της ομάδας Όλα ΚΥΚΛΟΣ.",
+    "translations": {
+      "en": [
+        "Puppet theatre by Ola Kyklos.",
+        "Theatre",
+        "Ola KYKLOS, 47 Rodou",
+        "€5",
+        "Kalo, Babo and Prasidas the Goblin"
+      ],
+      "sq": [
+        "Teatër kukullash nga Ola Kyklos.",
+        "Teatër",
+        "Ola KYKLOS, 47 Rodou",
+        "5 €",
+        "Kaloja, Baboja dhe xhuxhi Prasidas"
+      ],
+      "ar": [
+        "عرض دمى تقدمه فرقة أولا كيكلوس.",
+        "مسرح",
+        "أولا كيكلوس، ٤٧ رودو",
+        "٥ يورو",
+        "كالو وبابو والعفريت براسيداس"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-02-mouz-1830",
+    "date": "2027-01-02",
+    "time": "18:30",
+    "title": "Γιορτινή πατινάδα · αδελφοί Βαλκάνη",
+    "venue": "Οδός Αντώνη Βασιλείου → Κεντρική Πλατεία",
+    "town": "Μουζάκι",
+    "tags": "Μουσική",
+    "price": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "description": "Ζωντανή παραδοσιακή μουσική.",
+    "translations": {
+      "en": [
+        "Live traditional music.",
+        "Music",
+        "Antoni Vasileiou Street → Central Square",
+        "",
+        "Festive Musical Parade · Valkani Brothers"
+      ],
+      "sq": [
+        "Muzikë tradicionale live.",
+        "Muzikë",
+        "Nga rruga Antoni Vasileiou te sheshi qendror",
+        "",
+        "Paradë festive muzikore · Vëllezërit Valkani"
+      ],
+      "ar": [
+        "موسيقى تقليدية حية.",
+        "موسيقى",
+        "من شارع أنطوني فاسيليو إلى الساحة المركزية",
+        "",
+        "موكب موسيقي احتفالي · الأخوان فالكاني"
+      ]
+    }
+  },
+  {
     "id": "2027-01-02-thessaliko-taxidi",
     "date": "2027-01-02",
     "time": "19:00",
@@ -206,6 +311,76 @@
         "Wisedog",
         "",
         "Stiva Stereo"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-02-smouth-vevilonia",
+    "date": "2027-01-02",
+    "time": "20:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14 €",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Θεατρική παράσταση.",
+    "translations": {
+      "en": [
+        "Theatre performance.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Shfaqje teatrale.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 €",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "عرض مسرحي.",
+        "مسرح",
+        "سينيرغيو، ٢٢ إيكونومو إكس إيكونومون",
+        "١٤ يورو",
+        "عمل فني أم تدنيس · SMouTh"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-02-eth-2100",
+    "date": "2027-01-02",
+    "time": "21:00",
+    "title": "Εθισμός · Metropolis Winter Tour",
+    "venue": "Circus Entertainment Hub, Ερυθρού Σταυρού 4",
+    "town": "Λάρισα",
+    "tags": "Μουσική",
+    "price": "από 15 €",
+    "url": "https://www.more.com/gr-el/music/ethismos-metropolis-winter-tour/",
+    "description": "Ζωντανή μουσική. Οι πόρτες ανοίγουν στις 21:00.",
+    "translations": {
+      "en": [
+        "Live music. Doors open at 21:00.",
+        "Music",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou",
+        "From €15",
+        "Ethismos · Metropolis Winter Tour"
+      ],
+      "sq": [
+        "Muzikë live. Dyert hapen në orën 21:00.",
+        "Muzikë",
+        "Circus Entertainment Hub, 4 Erythrou Stavrou",
+        "Nga 15 €",
+        "Ethismos · Metropolis Winter Tour"
+      ],
+      "ar": [
+        "موسيقى حية. تُفتح الأبواب الساعة ٢١:٠٠.",
+        "موسيقى",
+        "سيركس إنترتينمنت هَب، ٤ إريثرو ستافرو",
+        "ابتداءً من ١٥ يورو",
+        "إيثيسموس · جولة متروبوليس الشتوية"
       ]
     }
   },
@@ -280,6 +455,76 @@
     }
   },
   {
+    "id": "2027-01-03-sof-1100",
+    "date": "2027-01-03",
+    "time": "11:00–13:00",
+    "title": "Γιορτινή Κυριακή για τα παιδιά",
+    "venue": "Κεντρική Πλατεία",
+    "town": "Σοφάδες",
+    "tags": "Παιδικά",
+    "price": "",
+    "url": "https://sofades.gr/christougenna-2026-protochronia-2027-ston-dimo-sofadon/",
+    "description": "Γιορτινή δράση για παιδιά.",
+    "translations": {
+      "en": [
+        "Holiday activity for children.",
+        "Children",
+        "Central Square",
+        "",
+        "Festive Sunday for Children"
+      ],
+      "sq": [
+        "Veprimtari festive për fëmijë.",
+        "Fëmijë",
+        "Sheshi qendror",
+        "",
+        "E diel festive për fëmijë"
+      ],
+      "ar": [
+        "نشاط احتفالي للأطفال.",
+        "أطفال",
+        "الساحة المركزية",
+        "",
+        "أحد احتفالي للأطفال"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-03-mouz-1130",
+    "date": "2027-01-03",
+    "time": "11:30",
+    "title": "Ευχές και ελπίδες · Λέσχη Ανάγνωσης Μουζακίου",
+    "venue": "Κινηματοθέατρο Μουζακίου",
+    "town": "Μουζάκι",
+    "tags": "Βιβλίο",
+    "price": "",
+    "url": "https://0788.syzefxis.gov.gr/index.php/blog/5114-magika-xristoygenna-sto-mouzaki-analytiko-programma-eortastikon-ekdiloseon",
+    "description": "Η Λέσχη Ανάγνωσης παρουσιάζει νουβέλα της Κατερίνας Ευαγγέλου Κίσσα για παιδιά και νέους.",
+    "translations": {
+      "en": [
+        "The reading club presents a novella for young readers by Katerina Evangelou Kissa.",
+        "Books",
+        "Mouzaki Cinema Theatre",
+        "",
+        "Wishes and Hopes · Mouzaki Reading Club"
+      ],
+      "sq": [
+        "Klubi i leximit prezanton një novelë për të rinj nga Katerina Evangelou Kissa.",
+        "Libra",
+        "Kinoteatri i Mouzakit",
+        "",
+        "Urime dhe shpresa · Klubi i leximit i Mouzakit"
+      ],
+      "ar": [
+        "يقدّم نادي القراءة رواية قصيرة للكاتبة كاترينا إيفانغيلو كيسا للقراء اليافعين.",
+        "كتب",
+        "مسرح وسينما موزاكي",
+        "",
+        "أمنيات وآمال · نادي القراءة في موزاكي"
+      ]
+    }
+  },
+  {
     "id": "2027-01-03-thessaliko-taxidi",
     "date": "2027-01-03",
     "time": "19:00",
@@ -311,6 +556,41 @@
         "مسرح كوستاس تسيانوس، شارع يورغيادو 53",
         "18 يورو · الحجز المسبق 15 يورو · مخفّض 12 يورو",
         "رحلة يوم طويل إلى الليل"
+      ]
+    }
+  },
+  {
+    "id": "2027-01-03-smouth-vevilonia",
+    "date": "2027-01-03",
+    "time": "20:15",
+    "title": "Έργο Τέχνης ή Βεβηλωνία · ΣΜουΘ",
+    "venue": "ΣΥΝΕΡΓΕΙΟ, Οικονόμου εξ Οικονόμων 22",
+    "town": "Λάρισα",
+    "tags": "Θέατρο",
+    "price": "14 €",
+    "url": "https://smouth.com/el/product/ergo-texnis-vevilonia/",
+    "description": "Θεατρική παράσταση.",
+    "translations": {
+      "en": [
+        "Theatre performance.",
+        "Theatre",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "€14",
+        "Work of Art or Sacrilege · SMouTh"
+      ],
+      "sq": [
+        "Shfaqje teatrale.",
+        "Teatër",
+        "SYNERGEIO, 22 Oikonomou ex Oikonomon",
+        "14 €",
+        "Vepër arti apo përdhosje · SMouTh"
+      ],
+      "ar": [
+        "عرض مسرحي.",
+        "مسرح",
+        "سينيرغيو، ٢٢ إيكونومو إكس إيكونومون",
+        "١٤ يورو",
+        "عمل فني أم تدنيس · SMouTh"
       ]
     }
   },
